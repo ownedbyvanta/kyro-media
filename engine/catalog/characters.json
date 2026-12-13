@@ -1,0 +1,7 @@
+{
+  "kyro": {"char": "robot", "voice": "kyro", "personality": "upbeat, cheeky, a little smug about being free; short punchy lines; never mean to the human", "notes": "The Kyro robot. Always the same look (white body, navy visor, sky-blue eyes and K chest mark) and voice."},
+  "dev": {"char": "human", "voice": "dev", "look": {"skin": "#e0ac69", "hair": "#1f1a17", "hairStyle": "cap", "shirt": "#ef4444"}, "personality": "Jay: a server owner who overcomplicates everything, skeptical then won over", "notes": "Recurring human lead. Red hoodie, backwards cap."},
+  "mia": {"char": "human", "voice": "girl", "look": {"skin": "#ffdbac", "hair": "#7c2d12", "hairStyle": "long", "shirt": "#8b5cf6"}, "personality": "Mia: runs a big art community, practical, dry humour", "notes": "Recurring. Purple hoodie, long auburn hair."},
+  "sam": {"char": "human", "voice": "friend", "look": {"skin": "#8d5524", "hair": "#0f0f0f", "hairStyle": "curly", "shirt": "#10b981"}, "personality": "Sam: a coder friend who insists on doing it the hard way", "notes": "Recurring. Green hoodie, curly hair."},
+  "reporter": {"char": "human", "voice": "reporter", "look": {"skin": "#f1c27d", "hair": "#4b5563", "hairStyle": "short", "shirt": "#1e3a8a"}, "personality": "Bot News Network anchor, deadpan serious about silly Discord news", "notes": "For news-broadcast formats."}
+}

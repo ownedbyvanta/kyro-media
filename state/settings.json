@@ -1,0 +1,1 @@
+{"paused": false, "timezone": "America/Toronto", "times": ["12:00", "18:00"], "videosPerDay": 2, "draftTarget": 12, "allocation": {"A": 40, "B": 35, "C": 25}, "minLength": 15, "maxLength": 45, "scheduledCap": 10, "platforms": ["tiktok", "instagram"]}

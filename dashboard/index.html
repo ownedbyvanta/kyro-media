@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyro Content Engine</title>
+<meta name="claude:search" content="Control center for an automated social video pipeline: overview of today's output, a library of rendered vertical videos with scripts and per-platform stats, the Buffer publishing queue, strategy reports and settings with a pause switch. Dark, dashboard-style layout with tabs.">
+<style>
+  :root { --bg:#070b16; --surface:#0d1424; --surface-2:#141d31; --line:#1f2a44; --text:#e6edf7; --muted:#8b98b3; --primary:#38bdf8; --primary-600:#0ea5e9; --green:#34d399; --amber:#fbbf24; --red:#fb7185; --violet:#a78bfa; }
+  * { box-sizing: border-box; }
+  body { margin:0; background: radial-gradient(1200px 600px at 20% -10%, #0c2a4a 0%, transparent 60%), var(--bg); color: var(--text); font: 15px/1.5 'Plus Jakarta Sans', Inter, system-ui, sans-serif; }
+  header { display:flex; align-items:center; gap:14px; padding:18px 28px; border-bottom:1px solid var(--line); position:sticky; top:0; background:rgba(7,11,22,.85); backdrop-filter: blur(10px); z-index:5; }
+  header h1 { font-size:18px; margin:0; letter-spacing:-.01em; }
+  .dot { width:10px; height:10px; border-radius:50%; background: var(--green); box-shadow:0 0 12px var(--green); }
+  .dot.paused { background: var(--amber); box-shadow: 0 0 12px var(--amber); }
+  nav { display:flex; gap:4px; margin-left:18px; flex-wrap:wrap; }
+  nav button { background:none; border:0; color:var(--muted); padding:8px 12px; border-radius:10px; font:inherit; cursor:pointer; }
+  nav button.on { background:var(--surface-2); color:var(--text); }
+  .spacer { flex:1; }
+  .btn { background:var(--surface-2); border:1px solid var(--line); color:var(--text); padding:8px 14px; border-radius:10px; font:inherit; cursor:pointer; }
+  .btn.primary { background: var(--primary-600); border-color: transparent; color:#fff; font-weight:600; }
+  .btn.warn { background:#3b2a06; border-color:#6b4d0b; color: var(--amber); }
+  main { max-width:1240px; margin:0 auto; padding:24px 28px 80px; }
+  .grid { display:grid; gap:16px; }
+  .g4 { grid-template-columns: repeat(4, 1fr); } .g3 { grid-template-columns: repeat(3, 1fr); } .g2 { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 900px) { .g4, .g3, .g2 { grid-template-columns: 1fr 1fr; } } @media (max-width: 560px) { .g4, .g3, .g2 { grid-template-columns: 1fr; } header { flex-wrap:wrap; } }
+  .card { background: var(--surface); border:1px solid var(--line); border-radius:18px; padding:18px; }
+  .kpi .v { font-size:28px; font-weight:700; letter-spacing:-.02em; }
+  .muted { color: var(--muted); } .tiny { font-size:12px; } .small { font-size:13px; }
+  h2 { font-size:16px; margin:0 0 12px; } h3 { font-size:14px; margin:0 0 8px; }
+  table { width:100%; border-collapse: collapse; font-size:13px; } th, td { text-align:left; padding:8px 6px; border-bottom:1px solid var(--line); vertical-align: top; } th { color: var(--muted); font-weight:600; }
+  .pill { display:inline-block; padding:2px 9px; border-radius:99px; font-size:12px; background: var(--surface-2); border:1px solid var(--line); }
+  .pill.ok { color: var(--green); border-color:#14532d; } .pill.warn { color: var(--amber); border-color:#6b4d0b; } .pill.bad { color: var(--red); border-color:#7f1d1d; } .pill.info { color: var(--primary); border-color:#0c4a6e; }
+  .lib { display:grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap:14px; }
+  .vid { background: var(--surface); border:1px solid var(--line); border-radius:16px; overflow:hidden; cursor:pointer; }
+  .vid .thumb { aspect-ratio: 9/16; background:#000 center/cover no-repeat; position:relative; }
+  .vid .thumb span { position:absolute; left:8px; top:8px; }
+  .vid .meta { padding:10px 12px; }
+  .bar { height:10px; border-radius:99px; background: var(--surface-2); overflow:hidden; } .bar i { display:block; height:100%; background: var(--primary-600); }
+  dialog { background: var(--surface); color: var(--text); border:1px solid var(--line); border-radius:18px; max-width:980px; width:94vw; padding:0; }
+  dialog::backdrop { background: rgba(0,0,0,.6); }
+  .dlg { display:grid; grid-template-columns: 320px 1fr; gap:18px; padding:18px; } @media (max-width:760px){ .dlg{ grid-template-columns:1fr; } }
+  video { width:100%; border-radius:12px; background:#000; aspect-ratio: 9/16; }
+  pre { white-space: pre-wrap; background: var(--surface-2); padding:12px; border-radius:12px; font-size:12px; max-height:340px; overflow:auto; }
+  label { display:block; font-size:13px; color: var(--muted); margin-bottom:4px; }
+  input, select, textarea { width:100%; background: var(--surface-2); color: var(--text); border:1px solid var(--line); border-radius:10px; padding:8px 10px; font:inherit; }
+  .row { display:flex; gap:10px; align-items:center; flex-wrap: wrap; }
+  .empty { padding:30px; text-align:center; color: var(--muted); }
+  .note { border-left:3px solid var(--primary-600); padding:8px 12px; background: rgba(14,165,233,.08); border-radius:8px; }
+</style>
+</head>
+<body>
+<header>
+  <span class="dot" id="dot"></span>
+  <h1>Kyro Content Engine</h1>
+  <nav id="nav"></nav>
+  <span class="spacer"></span>
+  <span class="tiny muted" id="updated"></span>
+  <button class="btn" id="pauseBtn" hidden>Pause</button>
+</header>
+<main id="main"><div class="empty">Loading…</div></main>
+<dialog id="dlg"></dialog>
+<script>
+const $ = (s, r = document) => r.querySelector(s);
+const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+const local = (u) => (typeof u === 'string' && /^media\/[\w.-]+\.(mp4|jpg)$/.test(u) ? u : '');
+const fmt = (n) => (n == null ? '–' : Number(n).toLocaleString());
+const pct = (x) => (x == null ? '–' : `${Math.round(x * 1000) / 10}%`);
+const when = (iso) => (iso ? new Date(iso).toLocaleString(undefined, { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '–');
+const TABS = ['Overview', 'Library', 'Intelligence', 'Queue', 'Settings'];
+let tab = 'Overview', D = null, db = null, settings = null;
+
+function nav() {
+  $('#nav').innerHTML = TABS.map((t) => `<button class="${t === tab ? 'on' : ''}" data-t="${t}">${t}</button>`).join('');
+  $('#nav').querySelectorAll('button').forEach((b) => (b.onclick = () => { tab = b.dataset.t; render(); }));
+}
+const statusPill = (s) => {
+  const map = { published: 'ok', scheduled: 'info', draft: 'warn', uploaded: 'warn', rendered: '', scripted: '', failed: 'bad', error: 'bad', qa_failed: 'bad', sent: 'ok' };
+  return `<span class="pill ${map[s] || ''}">${esc(s || '–')}</span>`;
+};
+
+function overview() {
+  const o = D.overview;
+  const paused = settings?.paused ?? D.settings.paused;
+  return `
+  ${paused ? '<div class="note" style="margin-bottom:16px">⏸ The engine is <b>paused</b>. No videos are made and nothing new is scheduled until you resume.</div>' : ''}
+  <div class="grid g4">
+    ${[['Videos made today', o.madeToday], ['Uploaded today', o.uploadedToday], ['Scheduled in Buffer', `${o.scheduled} / ${o.cap}`], ['Drafts ready', o.drafts]].map(([l, v]) => `<div class="card kpi"><div class="muted small">${l}</div><div class="v">${esc(v)}</div></div>`).join('')}
+  </div>
+  <div class="grid g4" style="margin-top:16px">
+    ${[['Views (7 days)', fmt(o.views7)], ['Engagement / view (7 days)', pct(o.engagement7)], ['Videos in library', o.libraryCount], ['Failures (7 days)', o.failures7]].map(([l, v]) => `<div class="card kpi"><div class="muted small">${l}</div><div class="v">${esc(v)}</div></div>`).join('')}
+  </div>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h2>Coming up</h2>${upcoming(D.queue.scheduled.slice(0, 8))}</div>
+    <div class="card"><h2>Recent runs</h2>${(D.runs || []).slice(0, 8).map((r) => `<div class="row small" style="justify-content:space-between;border-bottom:1px solid var(--line);padding:6px 0"><span>${esc(r.kind)} · ${when(r.at)}</span><span>${statusPill(r.ok ? 'ok' : 'failed')} <span class="muted tiny">${esc(r.summary || '')}</span></span></div>`).join('') || '<div class="empty">No runs yet.</div>'}</div>
+  </div>
+  ${D.failures?.length ? `<div class="card" style="margin-top:16px"><h2>Failures</h2><table><tr><th>When</th><th>What</th><th>Detail</th></tr>${D.failures.map((f) => `<tr><td>${when(f.at)}</td><td>${esc(f.what)}</td><td class="muted">${esc(f.detail)}</td></tr>`).join('')}</table></div>` : ''}`;
+}
+function upcoming(list) {
+  if (!list.length) return '<div class="empty">Nothing scheduled.</div>';
+  return `<table><tr><th>When</th><th>Platform</th><th>Video</th></tr>${list.map((p) => `<tr><td>${when(p.dueAt)}</td><td>${esc(p.platform)}</td><td>${esc(p.title)}</td></tr>`).join('')}</table>`;
+}
+
+function library() {
+  const items = D.library;
+  if (!items.length) return '<div class="empty">No videos yet.</div>';
+  return `<div class="row" style="margin-bottom:12px"><input id="q" placeholder="Search titles, hooks, formats…" style="max-width:340px"><select id="fF" style="max-width:180px"><option value="">All foundations</option><option>A</option><option>B</option><option>C</option><option>legacy</option></select></div>
+  <div class="lib" id="lib">${items.map(card).join('')}</div>`;
+}
+function card(v) {
+  const thumb = local(v.thumbFile);
+  const views = Object.values(v.metrics || {}).reduce((a, m) => a + (m.views || 0), 0);
+  return `<div class="vid" data-id="${esc(v.id)}" data-s="${esc(`${v.title} ${v.hook} ${v.format} ${v.series}`.toLowerCase())}" data-f="${esc(v.foundation)}">
+    <div class="thumb" style="${thumb ? `background-image:url('${thumb}')` : ''}"><span>${statusPill(v.status)}</span></div>
+    <div class="meta"><div class="small" style="font-weight:600">${esc(v.title)}</div><div class="tiny muted">${esc(v.foundation || '')} · ${esc(v.format || '')}${v.series ? ` · ${esc(v.series)}` : ''}</div><div class="tiny muted">${views ? `${fmt(views)} views` : 'no views yet'}</div></div>
+  </div>`;
+}
+function openVideo(id) {
+  const v = D.library.find((x) => x.id === id);
+  const src = local(v.mediaFile);
+  const plats = Object.entries(v.posts || {}).map(([p, x]) => `<tr><td>${esc(p)}</td><td>${statusPill(x.status)}</td><td>${when(x.dueAt)}</td><td class="tiny muted">${esc(x.id || '')}</td></tr>`).join('');
+  const mets = Object.entries(v.metrics || {}).map(([p, m]) => `<tr><td>${esc(p)}</td><td>${fmt(m.views)}</td><td>${fmt(m.reactions)}</td><td>${fmt(m.comments)}</td><td>${fmt(m.shares)}</td><td>${m.saves == null ? '–' : fmt(m.saves)}</td><td>${m.watchShare == null ? '–' : pct(m.watchShare)}</td><td>${m.score ?? '–'}</td></tr>`).join('');
+  $('#dlg').innerHTML = `<div class="dlg"><div>${src ? `<video src="${src}" controls playsinline></video>` : '<div class="empty">No preview for this one (made before the engine, or not rendered yet).</div>'}</div>
+  <div><div class="row" style="justify-content:space-between"><h2 style="margin:0">${esc(v.title)}</h2><button class="btn" id="x">Close</button></div>
+  <p class="small muted">${esc(v.foundation)} · ${esc(v.format)}${v.series ? ` · series “${esc(v.series)}” ep ${esc(v.episode || '')}` : ''} · made ${when(v.createdAt)}</p>
+  <p class="small"><b>Hook:</b> ${esc(v.hook || '–')}</p>
+  ${v.concept ? `<p class="small"><b>Concept:</b> ${esc(v.concept)}</p>` : ''}
+  <h3>Publishing</h3><table><tr><th>Platform</th><th>Status</th><th>When</th><th>Buffer post</th></tr>${plats || '<tr><td colspan=4 class="muted">Not uploaded</td></tr>'}</table>
+  <h3 style="margin-top:14px">Performance</h3><table><tr><th></th><th>Views</th><th>Likes</th><th>Comments</th><th>Shares</th><th>Saves</th><th>Watched</th><th>Score</th></tr>${mets || '<tr><td colspan=8 class="muted">No data yet (Buffer refreshes daily)</td></tr>'}</table>
+  ${v.qa ? `<h3 style="margin-top:14px">Quality check ${statusPill(v.qa.pass ? 'passed' : 'failed')}</h3><div class="tiny muted">${(v.qa.checks || []).filter((c) => !c.ok).map((c) => esc(c.check)).join(', ') || 'all checks passed'}</div>` : ''}
+  ${v.claims?.length ? `<h3 style="margin-top:14px">Fact sources</h3><ul class="small">${v.claims.map((c) => `<li>${esc(c.text || '')} <span class="muted">(${esc(c.fact)})</span></li>`).join('')}</ul>` : ''}
+  <h3 style="margin-top:14px">Captions</h3><pre>${esc(Object.entries(v.captions || {}).map(([p, t]) => `[${p}]\n${t}`).join('\n\n') || '–')}</pre>
+  <h3>Script</h3><pre>${esc(v.scriptText || '')}</pre>
+  <div class="row"><button class="btn warn" id="kill">Don’t publish this one</button><span class="tiny muted" id="killmsg"></span></div>
+  </div></div>`;
+  $('#dlg').showModal();
+  $('#x').onclick = () => $('#dlg').close();
+  $('#kill').onclick = () => request({ kind: 'withdraw', video: v.id }, '#killmsg');
+}
+
+function intelligence() {
+  const I = D.intelligence;
+  const rows = (list, cols) => (list?.length ? `<table><tr>${cols.map((c) => `<th>${c[0]}</th>`).join('')}</tr>${list.map((r) => `<tr>${cols.map((c) => `<td>${esc(c[1](r))}</td>`).join('')}</tr>`).join('')}</table>` : '<div class="empty">Not enough published videos yet.</div>');
+  return `${I.dataNote ? `<div class="note" style="margin-bottom:16px">${esc(I.dataNote)}</div>` : ''}
+  <div class="grid g2">
+    <div class="card"><h2>Best formats</h2>${rows(I.byFormat, [['Platform', (r) => r.platform], ['Format', (r) => r.format], ['Videos', (r) => r.videos], ['Avg score', (r) => r.avgScore], ['Avg views', (r) => r.avgViews]])}</div>
+    <div class="card"><h2>Best hooks (7 days)</h2>${rows(I.best, [['Platform', (r) => r.platform], ['Hook', (r) => r.hook], ['Views', (r) => fmt(r.views)], ['Score', (r) => r.score]])}</div>
+    <div class="card"><h2>Series</h2>${rows(I.series, [['Series', (r) => r.name], ['Episodes', (r) => r.episodes], ['Trend', (r) => r.trend], ['Status', (r) => (r.retire ? 'retire' : 'active')]])}</div>
+    <div class="card"><h2>Content mix (last 14 days)</h2>${['A', 'B', 'C'].map((f) => { const n = I.mix[f] || 0, tot = Object.values(I.mix).reduce((a, b) => a + b, 0) || 1; return `<div class="small" style="margin:8px 0 4px">${f === 'A' ? 'A · Repeat what works' : f === 'B' ? 'B · Series & expansions' : 'C · Experiments'} <span class="muted">${n} videos · target ${esc(D.settings.allocation[f])}%</span></div><div class="bar"><i style="width:${(n / tot) * 100}%"></i></div>`; }).join('')}</div>
+  </div>
+  <div class="card" style="margin-top:16px"><h2>Strategy & lessons</h2>${(I.lessons || []).length ? `<ul class="small">${I.lessons.map((l) => `<li>${esc(l.text || l)} <span class="muted tiny">${esc(l.at || '')}</span></li>`).join('')}</ul>` : '<div class="empty">The weekly review writes lessons here.</div>'}</div>
+  <div class="card" style="margin-top:16px"><h2>Weekly reports</h2>${(I.reports || []).map((r) => `<details><summary class="small" style="cursor:pointer;padding:6px 0">${esc(r.week)}</summary><pre>${esc(r.text)}</pre></details>`).join('') || '<div class="empty">The first report comes after the first full week.</div>'}</div>
+  <div class="card" style="margin-top:16px"><h2>Verified facts videos may use</h2><table><tr><th>Fact</th><th>Claim</th><th>Source</th><th>Checked</th></tr>${D.facts.map((f) => `<tr><td class="tiny">${esc(f.id)}</td><td class="small">${esc(f.claim)}</td><td class="tiny muted">${esc(f.source)}</td><td class="tiny">${esc(f.checked)}</td></tr>`).join('')}</table></div>`;
+}
+
+function queue() {
+  const Q = D.queue;
+  return `<div class="grid g3">
+    <div class="card"><h3>Scheduled (account-wide cap)</h3><div class="bar"><i style="width:${(Q.scheduled.length / Q.cap) * 100}%"></i></div><div class="small muted" style="margin-top:6px">${Q.scheduled.length} of ${Q.cap} (Buffer’s free-plan limit)</div></div>
+    <div class="card"><h3>Draft inventory</h3><div class="bar"><i style="width:${Math.min(100, (Q.drafts.length / Math.max(1, D.settings.draftTarget)) * 100)}%"></i></div><div class="small muted" style="margin-top:6px">${Q.drafts.length} drafts · target ${esc(D.settings.draftTarget)}</div></div>
+    <div class="card"><h3>Errors</h3><div class="kpi"><div class="v">${Q.errors.length}</div></div></div>
+  </div>
+  <div class="grid g2" style="margin-top:16px">
+    ${['tiktok', 'instagram'].map((p) => `<div class="card"><h2>${p === 'tiktok' ? 'TikTok' : 'Instagram'} schedule</h2>${upcoming(Q.scheduled.filter((x) => x.platform === p))}</div>`).join('')}
+  </div>
+  <div class="card" style="margin-top:16px"><h2>Drafts waiting</h2>${Q.drafts.length ? `<table><tr><th>Platform</th><th>Video</th><th>Created</th></tr>${Q.drafts.map((d) => `<tr><td>${esc(d.platform)}</td><td>${esc(d.title)}</td><td class="tiny muted">${when(d.createdAt)}</td></tr>`).join('')}</table>` : '<div class="empty">No drafts.</div>'}</div>
+  <div class="card" style="margin-top:16px"><h2>Ask for a change</h2><p class="small muted">The next run (daily) picks this up and does it in Buffer.</p>
+    <div class="row"><select id="rk" style="max-width:220px"><option value="reschedule">Reschedule a post</option><option value="make">Make a video about…</option><option value="note">Note for the strategist</option></select>
+    <input id="rt" placeholder="e.g. move the bakery video to Friday 6 PM, or: a video about birthdays" style="flex:1;min-width:240px"><button class="btn primary" id="rs">Send</button><span class="tiny muted" id="rmsg"></span></div>
+    ${(D.requests || []).length ? `<h3 style="margin-top:14px">Handled requests</h3><table>${D.requests.map((r) => `<tr><td class="tiny">${when(r.at)}</td><td class="small">${esc(r.kind)}: ${esc(r.text || r.video || '')}</td><td class="tiny muted">${esc(r.result || '')}</td></tr>`).join('')}</table>` : ''}
+  </div>`;
+}
+
+function settingsTab() {
+  const s = { ...D.settings, ...(settings || {}) };
+  return `<div class="card" style="max-width:720px">
+    ${db ? '' : '<div class="note" style="margin-bottom:12px">Live settings need you to be signed in to Claude. The values below are what the engine used on its last run.</div>'}
+    <div class="grid g2">
+      <div><label>Videos per day</label><input id="s_vpd" type="number" min="0" max="4" value="${esc(s.videosPerDay)}"></div>
+      <div><label>Publishing times (local, comma-separated)</label><input id="s_times" value="${esc((s.times || []).join(', '))}"></div>
+      <div><label>Time zone</label><input id="s_tz" value="${esc(s.timezone)}"></div>
+      <div><label>Draft inventory target (posts)</label><input id="s_dt" type="number" min="0" max="40" value="${esc(s.draftTarget)}"></div>
+      <div><label>Shortest video (s)</label><input id="s_min" type="number" min="10" max="60" value="${esc(s.minLength)}"></div>
+      <div><label>Longest video (s)</label><input id="s_max" type="number" min="15" max="90" value="${esc(s.maxLength)}"></div>
+    </div>
+    <h3 style="margin-top:16px">Content mix</h3>
+    <div class="grid g3">${['A', 'B', 'C'].map((f) => `<div><label>${f === 'A' ? 'A · Repeat what works' : f === 'B' ? 'B · Series' : 'C · Experiments'} (%)</label><input id="s_${f}" type="number" min="0" max="100" value="${esc(s.allocation[f])}"></div>`).join('')}</div>
+    <h3 style="margin-top:16px">Production</h3>
+    <div class="small muted">Renderer: code-animated characters + local voice (Kokoro) · cost per video: $0 in APIs (runs on your Claude usage) · research: web search with sources · distribution: your connected Buffer (TikTok + Instagram).</div>
+    <div class="row" style="margin-top:16px"><button class="btn primary" id="save" ${db ? '' : 'disabled'}>Save settings</button><span class="tiny muted" id="smsg"></span></div>
+  </div>`;
+}
+
+async function request(body, msgSel) {
+  if (!db) return ($(msgSel).textContent = 'Sign in to Claude to send requests.');
+  const id = `r${Date.now()}`;
+  try {
+    await db.doc(`requests/${id}`).set({ ...body, at: new Date().toISOString(), status: 'open' });
+    $(msgSel).textContent = 'Sent. The next run will handle it.';
+  } catch (e) { $(msgSel).textContent = `Couldn’t send: ${e.message}`; }
+}
+
+function render() {
+  nav();
+  if (!D) return;
+  const paused = settings?.paused ?? D.settings.paused;
+  $('#dot').className = `dot ${paused ? 'paused' : ''}`;
+  $('#updated').textContent = `data from ${when(D.generatedAt)}`;
+  const pb = $('#pauseBtn');
+  pb.hidden = !db;
+  pb.textContent = paused ? 'Resume' : 'Pause';
+  pb.className = `btn ${paused ? 'primary' : 'warn'}`;
+  const m = $('#main');
+  m.innerHTML = tab === 'Overview' ? overview() : tab === 'Library' ? library() : tab === 'Intelligence' ? intelligence() : tab === 'Queue' ? queue() : settingsTab();
+  if (tab === 'Library') {
+    const filter = () => { const q = $('#q').value.toLowerCase(), f = $('#fF').value; m.querySelectorAll('.vid').forEach((el) => (el.style.display = (!q || el.dataset.s.includes(q)) && (!f || el.dataset.f === f) ? '' : 'none')); };
+    $('#q').oninput = filter; $('#fF').onchange = filter;
+    m.querySelectorAll('.vid').forEach((el) => (el.onclick = () => openVideo(el.dataset.id)));
+  }
+  if (tab === 'Queue') $('#rs').onclick = () => request({ kind: $('#rk').value, text: $('#rt').value.slice(0, 500) }, '#rmsg');
+  if (tab === 'Settings' && db) $('#save').onclick = saveSettings;
+}
+
+async function saveSettings() {
+  const num = (id) => Number($(id).value);
+  const alloc = { A: num('#s_A'), B: num('#s_B'), C: num('#s_C') };
+  if (alloc.A + alloc.B + alloc.C !== 100) return ($('#smsg').textContent = 'The content mix has to add up to 100%.');
+  const times = $('#s_times').value.split(',').map((t) => t.trim()).filter((t) => /^\d{1,2}:\d{2}$/.test(t));
+  if (!times.length) return ($('#smsg').textContent = 'Add at least one time like 12:00.');
+  const next = { ...(settings || D.settings), videosPerDay: num('#s_vpd'), times, timezone: $('#s_tz').value.trim(), draftTarget: num('#s_dt'), minLength: num('#s_min'), maxLength: num('#s_max'), allocation: alloc, updatedAt: new Date().toISOString() };
+  try { await db.doc('settings/main').set(next); settings = next; $('#smsg').textContent = 'Saved. The next run uses these.'; } catch (e) { $('#smsg').textContent = `Couldn’t save: ${e.message}`; }
+}
+
+$('#pauseBtn').onclick = async () => {
+  const paused = !(settings?.paused ?? D.settings.paused);
+  const next = { ...(settings || D.settings), paused, updatedAt: new Date().toISOString() };
+  try { await db.doc('settings/main').set(next); settings = next; render(); } catch (e) { alert(`Couldn’t ${paused ? 'pause' : 'resume'}: ${e.message}`); }
+};
+
+fetch('data.json', { cache: 'no-store' }).then((r) => r.json()).then((d) => { D = d; render(); }).catch(() => ($('#main').innerHTML = '<div class="empty">No data yet: the first run publishes it.</div>'));
+(async () => {
+  try {
+    if (!window.claude?.use) return;
+    db = await window.claude.use('db');
+    if (!db) return;
+    const snap = await db.doc('settings/main').get();
+    if (snap.exists) settings = snap.data();
+    render();
+  } catch { db = null; }
+})();
+render();
+</script>
+</body>
+</html>

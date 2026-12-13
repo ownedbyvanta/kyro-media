@@ -1,0 +1,14 @@
+{
+  "robot_vs_human": {"label": "Kyro robot vs a person at their PC", "envs": ["bedroom"], "length": [18, 35], "notes": "Camera cuts between them; product proof via screenshots."},
+  "news_broadcast": {"label": "Bot News Network: deadpan news about a Discord problem", "envs": ["studio"], "length": [20, 40]},
+  "pov_story": {"label": "POV mini-story with a narrator and chat messages", "envs": ["brand", "bedroom"], "length": [15, 30]},
+  "fake_support_chat": {"label": "A support chat that goes off the rails", "envs": ["brand"], "length": [15, 30]},
+  "before_after": {"label": "Before/after: messy server vs one with a bot", "envs": ["brand"], "length": [15, 25]},
+  "dev_horror": {"label": "Developer horror story: code errors, crashing host, 3 AM", "envs": ["bedroom", "city"], "length": [20, 40]},
+  "cyber_ad": {"label": "Cyberpunk cinematic ad", "envs": ["city"], "length": [15, 25]},
+  "feature_speedrun": {"label": "Fast feature demo: X things in Y seconds", "envs": ["brand"], "length": [15, 30]},
+  "mock_interview": {"label": "Mock job interview with a bot applying to moderate a server", "envs": ["studio", "brand"], "length": [20, 40]},
+  "debate": {"label": "Animated debate: code it yourself vs Kyro", "envs": ["studio"], "length": [20, 40]},
+  "price_check": {"label": "Verified price comparison", "envs": ["brand", "bedroom"], "length": [15, 30], "requires": "competitor facts"},
+  "server_simulation": {"label": "Discord server simulation: a raid, a nuke, a giveaway, told through chat", "envs": ["brand", "city"], "length": [20, 40]}
+}

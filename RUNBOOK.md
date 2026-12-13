@@ -1,0 +1,125 @@
+# Kyro Content Engine: runbook
+
+Every scheduled run follows this file. The engine makes original short videos for Kyro
+(kyrohosting.xyz, a free no-code Discord bot builder), uploads them to Buffer as drafts for TikTok
+and Instagram, keeps the publishing queue full, measures what works and adjusts.
+
+**Hard rules (never break these):**
+- Never publish directly. New posts are always created with `saveToDraft: true`. Drafts only become scheduled through step 6. Never use `shareNow` or `shareNext`.
+- Never invent facts, statistics, user counts, testimonials or prices. Every factual claim in a script cites an id in `state/facts.json`. A competitor fact is used only if its `checked` date is within 7 days (re-verify it otherwise).
+- Never mention a competitor's price unless it's a verified fact. BotGhost's prices are not public, so never state one.
+- Bots made with Kyro never mention Kyro. Don't show or imply "powered by Kyro" inside a user's bot.
+- Only upload videos that pass `qa.py`. Never delete or edit posts that the engine didn't create, except to schedule drafts (step 6) or when a dashboard request asks for it.
+- If something fails, log it (step 9) and carry on with what still works. Never retry a Buffer write blindly: check the post's current state first.
+
+Fixed ids:
+- Buffer organization: `6b15fdbc56640375c0e5aa7a`
+- TikTok channel (`kyrohosting`): `6b1e1c12ce80d47a49964413`
+- Instagram channel (`kyrohosting.xyz`, business): `6b1e1fb7ce80d47a499662e3`
+- Dashboard artifact slug: see `state/dashboard.json`
+
+Buffer limits on this account (free plan, verified 2026-12-13): **10 scheduled posts across the whole account** (not per channel), 3 channels, no draft cap seen (28 posts held fine). Metrics Buffer returns: views, reach, likes, comments, shares, saves (Instagram only), engagement rate, total and average watch time. Not available: profile visits, follows, link clicks, completion rate.
+
+---
+
+## 0. Set up (every run, fresh machine)
+```
+git clone --depth 1 https://github.com/ownedbyvanta/kyro-media /home/claude/kyro-media   # if not already there
+cd /home/claude/kyro-media && bash engine/setup.sh
+```
+
+## 1. Controls from the dashboard
+- `db_get` the doc `settings/main` on the dashboard artifact (slug in `state/dashboard.json`). If it exists, merge it over `state/settings.json` and save. The dashboard wins.
+- If `paused` is true: skip steps 4, 5 and 6 (no new videos, nothing newly scheduled), but still do 2, 3, 7, 8 and 9.
+
+## 2. Requests from the dashboard
+`db_list` the collection `requests`. For each doc with `status: "open"`:
+- `withdraw` (video id): delete that video's Buffer posts if they're still draft or scheduled (`delete_post`), then set the item's status to `withdrawn`.
+- `reschedule` (free text): find the post, and if the new time is valid (future, within the per-day limits) use `edit_post` with `mode: customScheduled`.
+- `make` (topic): add it to `state/strategy.json` → `ideas`, and use it in today's production if it fits.
+- `note`: add it to `state/strategy.json` → `lessons` as `{"text", "at", "from": "owner"}`.
+
+Then `db_write` the doc with `status: "done"` and a short `result`, and append `{at, kind, text, result}` to `state/requests.json`.
+
+## 3. Snapshot Buffer and collect metrics
+- `list_posts` with status `[scheduled, sending, draft, error]`, `first: 100`, sorted by dueAt. Save it to `state/buffer.json`: if the tool saved the result to a file (a "persisted-output" path), copy that file. Otherwise write a compact JSON list with just `id`, `channelId`, `status`, `dueAt`, `createdAt` and `assetId` (the first asset's id) for each post. The engine reads either.
+- `list_posts` with status `[sent]`, `includeMetrics: true`, `createdAt.start` = 21 days ago, `first: 100`. Save it to `state/sent.json` (same rule: copy the persisted file; otherwise a compact list that also keeps each post's `metrics`, `metricsUpdatedAt`, `sentAt` and `assets[].video.durationMs`).
+- `python3 engine/engine.py import-legacy state/buffer.json` and `... import-legacy state/sent.json` (adopts posts made outside the engine; safe to repeat).
+- `python3 engine/engine.py metrics state/sent.json`
+
+## 4. Make today's videos
+1. `python3 engine/engine.py brief` decides how many videos to make and which foundation each one belongs to (`make`: a list like `["A", "C"]`). Make exactly that many. Skip production for the day only if Buffer already holds at least twice `draftTarget` draft posts (the backlog is big enough).
+   - **A** (repeat what works): take the strongest pattern in `topLast7Days` (format, hook style, character pairing, mood) and make a **new** video in that pattern: a different situation, feature, setting or joke. Never the same video with new words. Set `parent` to the video it builds on.
+   - **B** (series and expansions): continue an active series in `series` (next episode, recurring characters, a follow-up on a question a past video raised) or start a new series when a concept clearly has legs. Set `series` and `episode`. Never continue a series flagged `retire`.
+   - **C** (experiments): use a format from `formatsNotTriedIn30Days`, or invent a new one (add it to `engine/catalog/formats.json`).
+   - While there's little data (`dataNote` says so), lean on variety: try different formats, moods and lengths, and note what each one is testing in `concept`.
+2. **Research before writing.** Do at least one WebSearch for something timely (Discord changes, problems server owners complain about, a trend in Discord or tech TikTok) and use it if it fits. Any new factual claim needs a source you fetched. Add it to `state/facts.json` as `{claim, value, source, checked: today, kind}` before a script uses it.
+3. Write each script to `engine/scripts/<YYYY-MM-DD>-<slug>.json` following **Script format** below. Then `python3 engine/engine.py add engine/scripts/<file>.json`.
+4. Render: `cd engine && python3 render.py scripts/<file>.json ../out/<id>.mp4`
+5. Check: `python3 qa.py ../out/<id>.mp4 scripts/<file>.json ../state/facts.json`. If it fails, fix the script (shorten lines, fix claims, adjust length) and re-render, at most twice. Then look at 3 stills yourself (`ffmpeg -ss <t> -i ... -frames:v 1 x.png` and Read them) for glitches: text running off screen, overlapping elements, unreadable captions. Record it: `python3 engine.py set <id> qa '<qa json>'` and set `status` to `rendered` or `qa_failed`.
+
+## 5. Upload as drafts (idempotent)
+For each video with `status: rendered` and no Buffer post ids yet:
+1. `python3 engine/publish.py relay ../out/<id>.mp4 [more...]` prints public URLs.
+2. `upload_asset` with `url` and `name: <id>.mp4`. Wait until its status is `ready` (`list_assets`).
+3. Create the **TikTok draft**: `create_post` with `channelId` TikTok, `schedulingType: automatic`, `saveToDraft: true`, `text` = `captions.tiktok`, `assets: [{video: {id}}]`, `metadata.tiktok: {isAiGenerated: true}`.
+4. Create the **Instagram draft**: same with `channelId` Instagram, `text` = `captions.instagram`, `metadata.instagram: {type: "reel", shouldShareToFeed: true, isAiGenerated: true}`.
+5. Check that both returned `status: "draft"`. Record each right away (so a crash can't cause duplicates):
+   `python3 engine/engine.py set <id> posts.tiktok '{"id": "...", "status": "draft", "assetId": "..."}'` (same for instagram), plus `video` (the asset's `source` URL), `thumbnail`, `uploadedAt` and `status: "uploaded"`.
+6. Afterwards: `python3 engine/publish.py clear`.
+
+## 6. Keep the schedule full
+- Refresh `state/buffer.json` (as in step 3) and run `python3 engine/engine.py queue state/buffer.json`.
+- For each action: `edit_post` with `postId`, `mode: "customScheduled"`, `dueAt` from the action, and `saveToDraft: false`. Check the response says `scheduled` with that `dueAt`. Then set `posts.<platform>.status` to `scheduled` and `posts.<platform>.dueAt` on the library item (find it by post id).
+- The planner never goes over the 10-post cap or 2 posts a day per platform, only starts a video when every platform it's going to fits, and pairs TikTok and Instagram in the same slot where possible. Trust it; don't schedule anything it didn't list.
+
+## 7. Weekly review (Mondays, or when the run is the weekly one)
+1. `python3 engine/engine.py weekly` gives per-platform numbers by format, foundation, series, characters and mood, plus the best and worst videos.
+2. Write `state/reports/<YYYY>-W<ww>.md` answering, **separately for TikTok and Instagram**: best concepts, hooks, styles, character pairings and topics; which videos got meaningful engagement (shares, saves, watch time, not just views); what underperformed; what to repeat; what to drop; and which new experiments to run. Use numbers, and say plainly when there's too little data to conclude anything.
+3. Update `state/strategy.json`: `lessons` (dated, short), `series` (start, continue, or add to `retired`), `ideas`. Only change `allocation` in `state/settings.json` when there are at least 10 measured videos per platform. Move at most 10 points a week, and write the change into both the report and the dashboard settings doc (`db_write settings/main`).
+4. Re-verify every competitor fact in `state/facts.json` (search, then fetch the source). Update `checked`, or remove the fact if it changed or can't be confirmed.
+
+## 8. Dashboard
+1. For each video rendered this run that passed QA: make a thumbnail, `ffmpeg -loglevel error -y -ss 1.2 -i out/<id>.mp4 -frames:v 1 -vf scale=360:-1 -q:v 4 out/<id>.jpg`, then `python3 engine/engine.py set <id> mediaFile '"media/<id>.mp4"'` and `... thumbFile '"media/<id>.jpg"'`.
+2. `python3 engine/build_dashboard.py`
+3. Republish to the dashboard artifact (slug in `state/dashboard.json`): `list_files` first, then `publish_files` with `mode: "patch"`, `files` = `data.json` (`as: "data.json"`) plus this run's `out/<id>.mp4` and `out/<id>.jpg` (`as: "media/<id>.mp4"` / `"media/<id>.jpg"`). The page can't load anything from other sites, so previews only work for files published this way.
+4. Keep the artifact lean: if it holds more than 60 videos, pass the oldest ones in `remove` (both .mp4 and .jpg) and set their `mediaFile`/`thumbFile` to null.
+
+## 9. Save and log
+Append to `state/runs.json`: `{"at", "kind": "daily"|"weekly", "ok", "summary", "made", "uploaded", "scheduled", "errors": [...]}`. Then commit everything except `out/` and models to `main` and push (`git -c push.negotiate=true push`). If the push is rejected, pull with `--rebase` and push again.
+
+---
+
+## Script format
+```json
+{
+  "id": "2026-12-14-cancel-sub",
+  "title": "Cancel your bot subscription",
+  "foundation": "A | B | C",
+  "format": "robot_vs_human (a key in engine/catalog/formats.json)",
+  "series": "optional series name", "episode": 2, "parent": "optional id it builds on",
+  "topic": "pricing | anti-nuke | tickets | branding | ...",
+  "concept": "one or two sentences: the idea and what this video is testing",
+  "hook": "on-screen hook, max 70 characters, readable in 1 second",
+  "mood": "chill | hype | tense | news",
+  "cast": { "kyro": {"char": "robot", "voice": "kyro"}, "dev": {...copy from engine/catalog/characters.json...} },
+  "scenes": [
+    {"env": "bedroom | studio | city | brand", "desk": true, "positions": {"dev": "left", "kyro": "right"},
+     "beats": [
+       {"who": "kyro", "line": "Spoken line (max ~14 words)", "mood": "normal|happy|surprised|angry|wink|sad", "gesture": "point|wave|shrug|cheer|facepalm", "react": {"dev": "surprised"}},
+       {"who": "dev", "line": "...", "overlay": {"type": "screenshot", "src": "overview-dark | analytics-dark | blocks-dark | branding-dark | features-dark | market-dark", "caption": "..."}},
+       {"overlay": {"type": "price", "title": "Price check", "rows": [{"name": "Bot Studio for Discord", "price": "$9.99", "note": "Steam, Windows app", "fact": "dbs_price"}, {"name": "Kyro", "price": "$0", "note": "Free plan", "highlight": true}], "source": "Steam store page · checked Dec 13, 2026"}, "hold": 3},
+       {"overlay": {"type": "logo", "text": "Make your own Discord bot", "url": "kyrohosting.xyz", "sub": "Free to start · no code"}, "hold": 2.4, "sfx": "ding"}
+     ]}
+  ],
+  "claims": [{"text": "Kyro has a free plan", "fact": "kyro_free"}],
+  "captions": {
+    "tiktok": "lowercase, casual, 1-2 short lines + kyrohosting.xyz + 5 hashtags",
+    "instagram": "Sentence case. Hook line, 2-3 short lines of value, CTA with 'kyrohosting.xyz (link in bio)', 8-9 hashtags"
+  }
+}
+```
+Overlay types: `text` (big words), `screenshot` (real Kyro dashboard), `price` (every non-Kyro row needs `fact`; the price must appear in that fact's `value`), `chat` (`messages: [{name, text, bot?, color?}]`), `code` (`lines`, `error_line`), `error` (`title`, `text`), `list` (`title`, `items`), `logo` (end card, required as the last beat).
+Voices: `kyro`, `narrator`, `dev`, `girl`, `reporter`, `support`, `boss`, `friend`. A beat with `who: "narrator"` has no character on screen.
+
+**Writing well:** open on the conflict or the payoff within the first line (no "Hey guys", no intro). Short lines, real situations server owners recognise, a joke or a turn every few seconds, and a clear payoff showing the product. 15–45 s. End on the logo card. Keep each recurring character's personality from `characters.json`.

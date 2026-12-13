@@ -1,0 +1,21 @@
+{
+  "id": "test-robot",
+  "title": "Cancel your subscription",
+  "hook": "POV: your bot costs more than your Netflix",
+  "mood": "hype",
+  "cast": {
+    "kyro": {"char": "robot", "voice": "kyro"},
+    "dev": {"char": "human", "voice": "dev", "look": {"skin": "#e0ac69", "hair": "#1f1a17", "hairStyle": "cap", "shirt": "#ef4444"}}
+  },
+  "scenes": [
+    {"env": "bedroom", "desk": true, "positions": {"dev": "left", "kyro": "right"}, "beats": [
+      {"who": "kyro", "line": "Cancel your bot subscription.", "mood": "angry", "gesture": "point", "react": {"dev": "surprised"}},
+      {"who": "dev", "line": "Are you crazy? I make all my Discord bots with it!", "mood": "angry", "gesture": "shrug"},
+      {"who": "kyro", "line": "Then make them for free. Look.", "mood": "happy", "gesture": "wave", "overlay": {"type": "screenshot", "src": "overview-dark", "caption": "Your bot, your name, your logo"}}
+    ]},
+    {"env": "brand", "positions": {"kyro": "center"}, "beats": [
+      {"who": "kyro", "line": "Moderation, tickets, levels and anti-nuke. No code.", "mood": "happy", "overlay": {"type": "list", "title": "Built in", "items": ["Moderation", "Tickets", "Levels", "Anti-nuke"]}},
+      {"overlay": {"type": "logo", "text": "Make your own Discord bot"}, "hold": 2.4, "sfx": "ding"}
+    ]}
+  ]
+}
