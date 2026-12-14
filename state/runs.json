@@ -8,5 +8,19 @@
   "uploaded": 4,
   "scheduled": 0,
   "errors": []
+ },
+ {
+  "at": "2026-12-14T05:23:00Z",
+  "kind": "weekly",
+  "ok": true,
+  "summary": "No production: Buffer holds 24 drafts (= 2x draftTarget 12). Queue over cap (11/10 scheduled), nothing scheduled. Weekly review W51 written: too little data, allocation unchanged; competitor facts re-verified. Fixed queue planner crash on qa stored as 'pass'. 7 Instagram posts in error (Meta outage) since 05:31 UTC.",
+  "made": 0,
+  "uploaded": 0,
+  "scheduled": 0,
+  "errors": [
+   "engine.py queue crashed: library qa stored as string 'pass' (fixed)",
+   "7 Instagram posts failed in Buffer 05:31-05:38 UTC (Meta outage / network issue); not retried",
+   "11 posts scheduled vs 10-post cap (not created by this run)"
+  ]
  }
 ]

@@ -188,7 +188,9 @@ def queue_plan(dump, settings=None, at: datetime | None = None) -> dict:
     def priority(vid):
         it = lib['items'].get(vid, {})
         # engine videos that passed QA first, then oldest drafts
-        return (0 if it.get('qa', {}).get('pass') else 1 if vid in lib['items'] else 2, order[vid])
+        qa = it.get('qa') or {}
+        passed = qa.get('pass') if isinstance(qa, dict) else str(qa).lower() == 'pass'
+        return (0 if passed else 1 if vid in lib['items'] else 2, order[vid])
 
     queue = sorted(groups, key=priority)
     actions = []

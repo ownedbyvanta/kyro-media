@@ -1,1 +1,22 @@
-{"series": {}, "lessons": [], "retired": []}
+{
+ "series": {
+  "bot-news-network": {
+   "status": "active",
+   "episodes": 1,
+   "note": "ep.1 2026-12-13-bnn-3am-nuke scheduled 14 Dec; judge in W52"
+  }
+ },
+ "lessons": [
+  {
+   "text": "W51: no engine video has metrics yet; legacy baseline is TikTok avg 87 views / 1.8 s watch, Instagram avg 35 views / 3.9 s watch. Judge styles from W52.",
+   "at": "2026-12-14",
+   "from": "weekly"
+  },
+  {
+   "text": "TikTok viewers leave in ~2 s on legacy clips: the first second matters most; keep hooks visual and in frame 1.",
+   "at": "2026-12-14",
+   "from": "weekly"
+  }
+ ],
+ "retired": []
+}
