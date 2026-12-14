@@ -12,6 +12,11 @@ Preview first with `stills(draw, [times], '/tmp/x.jpg')` and look at it.
 | phone POV mock UI | s_phone.py | relatable pain, first person | af_bella | tension, drop on payoff |
 | neon kinetic type | s_neon.py | bold claim, text only, no voice | none | synthwave 120 BPM, cuts on the beat |
 | notebook doodle | s_notebook.py | objection ("what's the catch?"), honesty | am_michael | lo-fi 84 BPM |
+| mock-UI speed tour | s_tour.py | challenge / live countdown | af_heart | trap 140 BPM, cuts every 6 beats |
+| isometric infographic | s_iso.py | a number that hurts ("7 bots, needs 1") | bf_emma | pop plucks 118 BPM |
+| clay stop-motion | s_clay.py | curiosity brag ("my bot earned its own upgrade") | af_bella | marimba 112 BPM |
+| paper ransom stop-motion | s_ransom.py | creepy misdirect, then wholesome flip | am_onyx then af_heart | tension, then music box |
+| green CRT terminal | s_term.py | developer POV pain | am_adam | dark synth 100 BPM |
 Copy a style file to make a new video in that style (change the script, scenes and topic).
 
 ## Rules from the research
@@ -23,7 +28,8 @@ Copy a style file to make a new video in that style (change the script, scenes a
   through situations, not through "no cap" or "bestie". Lowercase TikTok captions are fine.
 - **Voice:** most natural Kokoro voices are af_heart and af_bella; am_michael and am_fenrir for male. Write how people talk
   (contractions, short clauses); spell out awkward words ("Kyro hosting dot X Y Z"). Voices go through the mastering chain in core.py.
-- **Screenshots vs mock UI:** animated mock UI for motion and clarity, plus at least one real screenshot as proof where it helps.
+- **No dashboard screenshots.** Cropped screenshots are unreadable on a phone (owner feedback, Dec 14). Build big, simple, animated
+  mock UI instead (see the panels in s_tour.py): one idea per panel, text 40 px or larger, real feature names only, no invented numbers.
 - **Honesty sells:** saying the catch out loud (free bots sleep after 5 days) builds trust. Only verified facts (`state/facts.json`).
 - **CTA:** a concrete next step plus a verified incentive: free plan, $5 credit on sign-up, kyrohosting.xyz (link in bio).
 
@@ -36,3 +42,26 @@ Copy a style file to make a new video in that style (change the script, scenes a
   Slower (70–90) only when the story needs tension or calm.
 - Suspense: cut the music for ~0.35 s before the payoff (`music(..., drop=t)`), then hit. Sync sound effects to on-screen events.
 - Levels: music ducks ~14 dB under the voice and comes back in pauses; final mix loudness-normalized to -14 LUFS (render does this).
+
+## Competitor scan (Dec 14, 2026)
+- **BotGhost** (biggest no-code bot maker): site says "the free no-code Discord bot maker", "2M+ bots created", "yours, not a shared bot
+  like MEE6/Dyno/Carl-bot", "under 5 minutes". Its TikTok is weak (its own "how to get free premium" clip: ~2.7k views, 113 likes) and the
+  site links no TikTok/Instagram at all. Its YouTube leans on speed tutorials ("bot in under 60 seconds").
+- **MEE6** now sells your own bot with your name, avatar, banner and bio plus an AI "Bot Maker". So "your branding" alone is not unique:
+  pair it with something they don't lead with (free plan with every module, one bot replacing many, bot rewards, honesty).
+- **Bot Designer for Discord**: free, mobile app (Android/iOS), BDScript. **YourBot**: a custom bot needs Premium. **SCNX**: your bot's name, 24/7.
+- **What's on TikTok in this niche:** almost all creator tutorials (many languages: Spanish, German, Turkish, Indonesian), "how to make
+  your own bot on phone", and people selling custom bots. Almost no entertainment-first brand content: that's our gap.
+- **Discord culture to borrow (safely):** scam-bot @everyone raids (recognizable), "keep memes out of #general", mods asleep, raids at 3 AM.
+  Avoid "Discord mod" stereotype memes (they lean on grooming jokes) and politics (the 2026 age-verification backlash).
+- Never state a competitor price that isn't in `state/facts.json`, never say a competitor is bad: show why yours is better.
+
+## Rotation rules (enforced by the brief)
+- `brief` lists `recentStyles`, `recentHooks`, `recentTopics` and `studioStyles`. A new video must not reuse any of the last 3 styles,
+  the last 3 hook types or the last 4 topics.
+- At least one video in every 3 runs is a **brand-new style**: copy the closest `s_*.py`, change the look completely (palette, shapes,
+  motion language, type, music bed), and add it to the table above. Ideas not done yet: risograph print, blueprint/schematic, comic-book
+  panels, vaporwave mall, weather-report parody, nature-documentary narration, sports commentary, cooking-show recipe, cinema trailer,
+  receipt printer, museum exhibit, horoscope, unboxing, before/after split screen, "explain it like a 5 year old" crayon drawing.
+- Topics still unused as of Dec 14: applications, levels/streaks, giveaways, economy, family, welcome journeys, anti-raid/join gate,
+  backups, confessions, starboard, the 13 free tools page, the creator shop/templates.

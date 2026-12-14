@@ -1,17 +1,123 @@
 {
-  "kyro_free": {"claim": "Kyro has a free plan: one fully branded bot with every module", "value": "$0", "source": "kyrohosting.xyz (site copy, apps/web/src/seo/data.js)", "checked": "2026-12-13", "kind": "kyro"},
-  "kyro_pro_price": {"claim": "Kyro Pro costs $5.99 a month (monthly plan)", "value": "$5.99/mo", "source": "kyrohosting.xyz/pricing (apps/web/src/lib/pricing.ts)", "checked": "2026-12-13", "kind": "kyro"},
-  "kyro_max_price": {"claim": "Kyro Max costs $16.99 a month (monthly plan)", "value": "$16.99/mo", "source": "kyrohosting.xyz/pricing (apps/web/src/lib/pricing.ts)", "checked": "2026-12-13", "kind": "kyro"},
-  "kyro_bots_per_plan": {"claim": "Free includes 1 bot, Pro up to 5, Max up to 10", "value": "1 / 5 / 10", "source": "apps/api/src/util.ts PLAN_LIMITS", "checked": "2026-12-13", "kind": "kyro"},
-  "kyro_no_code": {"claim": "Everything is set up from a dashboard; coding with KyroScript is optional", "value": "no code", "source": "kyrohosting.xyz FAQ", "checked": "2026-12-13", "kind": "kyro"},
-  "kyro_commands": {"claim": "Kyro bots come with 450+ commands", "value": "450+ commands", "source": "kyrohosting.xyz/free-discord-bot", "checked": "2026-12-13", "kind": "kyro"},
-  "kyro_branding": {"claim": "Your bot has your name, picture, banner and bio; bots never mention Kyro", "value": "your brand", "source": "Kyro product rule (no 'powered by' in anything a bot sends)", "checked": "2026-12-13", "kind": "kyro"},
-  "kyro_sleep": {"claim": "Free bots sleep after 5 days with no use (one click wakes them); Pro and Max bots never sleep", "value": "5 days", "source": "kyrohosting.xyz FAQ", "checked": "2026-12-13", "kind": "kyro"},
-  "kyro_signup_credit": {"claim": "New accounts get $5 of Kyro credit", "value": "$5 credit", "source": "kyrohosting.xyz/free-discord-bot", "checked": "2026-12-13", "kind": "kyro"},
-  "kyro_modules": {"claim": "Built-in modules include moderation, anti-nuke with restore, tickets, applications, levels, welcome journeys, birthdays, giveaways, streaks, economy and family", "value": "modules", "source": "Kyro modules list (apps/runtime/src/modules)", "checked": "2026-12-13", "kind": "kyro"},
-  "kyro_bot_rewards": {"claim": "Bots used by 20+ people with 100+ commands a day earn their owner free Pro the next day", "value": "free Pro", "source": "Kyro bot rewards (apps/api/src/rewards.ts)", "checked": "2026-12-13", "kind": "kyro"},
-  "kyro_tools": {"claim": "13 free Discord tools at kyrohosting.xyz/tools, no login", "value": "13 tools", "source": "kyrohosting.xyz/tools", "checked": "2026-12-13", "kind": "kyro"},
-  "dbs_price": {"claim": "Bot Studio for Discord costs $9.99 on Steam (Windows app)", "value": "$9.99", "source": "store.steampowered.com/app/1118380", "checked": "2026-12-13", "kind": "competitor", "competitor": "Bot Studio for Discord"},
-  "botghost_premium_paid": {"claim": "BotGhost Premium is a paid monthly or yearly subscription, per bot or for unlimited bots; prices are only shown inside its dashboard", "value": "paid subscription", "source": "botghost.com/docs/premium/premium-and-priority-hosting-plans", "checked": "2026-12-13", "kind": "competitor", "competitor": "BotGhost"},
-  "dev_hiring_cost": {"claim": "Hiring a Discord bot developer on Fiverr runs about $70 to $380 per project (2026 guide)", "value": "$70-$380", "source": "fiverr.com/resources/guides/costs/discord-bot-developer (Feb 2026)", "checked": "2026-12-13", "kind": "market"}
+ "kyro_free": {
+  "claim": "Kyro has a free plan: one fully branded bot with every module",
+  "value": "$0",
+  "source": "kyrohosting.xyz (site copy, apps/web/src/seo/data.js)",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "kyro_pro_price": {
+  "claim": "Kyro Pro costs $5.99 a month (monthly plan)",
+  "value": "$5.99/mo",
+  "source": "kyrohosting.xyz/pricing (apps/web/src/lib/pricing.ts)",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "kyro_max_price": {
+  "claim": "Kyro Max costs $16.99 a month (monthly plan)",
+  "value": "$16.99/mo",
+  "source": "kyrohosting.xyz/pricing (apps/web/src/lib/pricing.ts)",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "kyro_bots_per_plan": {
+  "claim": "Free includes 1 bot, Pro up to 5, Max up to 10",
+  "value": "1 / 5 / 10",
+  "source": "apps/api/src/util.ts PLAN_LIMITS",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "kyro_no_code": {
+  "claim": "Everything is set up from a dashboard; coding with KyroScript is optional",
+  "value": "no code",
+  "source": "kyrohosting.xyz FAQ",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "kyro_commands": {
+  "claim": "Kyro bots come with 450+ commands",
+  "value": "450+ commands",
+  "source": "kyrohosting.xyz/free-discord-bot",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "kyro_branding": {
+  "claim": "Your bot has your name, picture, banner and bio; bots never mention Kyro",
+  "value": "your brand",
+  "source": "Kyro product rule (no 'powered by' in anything a bot sends)",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "kyro_sleep": {
+  "claim": "Free bots sleep after 5 days with no use (one click wakes them); Pro and Max bots never sleep",
+  "value": "5 days",
+  "source": "kyrohosting.xyz FAQ",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "kyro_signup_credit": {
+  "claim": "New accounts get $5 of Kyro credit",
+  "value": "$5 credit",
+  "source": "kyrohosting.xyz/free-discord-bot",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "kyro_modules": {
+  "claim": "Built-in modules include moderation, anti-nuke with restore, tickets, applications, levels, welcome journeys, birthdays, giveaways, streaks, economy and family",
+  "value": "modules",
+  "source": "Kyro modules list (apps/runtime/src/modules)",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "kyro_bot_rewards": {
+  "claim": "Bots used by 20+ people with 100+ commands a day earn their owner free Pro the next day",
+  "value": "free Pro",
+  "source": "Kyro bot rewards (apps/api/src/rewards.ts)",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "kyro_tools": {
+  "claim": "13 free Discord tools at kyrohosting.xyz/tools, no login",
+  "value": "13 tools",
+  "source": "kyrohosting.xyz/tools",
+  "checked": "2026-12-13",
+  "kind": "kyro"
+ },
+ "dbs_price": {
+  "claim": "Bot Studio for Discord costs $9.99 on Steam (Windows app)",
+  "value": "$9.99",
+  "source": "store.steampowered.com/app/1118380",
+  "checked": "2026-12-13",
+  "kind": "competitor",
+  "competitor": "Bot Studio for Discord"
+ },
+ "botghost_premium_paid": {
+  "claim": "BotGhost Premium is a paid monthly or yearly subscription, per bot or for unlimited bots; prices are only shown inside its dashboard",
+  "value": "paid subscription",
+  "source": "botghost.com/docs/premium/premium-and-priority-hosting-plans",
+  "checked": "2026-12-13",
+  "kind": "competitor",
+  "competitor": "BotGhost"
+ },
+ "dev_hiring_cost": {
+  "claim": "Hiring a Discord bot developer on Fiverr runs about $70 to $380 per project (2026 guide)",
+  "value": "$70-$380",
+  "source": "fiverr.com/resources/guides/costs/discord-bot-developer (Feb 2026)",
+  "checked": "2026-12-13",
+  "kind": "market"
+ },
+ "kyro_birthdays": {
+  "claim": "Members register their birthday once (month and day); on the day the bot announces it in the server's chosen channel and can give a birthday role; anyone can make theirs private",
+  "value": "birthdays",
+  "source": "Kyro birthdays module (apps/runtime/src/modules/birthdays.ts)",
+  "checked": "2026-12-14",
+  "kind": "kyro"
+ },
+ "kyro_blocks_code": {
+  "claim": "Custom commands and scripts can be built with drag-and-drop blocks or written as code (KyroScript), and you can switch between the two",
+  "value": "blocks or code",
+  "source": "Kyro dashboard script editor (Code | Blocks toggle)",
+  "checked": "2026-12-14",
+  "kind": "kyro"
+ }
 }

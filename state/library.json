@@ -2,7 +2,7 @@
  "items": {
   "legacy-a9031304": {
    "id": "legacy-a9031304",
-   "title": "👉 KyroHosting.xyz",
+   "title": "\ud83d\udc49 KyroHosting.xyz",
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-11-27T00:41:46.000Z",
@@ -39,7 +39,7 @@
   },
   "legacy-a903130b": {
    "id": "legacy-a903130b",
-   "title": "👉 KyroHosting.xyz",
+   "title": "\ud83d\udc49 KyroHosting.xyz",
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-11-27T00:41:22.000Z",
@@ -76,7 +76,7 @@
   },
   "legacy-a903130e": {
    "id": "legacy-a903130e",
-   "title": "👉 KyroHosting.xyz",
+   "title": "\ud83d\udc49 KyroHosting.xyz",
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-11-27T00:40:59.000Z",
@@ -113,7 +113,7 @@
   },
   "legacy-a9031305": {
    "id": "legacy-a9031305",
-   "title": "👉 KyroHosting.xyz",
+   "title": "\ud83d\udc49 KyroHosting.xyz",
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-11-27T00:40:39.000Z",
@@ -150,7 +150,7 @@
   },
   "legacy-a9031306": {
    "id": "legacy-a9031306",
-   "title": "👉 KyroHosting.xyz",
+   "title": "\ud83d\udc49 KyroHosting.xyz",
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-11-27T00:40:16.000Z",
@@ -187,7 +187,7 @@
   },
   "legacy-a9031308": {
    "id": "legacy-a9031308",
-   "title": "👉 KyroHosting.xyz",
+   "title": "\ud83d\udc49 KyroHosting.xyz",
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-11-27T00:39:57.000Z",
@@ -224,7 +224,7 @@
   },
   "legacy-a9031303": {
    "id": "legacy-a9031303",
-   "title": "👉 KyroHosting.xyz",
+   "title": "\ud83d\udc49 KyroHosting.xyz",
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-11-27T00:39:44.000Z",
@@ -261,7 +261,7 @@
   },
   "legacy-a9031309": {
    "id": "legacy-a9031309",
-   "title": "👉 KyroHosting.xyz",
+   "title": "\ud83d\udc49 KyroHosting.xyz",
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-11-27T00:39:36.000Z",
@@ -298,7 +298,7 @@
   },
   "legacy-a903130d": {
    "id": "legacy-a903130d",
-   "title": "👉 KyroHosting.xyz",
+   "title": "\ud83d\udc49 KyroHosting.xyz",
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-11-27T00:38:10.000Z",
@@ -335,7 +335,7 @@
   },
   "legacy-a9031307": {
    "id": "legacy-a9031307",
-   "title": "👉 KyroHosting.xyz",
+   "title": "\ud83d\udc49 KyroHosting.xyz",
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-11-27T00:38:04.000Z",
@@ -1044,7 +1044,7 @@
   },
   "legacy-5ecf1925": {
    "id": "legacy-5ecf1925",
-   "title": "Streamers, your chat never knows you’re live",
+   "title": "Streamers, your chat never knows you\u2019re live",
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-12-13T05:16:54Z",
@@ -1109,7 +1109,7 @@
     }
    ],
    "captions": {
-    "tiktok": "he almost paid $380 for a discord bot 💀\nmake your own for free → kyrohosting.xyz\n#discord #discordbot #discordserver #nocode #kyro",
+    "tiktok": "he almost paid $380 for a discord bot \ud83d\udc80\nmake your own for free \u2192 kyrohosting.xyz\n#discord #discordbot #discordserver #nocode #kyro",
     "instagram": "He almost paid $380 for a Discord bot.\n\nFreelancers charge $70-$380 per bot project. With Kyro you build your own bot with your name and logo, no code, on a free plan.\n\nMake yours at kyrohosting.xyz (link in bio)\n\n#discord #discordbot #discordserver #discordcommunity #nocode #botdeveloper #gamingcommunity #servers"
    },
    "script": "engine/scripts/2026-12-13-hire-a-dev.json",
@@ -1169,7 +1169,7 @@
     }
    ],
    "captions": {
-    "tiktok": "bot news network ep. 1: the 3am nuke 📰\nmake a bot that stays awake → kyrohosting.xyz\n#discord #discordserver #discordbot #antinuke #discordmod",
+    "tiktok": "bot news network ep. 1: the 3am nuke \ud83d\udcf0\nmake a bot that stays awake \u2192 kyrohosting.xyz\n#discord #discordserver #discordbot #antinuke #discordmod",
     "instagram": "Bot News Network, episode 1: the 3 AM nuke.\n\nOne new admin, forty channels gone. A protection module catches mass deletes before the damage spreads.\n\nBuild your own protected bot at kyrohosting.xyz (link in bio)\n\n#discord #discordserver #discordbot #discordmod #antinuke #servers #gamingcommunity #discordcommunity"
    },
    "script": "engine/scripts/2026-12-13-bnn-3am-nuke.json",
@@ -1262,7 +1262,7 @@
    "title": "POV: 2 AM raid",
    "foundation": "C",
    "format": "studio:phone",
-   "style": "phone-screen mock UI + real screenshot",
+   "style": "phone-screen mock UI",
    "hookType": "relatable POV pain",
    "topic": "moderation / branding",
    "music": "tension, drop on the ban",
@@ -1275,12 +1275,12 @@
     "tiktok": {
      "id": "6b1f840abee0e9daae24f233",
      "status": "draft",
-     "assetId": "6b1f83faee74fb26b3c275ca"
+     "assetId": "6b1f889a936793d3fd2adb6d"
     },
     "instagram": {
      "id": "6b1f840cbee0e9daae24f238",
      "status": "draft",
-     "assetId": "6b1f83faee74fb26b3c275ca"
+     "assetId": "6b1f889a936793d3fd2adb6d"
     }
    },
    "mediaFile": "media/ad-phone.mp4",
@@ -1346,6 +1346,151 @@
    "mediaFile": "media/ad-notebook.mp4",
    "updatedAt": "2026-12-14T05:52:58.897900+00:00",
    "thumbFile": "media/ad-notebook.jpg"
+  },
+  "ad-tour": {
+   "id": "ad-tour",
+   "title": "Whole dashboard in 15 seconds",
+   "foundation": "C",
+   "format": "studio:tour",
+   "style": "mock-UI speed tour, countdown",
+   "hookType": "challenge / timer",
+   "topic": "overview of the product",
+   "music": "trap 140 BPM",
+   "length": 23.8,
+   "createdAt": "2026-12-14T06:16:30Z",
+   "status": "draft",
+   "qa": "pass",
+   "script": "engine/studio/s_tour.py",
+   "mediaFile": "media/ad-tour.mp4",
+   "thumbFile": "media/ad-tour.jpg",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f89be5764005428c26290",
+     "status": "draft",
+     "assetId": "6b1f889475ca88f1d01d2fd7"
+    },
+    "instagram": {
+     "id": "6b1f89becc218f1d97ee1911",
+     "status": "draft",
+     "assetId": "6b1f889475ca88f1d01d2fd7"
+    }
+   }
+  },
+  "ad-iso": {
+   "id": "ad-iso",
+   "title": "Your server has 7 bots, it needs 1",
+   "foundation": "C",
+   "format": "studio:iso",
+   "style": "flat isometric infographic",
+   "hookType": "painful number",
+   "topic": "consolidation: all modules in one bot",
+   "music": "pop plucks 118 BPM",
+   "length": 18.2,
+   "createdAt": "2026-12-14T06:16:30Z",
+   "status": "draft",
+   "qa": "pass",
+   "script": "engine/studio/s_iso.py",
+   "mediaFile": "media/ad-iso.mp4",
+   "thumbFile": "media/ad-iso.jpg",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f89becc218f1d97ee1913",
+     "status": "draft",
+     "assetId": "6b1f889575ca88f1d01d2fd8"
+    },
+    "instagram": {
+     "id": "6b1f89bf409ff95798b5e7ae",
+     "status": "draft",
+     "assetId": "6b1f889575ca88f1d01d2fd8"
+    }
+   }
+  },
+  "ad-clay": {
+   "id": "ad-clay",
+   "title": "My bot earned its own upgrade",
+   "foundation": "C",
+   "format": "studio:clay",
+   "style": "clay stop-motion",
+   "hookType": "curiosity brag",
+   "topic": "bot rewards",
+   "music": "marimba 112 BPM",
+   "length": 16.7,
+   "createdAt": "2026-12-14T06:16:30Z",
+   "status": "draft",
+   "qa": "pass",
+   "script": "engine/studio/s_clay.py",
+   "mediaFile": "media/ad-clay.mp4",
+   "thumbFile": "media/ad-clay.jpg",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f89bf5764005428c26292",
+     "status": "draft",
+     "assetId": "6b1f889627e599f27e6885e1"
+    },
+    "instagram": {
+     "id": "6b1f89bfbee0e9daae267f44",
+     "status": "draft",
+     "assetId": "6b1f889627e599f27e6885e1"
+    }
+   }
+  },
+  "ad-ransom": {
+   "id": "ad-ransom",
+   "title": "We know when your birthday is",
+   "foundation": "C",
+   "format": "studio:ransom",
+   "style": "paper cut-out ransom stop-motion",
+   "hookType": "creepy misdirect, then wholesome flip",
+   "topic": "birthdays module",
+   "music": "tension, then music box",
+   "length": 20.4,
+   "createdAt": "2026-12-14T06:16:30Z",
+   "status": "draft",
+   "qa": "pass",
+   "script": "engine/studio/s_ransom.py",
+   "mediaFile": "media/ad-ransom.mp4",
+   "thumbFile": "media/ad-ransom.jpg",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f89c0cc218f1d97ee1917",
+     "status": "draft",
+     "assetId": "6b1f8898485fe0072f215c0d"
+    },
+    "instagram": {
+     "id": "6b1f89c0cc218f1d97ee1918",
+     "status": "draft",
+     "assetId": "6b1f8898485fe0072f215c0d"
+    }
+   }
+  },
+  "ad-term": {
+   "id": "ad-term",
+   "title": "3 weekends on a ticket bot",
+   "foundation": "C",
+   "format": "studio:term",
+   "style": "green CRT terminal",
+   "hookType": "developer POV pain",
+   "topic": "modules + blocks or code, hosted",
+   "music": "dark synth 100 BPM",
+   "length": 19.5,
+   "createdAt": "2026-12-14T06:16:30Z",
+   "status": "draft",
+   "qa": "pass",
+   "script": "engine/studio/s_term.py",
+   "mediaFile": "media/ad-term.mp4",
+   "thumbFile": "media/ad-term.jpg",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f89c0bee0e9daae267f46",
+     "status": "draft",
+     "assetId": "6b1f8899485fe0072f215c0e"
+    },
+    "instagram": {
+     "id": "6b1f89c1409ff95798b5e7af",
+     "status": "draft",
+     "assetId": "6b1f8899485fe0072f215c0e"
+    }
+   }
   }
  }
 }

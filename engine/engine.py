@@ -321,6 +321,11 @@ def brief(at: datetime | None = None) -> dict:
         'lessons': strategy.get('lessons', [])[-12:],
         'retired': strategy.get('retired', []),
         'lengthRange': [settings['minLength'], settings['maxLength']],
+        # creative rotation: never repeat the last styles/hooks; list every studio style that exists
+        'recentStyles': [it.get('style') for it in sorted(items, key=lambda x: x.get('createdAt') or '', reverse=True) if it.get('style')][:6],
+        'recentHooks': [it.get('hookType') for it in sorted(items, key=lambda x: x.get('createdAt') or '', reverse=True) if it.get('hookType')][:6],
+        'recentTopics': [it.get('topic') for it in sorted(items, key=lambda x: x.get('createdAt') or '', reverse=True) if it.get('topic')][:8],
+        'studioStyles': sorted(f[2:-3] for f in os.listdir(os.path.join(os.path.dirname(CATALOG), 'studio')) if f.startswith('s_') and f.endswith('.py')),
     }
 
 

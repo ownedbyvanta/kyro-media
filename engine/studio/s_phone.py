@@ -25,7 +25,6 @@ SPAM = [('free_nitro_bot', '@everyone FREE NITRO >> claim-gift.link'), ('xX_raid
         ('xX_raid_Xx', 'dm me for free robux'), ('free_nitro_bot', '@everyone FREE NITRO >> claim-gift.link'), ('spam2009', 'hello hello hello hello hello'), ('xX_raid_Xx', 'this server is mine now lol')]
 NOTIF = [('#general', 'free_nitro_bot: @everyone FREE NITRO'), ('#memes', 'xX_raid_Xx: JOIN NOW discord.gg/...'), ('#art', 'free_nitro_bot: you won a giveaway'),
          ('#clips', 'spam2009: hello hello hello'), ('#welcome', 'xX_raid_Xx: dm me for free robux'), ('#general', '12 new mentions')]
-SHOT = load_png(os.path.join(ENGINE, 'assets', 'screens', 'branding-dark.png'))
 ICON = load_png(os.path.join(ENGINE, 'assets', 'kyro-icon.png')) if os.path.exists(os.path.join(ENGINE, 'assets', 'kyro-icon.png')) else None
 
 def avatar(c, x, y, r, col, letter):
@@ -99,23 +98,29 @@ def chat(c, t, typing, banned):
 
 def reveal(c, t):
     c.set_source_rgb(*hexrgb('#0b0d12')); c.paint()
-    k = ease_out(prog(t, M['reveal'], 0.6))
-    # real dashboard screenshot (proof), slowly pushing in
-    sw, sh = SHOT.get_width(), SHOT.get_height()
-    z = 1.0 + 0.06 * prog(t, M['reveal'], 6)
-    cw, ch_ = 980, 760; x0, y0 = (W - cw) / 2, 300 + (1 - k) * 80
-    c.save(); rrect(c, x0, y0, cw, ch_, 28); c.clip()
-    sc = cw / (sw * 0.62) * z
-    c.translate(x0, y0); c.scale(sc, sc); c.translate(-sw * 0.30, -sh * 0.04)
-    c.set_source_surface(SHOT, 0, 0); c.paint_with_alpha(k); c.restore()
-    c.set_source_rgba(1, 0.6, 0.2, 0.9 * k); c.set_line_width(4); rrect(c, x0, y0, cw, ch_, 28); c.stroke()
-    text(c, 'the real dashboard, not a mockup', W / 2, 250, 34, '#94a3b8', bold=False, alpha=k)
+    k = back(prog(t, M['reveal'], 0.5))
+    c.save(); c.translate(W / 2, 760); c.scale(k, k); c.translate(-W / 2, -760)
+    c.set_source_rgb(*hexrgb('#151922')); rrect(c, 70, 330, 940, 860, 40); c.fill()
+    text(c, 'Your bot', 130, 430, 46, '#ffffff', align='left')
+    # avatar + name, big
+    c.set_source_rgb(*hexrgb('#f97316')); c.arc(230, 600, 110, 0, 7); c.fill(); text(c, 'C', 230, 640, 120, '#ffffff')
+    text(c, 'CRUMBS', 380, 590, 92, '#ffffff', align='left')
+    text(c, 'name · picture · banner · bio', 380, 650, 34, '#94a3b8', bold=False, align='left')
+    # live preview of a message it sends
+    c.set_source_rgb(*hexrgb('#0b0d12')); rrect(c, 120, 760, 840, 360, 28); c.fill()
+    avatar(c, 200, 850, 46, '#f97316', 'C')
+    text(c, 'CRUMBS', 270, 845, 42, '#fb923c', align='left')
+    font(c, 42); x = 270 + tw(c, 'CRUMBS') + 16
+    c.set_source_rgb(*hexrgb('#5865f2')); rrect(c, x, 812, 80, 40, 9); c.fill(); text(c, 'BOT', x + 40, 842, 26, '#ffffff')
+    text(c, 'Banned 3 accounts.', 270, 925, 40, TXT, bold=False, align='left')
+    text(c, 'Messages cleared. Sleep well.', 270, 985, 40, TXT, bold=False, align='left')
+    text(c, 'your branding on every message', 540, 1080, 30, '#64748b', bold=False)
+    c.restore()
     if t >= M['cta']:
         k2 = back(prog(t, M['cta'], 0.5))
-        c.save(); c.translate(W / 2, 1200); c.scale(k2, k2)
-        text(c, 'your bot. your name.', 0, 0, 70, '#ffffff')
-        text(c, 'kyrohosting.xyz', 0, 100, 84, '#f97316')
-        text(c, 'free plan · $5 credit on sign-up', 0, 170, 36, '#cbd5e1', bold=False)
+        c.save(); c.translate(W / 2, 1300); c.scale(k2, k2)
+        text(c, 'kyrohosting.xyz', 0, 0, 84, '#f97316')
+        text(c, 'free plan · $5 credit on sign-up', 0, 70, 36, '#cbd5e1', bold=False)
         c.restore()
 
 def draw(c, t):

@@ -253,6 +253,54 @@ def music(style, dur, bpm=None, drop=None):
         for k in range(int(dur / (beat / 2))):  # clock tick
             place(out, hat() * (0.35 if k % 2 == 0 else 0.15), k * beat / 2)
         out += lowpass(osc('saw', note(45), n) * 0.03, 500) * (0.5 + 0.5 * np.sin(2 * np.pi * 0.25 * t))
+    elif style == 'trap':  # 808 bass, rolling hats, snare on 3
+        bars = int(dur / (beat * 4)) + 2; bassline = [36, 36, 39, 34]
+        for b_ in range(bars):
+            t0 = b_ * beat * 4
+            for s in range(16):
+                roll = (b_ % 2 == 1 and s >= 12)
+                for r in range(3 if roll else 1): place(out, hat() * 0.35, t0 + s * beat / 4 + r * beat / 12)
+            place(out, snare() * 0.6, t0 + 2 * beat)
+            L = int(beat * 2 * SR); T = np.arange(L) / SR; f = note(bassline[b_ % 4])
+            x808 = np.sin(2 * np.pi * np.cumsum(f * (1 + 1.5 * np.exp(-T * 30))) / SR) * np.exp(-T * 1.2)
+            place(out, np.tanh(x808 * 2) * 0.5, t0); place(out, kick() * 0.6, t0); place(out, kick() * 0.4, t0 + 2.5 * beat)
+            ch = [63, 67, 70] if b_ % 2 else [60, 63, 67]
+            Lp = int(beat * 4 * SR); pad = sum(osc('tri', note(m), Lp) for m in ch)
+            place(out, lowpass(pad, 1800) * _env(Lp, 0.2, 3) * 0.04, t0)
+    elif style == 'pluck':  # bright pop plucks + claps
+        prog_ = [[60, 64, 67, 72], [57, 60, 64, 69], [53, 57, 60, 65], [55, 59, 62, 67]]
+        bars = int(dur / (beat * 4)) + 2
+        for b_ in range(bars):
+            t0 = b_ * beat * 4; ch = prog_[b_ % 4]
+            for s in range(8):
+                m = ch[[0, 2, 1, 3, 2, 1, 3, 2][s]] + 12; L = int(beat / 2 * SR)
+                place(out, (osc('saw', note(m), L) * 0.5 + osc('square', note(m) * 1.003, L) * 0.5) * _env(L, 0.002, 0.12) * 0.07, t0 + s * beat / 2)
+            for s in range(4):
+                place(out, kick() * 0.55, t0 + s * beat)
+                if s % 2: place(out, (snare() + hat(True) * 0.5) * 0.35, t0 + s * beat)
+                place(out, hat() * 0.25, t0 + s * beat + beat / 2)
+            L2 = int(beat * 4 * SR); place(out, lowpass(osc('saw', note(ch[0] - 24), L2), 300) * _env(L2, 0.01, 4) * 0.12, t0)
+    elif style == 'marimba':  # bouncy, playful
+        mel = [72, 76, 79, 76, 74, 77, 81, 77, 71, 74, 79, 74, 72, 76, 79, 84]
+        steps = int(dur / (beat / 2)) + 4
+        for s in range(steps):
+            t0 = s * beat / 2; L = int(0.5 * SR); f = note(mel[s % 16]); T = np.arange(L) / SR
+            place(out, (np.sin(2 * np.pi * f * T) + 0.25 * np.sin(2 * np.pi * 4 * f * T) * np.exp(-T * 40)) * np.exp(-T * 9) * 0.16, t0)
+            if s % 4 == 0: place(out, np.sin(2 * np.pi * note(48 + [0, 5, 7, 5][(s // 4) % 4]) * T) * np.exp(-T * 5) * 0.25, t0)
+            if s % 2 == 1: place(out, hat() * 0.2, t0)
+            if s % 4 == 2: place(out, snare() * 0.18, t0)
+    elif style == 'dark':  # low pulse + glassy arps for the terminal
+        t = np.arange(n) / SR
+        out += lowpass(osc('saw', note(38), n) + osc('saw', note(38) * 1.01, n), 250) * 0.06
+        for k in range(int(dur / (beat / 4))):
+            m = [62, 65, 69, 72, 69, 65][k % 6] + (12 if (k // 24) % 2 else 0); L = int(beat / 4 * SR)
+            place(out, osc('sine', note(m), L) * _env(L, 0.002, 0.1) * 0.08, k * beat / 4)
+        for k in range(int(dur / beat)): place(out, kick() * 0.45, k * beat)
+    elif style == 'musicbox':
+        mel = [79, 76, 72, 76, 79, 84, 83, 79, 77, 74, 71, 74, 77, 79, 76, 72]
+        for s in range(int(dur / (beat / 2)) + 2):
+            L = int(1.2 * SR); T = np.arange(L) / SR; f = note(mel[s % 16])
+            place(out, (np.sin(2 * np.pi * f * T) + 0.4 * np.sin(2 * np.pi * 2.76 * f * T) * np.exp(-T * 6)) * np.exp(-T * 3) * 0.12, s * beat / 2)
     if drop is not None:  # silence before a drop, then hit
         a, b = int((drop - 0.35) * SR), int(drop * SR)
         out[a:b] *= np.linspace(1, 0, b - a); out[b:b + int(0.3 * SR)] *= np.linspace(0.2, 1, int(0.3 * SR))

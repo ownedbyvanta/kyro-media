@@ -91,10 +91,15 @@ Append to `state/runs.json`: `{"at", "kind": "daily"|"weekly", "ok", "summary", 
 ---
 
 ## Creative styles
-Read `engine/studio/PLAYBOOK.md` before writing anything. Prefer a studio style (`engine/studio/s_*.py`) over the basic
-character renderer, rotate styles, hook types and topics, and record `style`, `hookType` and `music` on the library item so the
+Read `engine/studio/PLAYBOOK.md` before writing anything. Every video is made with a studio style (`engine/studio/s_*.py`); the basic
+character renderer (`render.py`) is retired for new videos. Follow the playbook's rotation rules (no repeat of the last 3 styles,
+hooks or 4 topics; a brand-new style at least every third run). Never put dashboard screenshots in a video: draw big mock UI instead. Also rotate styles, hook types and topics, and record `style`, `hookType` and `music` on the library item so the
 weekly review can compare them. Studio videos are checked with ffprobe and loudness (see PLAYBOOK) instead of `qa.py`'s script checks,
 but every claim still needs a verified fact.
+Production for a studio video: write `engine/studio/s_<style>.py` (or a copy for a new style), preview with `stills(...)` and look at the
+sheet, render with `python3 s_<style>.py ../../out/<id>.mp4`, check format and loudness (-16 to -14 LUFS), then register it in
+`state/library.json` with the same fields as the `ad-*` items (id, title, foundation, format `studio:<style>`, style, hookType, topic,
+music, length, script, qa, posts). Post captions follow the same TikTok/Instagram rules as before.
 
 ## Script format
 ```json
