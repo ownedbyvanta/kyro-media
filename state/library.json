@@ -1196,6 +1196,156 @@
    "updatedAt": "2026-12-14T00:00:54.132601+00:00",
    "mediaFile": "media/2026-12-13-bnn-3am-nuke.mp4",
    "thumbFile": "media/2026-12-13-bnn-3am-nuke.jpg"
+  },
+  "ad-planet": {
+   "id": "ad-planet",
+   "title": "Your server, as a planet",
+   "foundation": "C",
+   "format": "studio:planet",
+   "style": "low-poly 3D",
+   "hookType": "visual pattern interrupt + story",
+   "topic": "anti-nuke",
+   "music": "cinematic",
+   "length": 22.1,
+   "createdAt": "2026-12-14T05:52:00Z",
+   "status": "draft",
+   "qa": "pass",
+   "script": "engine/studio/s_planet.py",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f8401bee0e9daae24eee9",
+     "status": "draft",
+     "assetId": "6b1f83f8936793d3fd2ad8ad"
+    },
+    "instagram": {
+     "id": "6b1f84034e5641fbcc079adb",
+     "status": "draft",
+     "assetId": "6b1f83f8936793d3fd2ad8ad"
+    }
+   },
+   "mediaFile": "media/ad-planet.mp4",
+   "updatedAt": "2026-12-14T05:52:57.915617+00:00",
+   "thumbFile": "media/ad-planet.jpg"
+  },
+  "ad-pixel": {
+   "id": "ad-pixel",
+   "title": "Making a Discord bot, but it's a video game",
+   "foundation": "C",
+   "format": "studio:pixel",
+   "style": "8-bit pixel game",
+   "hookType": "format twist",
+   "topic": "no code / free",
+   "music": "chiptune 150 BPM",
+   "length": 24.5,
+   "createdAt": "2026-12-14T05:52:00Z",
+   "status": "draft",
+   "qa": "pass",
+   "script": "engine/studio/s_pixel.py",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f84055f81751efe4ef618",
+     "status": "draft",
+     "assetId": "6b1f83f9ee74fb26b3c275c9"
+    },
+    "instagram": {
+     "id": "6b1f84085764005428c0aa1e",
+     "status": "draft",
+     "assetId": "6b1f83f9ee74fb26b3c275c9"
+    }
+   },
+   "mediaFile": "media/ad-pixel.mp4",
+   "updatedAt": "2026-12-14T05:52:58.137912+00:00",
+   "thumbFile": "media/ad-pixel.jpg"
+  },
+  "ad-phone": {
+   "id": "ad-phone",
+   "title": "POV: 2 AM raid",
+   "foundation": "C",
+   "format": "studio:phone",
+   "style": "phone-screen mock UI + real screenshot",
+   "hookType": "relatable POV pain",
+   "topic": "moderation / branding",
+   "music": "tension, drop on the ban",
+   "length": 19.4,
+   "createdAt": "2026-12-14T05:52:00Z",
+   "status": "draft",
+   "qa": "pass",
+   "script": "engine/studio/s_phone.py",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f840abee0e9daae24f233",
+     "status": "draft",
+     "assetId": "6b1f83faee74fb26b3c275ca"
+    },
+    "instagram": {
+     "id": "6b1f840cbee0e9daae24f238",
+     "status": "draft",
+     "assetId": "6b1f83faee74fb26b3c275ca"
+    }
+   },
+   "mediaFile": "media/ad-phone.mp4",
+   "updatedAt": "2026-12-14T05:52:58.353940+00:00",
+   "thumbFile": "media/ad-phone.jpg"
+  },
+  "ad-neon": {
+   "id": "ad-neon",
+   "title": "Your bot is wearing someone else's name",
+   "foundation": "C",
+   "format": "studio:neon",
+   "style": "neon glow kinetic type, no voice",
+   "hookType": "bold claim, text-only",
+   "topic": "branding",
+   "music": "synthwave 120 BPM, cut on the beat",
+   "length": 19.9,
+   "createdAt": "2026-12-14T05:52:00Z",
+   "status": "draft",
+   "qa": "pass",
+   "script": "engine/studio/s_neon.py",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f840e5f81751efe4ef620",
+     "status": "draft",
+     "assetId": "6b1f83fb199b1d116ca286c9"
+    },
+    "instagram": {
+     "id": "6b1f8410bee0e9daae24f29f",
+     "status": "draft",
+     "assetId": "6b1f83fb199b1d116ca286c9"
+    }
+   },
+   "mediaFile": "media/ad-neon.mp4",
+   "updatedAt": "2026-12-14T05:52:58.672112+00:00",
+   "thumbFile": "media/ad-neon.jpg"
+  },
+  "ad-notebook": {
+   "id": "ad-notebook",
+   "title": "Free? What's the catch",
+   "foundation": "C",
+   "format": "studio:notebook",
+   "style": "hand-drawn notebook",
+   "hookType": "objection / honesty",
+   "topic": "pricing, sleep, Pro",
+   "music": "lo-fi 84 BPM",
+   "length": 29.7,
+   "createdAt": "2026-12-14T05:52:00Z",
+   "status": "draft",
+   "qa": "pass",
+   "script": "engine/studio/s_notebook.py",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f84125f81751efe4ef6af",
+     "status": "draft",
+     "assetId": "6b1f83fd936793d3fd2ad8ae"
+    },
+    "instagram": {
+     "id": "6b1f84145764005428c0ac51",
+     "status": "draft",
+     "assetId": "6b1f83fd936793d3fd2ad8ae"
+    }
+   },
+   "mediaFile": "media/ad-notebook.mp4",
+   "updatedAt": "2026-12-14T05:52:58.897900+00:00",
+   "thumbFile": "media/ad-notebook.jpg"
   }
  }
 }

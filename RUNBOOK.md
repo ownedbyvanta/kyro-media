@@ -90,6 +90,12 @@ Append to `state/runs.json`: `{"at", "kind": "daily"|"weekly", "ok", "summary", 
 
 ---
 
+## Creative styles
+Read `engine/studio/PLAYBOOK.md` before writing anything. Prefer a studio style (`engine/studio/s_*.py`) over the basic
+character renderer, rotate styles, hook types and topics, and record `style`, `hookType` and `music` on the library item so the
+weekly review can compare them. Studio videos are checked with ffprobe and loudness (see PLAYBOOK) instead of `qa.py`'s script checks,
+but every claim still needs a verified fact.
+
 ## Script format
 ```json
 {

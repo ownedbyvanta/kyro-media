@@ -28,12 +28,17 @@ def main():
     for it in sorted(lib['items'].values(), key=lambda x: x.get('createdAt') or '', reverse=True):
         script_text = ''
         if it.get('script') and os.path.exists(os.path.join(ROOT, it['script'])):
-            s = json.load(open(os.path.join(ROOT, it['script'])))
-            script_text = '\n'.join(f"[{sc.get('env')}] " + ' / '.join(f"{b.get('who', '')}: {b.get('line') or '(' + (b.get('overlay') or {}).get('type', '') + ')'}" for b in sc.get('beats', [])) for sc in s.get('scenes', []))
+            src = open(os.path.join(ROOT, it['script'])).read()
+            if it['script'].endswith('.py'):  # studio style: spoken lines are the tl.say(...) calls
+                import re
+                script_text = '\n'.join(re.findall(r'tl\.say\("([^"]+)"', src)) or '(text-only video, no voice)'
+            else:
+              s = json.loads(src)
+              script_text = '\n'.join(f"[{sc.get('env')}] " + ' / '.join(f"{b.get('who', '')}: {b.get('line') or '(' + (b.get('overlay') or {}).get('type', '') + ')'}" for b in sc.get('beats', [])) for sc in s.get('scenes', []))
         for p in (it.get('posts') or {}).values():
             if p.get('id'):
                 title_of[p['id']] = it.get('title')
-        items.append({**{k: it.get(k) for k in ('id', 'title', 'foundation', 'format', 'series', 'episode', 'hook', 'concept', 'status', 'createdAt', 'posts', 'metrics', 'qa', 'claims', 'captions', 'mediaFile', 'thumbFile')}, 'scriptText': script_text})
+        items.append({**{k: it.get(k) for k in ('id', 'title', 'foundation', 'format', 'series', 'episode', 'hook', 'concept', 'status', 'createdAt', 'posts', 'metrics', 'qa', 'claims', 'captions', 'mediaFile', 'thumbFile', 'style', 'hookType', 'music', 'length')}, 'scriptText': script_text})
     for p in buffer:
         title_of.setdefault(p['id'], (p.get('text') or '').split('\n')[0][:80])
     view = lambda p: {'id': p['id'], 'platform': engine.PLATFORM_OF.get(p['channelId'], p.get('channelService')), 'dueAt': p.get('dueAt'), 'createdAt': p.get('createdAt'), 'title': title_of.get(p['id']), 'error': p.get('error')}
