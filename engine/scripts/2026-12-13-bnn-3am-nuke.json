@@ -1,0 +1,164 @@
+{
+ "id": "2026-12-13-bnn-3am-nuke",
+ "title": "Bot News Network: the 3 AM nuke",
+ "foundation": "B",
+ "format": "news_broadcast",
+ "series": "Bot News Network",
+ "episode": 1,
+ "topic": "anti-nuke",
+ "concept": "Starts a recurring deadpan news series covering silly-but-real Discord disasters. Episode 1: a server gets wiped overnight; the fix is protection modules. Tests whether a series frame earns repeat viewers and shares.",
+ "hook": "BREAKING: server wiped at 3 AM, owner asleep",
+ "mood": "news",
+ "cast": {
+  "reporter": {
+   "char": "human",
+   "voice": "reporter",
+   "look": {
+    "skin": "#f1c27d",
+    "hair": "#4b5563",
+    "hairStyle": "short",
+    "shirt": "#1e3a8a"
+   }
+  },
+  "dev": {
+   "char": "human",
+   "voice": "dev",
+   "look": {
+    "skin": "#e0ac69",
+    "hair": "#1f1a17",
+    "hairStyle": "cap",
+    "shirt": "#ef4444"
+   }
+  },
+  "kyro": {
+   "char": "robot",
+   "voice": "kyro"
+  }
+ },
+ "scenes": [
+  {
+   "env": "studio",
+   "desk": true,
+   "positions": {
+    "reporter": "center"
+   },
+   "beats": [
+    {
+     "who": "reporter",
+     "line": "Breaking news. A Discord server was wiped overnight while its owner slept.",
+     "mood": "normal",
+     "overlay": {
+      "type": "text",
+      "text": "BREAKING: server wiped"
+     }
+    },
+    {
+     "who": "reporter",
+     "line": "Forty channels gone. Roles deleted. We go live to the owner.",
+     "mood": "surprised"
+    }
+   ]
+  },
+  {
+   "env": "bedroom",
+   "desk": true,
+   "positions": {
+    "dev": "center"
+   },
+   "beats": [
+    {
+     "who": "dev",
+     "line": "I gave one new mod admin. Just one.",
+     "mood": "sad",
+     "gesture": "facepalm",
+     "overlay": {
+      "type": "chat",
+      "messages": [
+       {
+        "name": "newmod",
+        "text": "deleted #general"
+       },
+       {
+        "name": "newmod",
+        "text": "deleted #announcements"
+       },
+       {
+        "name": "newmod",
+        "text": "deleted 38 more channels"
+       }
+      ]
+     }
+    },
+    {
+     "who": "dev",
+     "line": "My bot didn't stop anything.",
+     "mood": "angry",
+     "gesture": "shrug"
+    }
+   ]
+  },
+  {
+   "env": "studio",
+   "desk": true,
+   "positions": {
+    "reporter": "left",
+    "kyro": "right"
+   },
+   "beats": [
+    {
+     "who": "reporter",
+     "line": "Joining us now, a bot that was awake.",
+     "mood": "normal"
+    },
+    {
+     "who": "kyro",
+     "line": "Anti-nuke watches for mass deletes and stops them. I never sleep.",
+     "mood": "wink",
+     "gesture": "point",
+     "overlay": {
+      "type": "screenshot",
+      "src": "features-dark",
+      "caption": "Protection modules, no code"
+     }
+    },
+    {
+     "who": "reporter",
+     "line": "Back to you, Jay.",
+     "mood": "normal"
+    }
+   ]
+  },
+  {
+   "env": "brand",
+   "positions": {
+    "kyro": "center"
+   },
+   "beats": [
+    {
+     "overlay": {
+      "type": "logo",
+      "text": "Make your own Discord bot",
+      "url": "kyrohosting.xyz",
+      "sub": "Free to start · no code"
+     },
+     "hold": 2.4,
+     "sfx": "ding"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "text": "Kyro bots come with protection and moderation modules",
+   "fact": "kyro_modules"
+  },
+  {
+   "text": "no code",
+   "fact": "kyro_no_code"
+  }
+ ],
+ "captions": {
+  "tiktok": "bot news network ep. 1: the 3am nuke 📰\nmake a bot that stays awake → kyrohosting.xyz\n#discord #discordserver #discordbot #antinuke #discordmod",
+  "instagram": "Bot News Network, episode 1: the 3 AM nuke.\n\nOne new admin, forty channels gone. A protection module catches mass deletes before the damage spreads.\n\nBuild your own protected bot at kyrohosting.xyz (link in bio)\n\n#discord #discordserver #discordbot #discordmod #antinuke #servers #gamingcommunity #discordcommunity"
+ }
+}

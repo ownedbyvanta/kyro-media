@@ -1065,6 +1065,137 @@
    },
    "metrics": {},
    "legacy": true
+  },
+  "2026-12-13-hire-a-dev": {
+   "id": "2026-12-13-hire-a-dev",
+   "title": "Don't hire a dev for a Discord bot",
+   "foundation": "A",
+   "format": "robot_vs_human",
+   "series": null,
+   "episode": null,
+   "parent": null,
+   "topic": "pricing",
+   "hook": "He was about to pay $380 for a Discord bot",
+   "characters": [
+    "kyro",
+    "sam"
+   ],
+   "envs": [
+    "bedroom",
+    "brand",
+    "studio"
+   ],
+   "mood": "hype",
+   "claims": [
+    {
+     "text": "Hiring a developer costs $70-$380 per project",
+     "fact": "dev_hiring_cost"
+    },
+    {
+     "text": "Kyro has a free plan",
+     "fact": "kyro_free"
+    },
+    {
+     "text": "no code",
+     "fact": "kyro_no_code"
+    },
+    {
+     "text": "your branding",
+     "fact": "kyro_branding"
+    },
+    {
+     "text": "450+ commands",
+     "fact": "kyro_commands"
+    }
+   ],
+   "captions": {
+    "tiktok": "he almost paid $380 for a discord bot 💀\nmake your own for free → kyrohosting.xyz\n#discord #discordbot #discordserver #nocode #kyro",
+    "instagram": "He almost paid $380 for a Discord bot.\n\nFreelancers charge $70-$380 per bot project. With Kyro you build your own bot with your name and logo, no code, on a free plan.\n\nMake yours at kyrohosting.xyz (link in bio)\n\n#discord #discordbot #discordserver #discordcommunity #nocode #botdeveloper #gamingcommunity #servers"
+   },
+   "script": "engine/scripts/2026-12-13-hire-a-dev.json",
+   "createdAt": "2026-12-13T23:55:18.747261+00:00",
+   "status": "draft",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f319cbee0e9daae0f2338",
+     "status": "draft",
+     "assetId": "6b1f319727e599f27e68465a"
+    },
+    "instagram": {
+     "id": "6b1f319f5f81751efe38e57d",
+     "status": "draft",
+     "assetId": "6b1f319727e599f27e68465a"
+    }
+   },
+   "metrics": {},
+   "cost": {
+    "usd": 0,
+    "note": "rendered locally; no paid APIs"
+   },
+   "qa": "pass",
+   "updatedAt": "2026-12-14T00:00:53.811837+00:00",
+   "mediaFile": "media/2026-12-13-hire-a-dev.mp4",
+   "thumbFile": "media/2026-12-13-hire-a-dev.jpg"
+  },
+  "2026-12-13-bnn-3am-nuke": {
+   "id": "2026-12-13-bnn-3am-nuke",
+   "title": "Bot News Network: the 3 AM nuke",
+   "foundation": "B",
+   "format": "news_broadcast",
+   "series": "Bot News Network",
+   "episode": 1,
+   "parent": null,
+   "topic": "anti-nuke",
+   "hook": "BREAKING: server wiped at 3 AM, owner asleep",
+   "characters": [
+    "reporter",
+    "dev",
+    "kyro"
+   ],
+   "envs": [
+    "bedroom",
+    "brand",
+    "studio"
+   ],
+   "mood": "news",
+   "claims": [
+    {
+     "text": "Kyro bots come with protection and moderation modules",
+     "fact": "kyro_modules"
+    },
+    {
+     "text": "no code",
+     "fact": "kyro_no_code"
+    }
+   ],
+   "captions": {
+    "tiktok": "bot news network ep. 1: the 3am nuke 📰\nmake a bot that stays awake → kyrohosting.xyz\n#discord #discordserver #discordbot #antinuke #discordmod",
+    "instagram": "Bot News Network, episode 1: the 3 AM nuke.\n\nOne new admin, forty channels gone. A protection module catches mass deletes before the damage spreads.\n\nBuild your own protected bot at kyrohosting.xyz (link in bio)\n\n#discord #discordserver #discordbot #discordmod #antinuke #servers #gamingcommunity #discordcommunity"
+   },
+   "script": "engine/scripts/2026-12-13-bnn-3am-nuke.json",
+   "createdAt": "2026-12-13T23:56:20.018650+00:00",
+   "status": "draft",
+   "posts": {
+    "tiktok": {
+     "id": "6b1f31a34e5641fbccf1cd89",
+     "status": "draft",
+     "assetId": "6b1f3198936793d3fd2a9c99"
+    },
+    "instagram": {
+     "id": "6b1f31a74e5641fbccf1d069",
+     "status": "draft",
+     "assetId": "6b1f3198936793d3fd2a9c99"
+    }
+   },
+   "metrics": {},
+   "cost": {
+    "usd": 0,
+    "note": "rendered locally; no paid APIs"
+   },
+   "qa": "pass",
+   "updatedAt": "2026-12-14T00:00:54.132601+00:00",
+   "mediaFile": "media/2026-12-13-bnn-3am-nuke.mp4",
+   "thumbFile": "media/2026-12-13-bnn-3am-nuke.jpg"
   }
  }
 }

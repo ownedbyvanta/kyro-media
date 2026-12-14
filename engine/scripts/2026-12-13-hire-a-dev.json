@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-13-hire-a-dev",
+ "title": "Don't hire a dev for a Discord bot",
+ "foundation": "A",
+ "format": "robot_vs_human",
+ "topic": "pricing",
+ "concept": "Robot vs human price argument, the pattern of our strongest test concept: Sam wants to pay a freelancer, Kyro shows the free route. Tests whether a money hook holds people past second 3 (legacy videos averaged 2-4 s watched).",
+ "hook": "He was about to pay $380 for a Discord bot",
+ "mood": "hype",
+ "cast": {
+  "kyro": {
+   "char": "robot",
+   "voice": "kyro"
+  },
+  "sam": {
+   "char": "human",
+   "voice": "friend",
+   "look": {
+    "skin": "#8d5524",
+    "hair": "#0f0f0f",
+    "hairStyle": "curly",
+    "shirt": "#10b981"
+   }
+  }
+ },
+ "scenes": [
+  {
+   "env": "bedroom",
+   "desk": true,
+   "positions": {
+    "sam": "left",
+    "kyro": "right"
+   },
+   "beats": [
+    {
+     "who": "sam",
+     "line": "Okay, sending the freelancer three hundred eighty dollars for my server bot.",
+     "mood": "happy",
+     "gesture": "cheer"
+    },
+    {
+     "who": "kyro",
+     "line": "Wait. Stop. Put the wallet down.",
+     "mood": "surprised",
+     "gesture": "point",
+     "react": {
+      "sam": "surprised"
+     }
+    },
+    {
+     "who": "sam",
+     "line": "Custom bots cost money. That's just how it works.",
+     "mood": "angry",
+     "gesture": "shrug"
+    },
+    {
+     "who": "kyro",
+     "line": "Here's what people actually pay.",
+     "mood": "wink",
+     "overlay": {
+      "type": "price",
+      "title": "Price check",
+      "rows": [
+       {
+        "name": "Hire a developer",
+        "price": "$70-$380",
+        "note": "Fiverr, per project",
+        "fact": "dev_hiring_cost"
+       },
+       {
+        "name": "Kyro",
+        "price": "$0",
+        "note": "Free plan, no code",
+        "highlight": true
+       }
+      ],
+      "source": "Fiverr listings · checked Dec 13, 2026"
+     },
+     "hold": 2.2
+    }
+   ]
+  },
+  {
+   "env": "studio",
+   "desk": true,
+   "positions": {
+    "sam": "left",
+    "kyro": "right"
+   },
+   "beats": [
+    {
+     "who": "kyro",
+     "line": "Your name, your logo, your bot. Built in a few clicks.",
+     "mood": "happy",
+     "gesture": "wave",
+     "overlay": {
+      "type": "screenshot",
+      "src": "branding-dark",
+      "caption": "Your bot, your brand"
+     }
+    },
+    {
+     "who": "sam",
+     "line": "And I don't write a single line of code?",
+     "mood": "surprised"
+    },
+    {
+     "who": "kyro",
+     "line": "Not one. Over four hundred fifty commands ready to go.",
+     "mood": "happy",
+     "gesture": "cheer",
+     "overlay": {
+      "type": "text",
+      "text": "450+ commands"
+     }
+    },
+    {
+     "who": "sam",
+     "line": "I almost paid for this.",
+     "mood": "sad",
+     "gesture": "facepalm"
+    }
+   ]
+  },
+  {
+   "env": "brand",
+   "positions": {
+    "kyro": "center"
+   },
+   "beats": [
+    {
+     "overlay": {
+      "type": "logo",
+      "text": "Make your own Discord bot",
+      "url": "kyrohosting.xyz",
+      "sub": "Free to start · no code"
+     },
+     "hold": 2.4,
+     "sfx": "ding"
+    }
+   ]
+  }
+ ],
+ "claims": [
+  {
+   "text": "Hiring a developer costs $70-$380 per project",
+   "fact": "dev_hiring_cost"
+  },
+  {
+   "text": "Kyro has a free plan",
+   "fact": "kyro_free"
+  },
+  {
+   "text": "no code",
+   "fact": "kyro_no_code"
+  },
+  {
+   "text": "your branding",
+   "fact": "kyro_branding"
+  },
+  {
+   "text": "450+ commands",
+   "fact": "kyro_commands"
+  }
+ ],
+ "captions": {
+  "tiktok": "he almost paid $380 for a discord bot 💀\nmake your own for free → kyrohosting.xyz\n#discord #discordbot #discordserver #nocode #kyro",
+  "instagram": "He almost paid $380 for a Discord bot.\n\nFreelancers charge $70-$380 per bot project. With Kyro you build your own bot with your name and logo, no code, on a free plan.\n\nMake yours at kyrohosting.xyz (link in bio)\n\n#discord #discordbot #discordserver #discordcommunity #nocode #botdeveloper #gamingcommunity #servers"
+ }
+}

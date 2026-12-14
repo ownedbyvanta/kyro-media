@@ -91,8 +91,9 @@ def frame(c, script, beats, t, state):
     # camera: centre on the speaker; pull back when something is on screen
     target_x = WORLD_W / 2
     if cur and cur.get('who') and speaker_x(scene, cur['who']) is not None:
-        target_x = speaker_x(scene, cur['who'])
-    target_zoom = 1.0
+        # lean toward the speaker but keep the other character in frame
+        target_x = WORLD_W / 2 + 0.35 * (speaker_x(scene, cur['who']) - WORLD_W / 2)
+    target_zoom = 1.0 if len(scene.get('positions', {})) <= 1 else 0.9
     if has_overlay:
         target_zoom, target_x = 0.82, WORLD_W / 2
     if len(scene.get('positions', {})) <= 1:

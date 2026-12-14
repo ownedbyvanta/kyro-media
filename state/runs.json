@@ -1,0 +1,12 @@
+[
+ {
+  "at": "2026-12-14T00:01:00Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "First run: adopted 34 existing posts, made 2 videos (A: hire-a-dev price check, B: Bot News Network ep. 1), 4 Buffer drafts. Queue full (10/10), nothing scheduled.",
+  "made": 2,
+  "uploaded": 4,
+  "scheduled": 0,
+  "errors": []
+ }
+]
