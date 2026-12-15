@@ -17,6 +17,8 @@ Preview first with `stills(draw, [times], '/tmp/x.jpg')` and look at it.
 | clay stop-motion | s_clay.py | curiosity brag ("my bot earned its own upgrade") | af_bella | marimba 112 BPM |
 | paper ransom stop-motion | s_ransom.py | creepy misdirect, then wholesome flip | am_onyx then af_heart | tension, then music box |
 | green CRT terminal | s_term.py | developer POV pain | am_adam | dark synth 100 BPM |
+| sunset nature documentary | s_doc.py | nature-doc parody ("the new member, in the wild") | bm_george | kalimba 92 BPM, fades out for the silence joke |
+| TV weather broadcast map | s_weather.py | news parody / forecast (Bot News Network) | af_nova | weather-channel muzak 126 BPM |
 Copy a style file to make a new video in that style (change the script, scenes and topic).
 
 ## Rules from the research
@@ -61,7 +63,7 @@ Copy a style file to make a new video in that style (change the script, scenes a
   the last 3 hook types or the last 4 topics.
 - At least one video in every 3 runs is a **brand-new style**: copy the closest `s_*.py`, change the look completely (palette, shapes,
   motion language, type, music bed), and add it to the table above. Ideas not done yet: risograph print, blueprint/schematic, comic-book
-  panels, vaporwave mall, weather-report parody, nature-documentary narration, sports commentary, cooking-show recipe, cinema trailer,
+  panels, vaporwave mall, sports commentary, cooking-show recipe, cinema trailer,
   receipt printer, museum exhibit, horoscope, unboxing, before/after split screen, "explain it like a 5 year old" crayon drawing.
-- Topics still unused as of Dec 14: applications, levels/streaks, giveaways, economy, family, welcome journeys, anti-raid/join gate,
+- Topics still unused as of Dec 15: applications, economy, family, anti-raid/join gate,
   backups, confessions, starboard, the 13 free tools page, the creator shop/templates.

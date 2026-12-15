@@ -32,5 +32,17 @@
   "uploaded": 0,
   "scheduled": 2,
   "errors": []
+ },
+ {
+  "at": "2026-12-15T10:40:00Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "Made 2 videos in 2 new styles (A: nature documentary about a new member, B: Bot News Network ep. 2 weather report), 4 Buffer drafts. 9/10 scheduled; planner listed nothing (a TikTok + Instagram pair needs 2 free slots).",
+  "made": 2,
+  "uploaded": 4,
+  "scheduled": 0,
+  "errors": [
+   "Kyro site pages could not be fetched (permission request unanswered); scripts used only existing verified facts"
+  ]
  }
 ]
