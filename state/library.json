@@ -1398,17 +1398,19 @@
    "posts": {
     "tiktok": {
      "id": "6b1f8401bee0e9daae24eee9",
-     "status": "draft",
-     "assetId": "6b1f83f8936793d3fd2ad8ad"
+     "status": "scheduled",
+     "assetId": "6b1f83f8936793d3fd2ad8ad",
+     "dueAt": "2026-12-16T17:00:00.000Z"
     },
     "instagram": {
      "id": "6b1f84034e5641fbcc079adb",
-     "status": "draft",
-     "assetId": "6b1f83f8936793d3fd2ad8ad"
+     "status": "scheduled",
+     "assetId": "6b1f83f8936793d3fd2ad8ad",
+     "dueAt": "2026-12-17T17:00:00.000Z"
     }
    },
    "mediaFile": "media/ad-planet.mp4",
-   "updatedAt": "2026-12-14T05:52:57.915617+00:00",
+   "updatedAt": "2026-12-15T02:57:33.440370+00:00",
    "thumbFile": "media/ad-planet.jpg"
   },
   "ad-pixel": {

@@ -22,5 +22,15 @@
    "7 Instagram posts failed in Buffer 05:31-05:38 UTC (Meta outage / network issue); not retried",
    "11 posts scheduled vs 10-post cap (not created by this run)"
   ]
+ },
+ {
+  "at": "2026-12-15T02:58:00Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "Owner freed the schedule: 5 retried Instagram posts confirmed sent; scheduled ad-planet (TikTok Wed Dec 16 12:00, Instagram Thu Dec 17 12:00 Toronto). 9/10 scheduled.",
+  "made": 0,
+  "uploaded": 0,
+  "scheduled": 2,
+  "errors": []
  }
 ]
