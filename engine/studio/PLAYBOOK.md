@@ -19,6 +19,8 @@ Preview first with `stills(draw, [times], '/tmp/x.jpg')` and look at it.
 | green CRT terminal | s_term.py | developer POV pain | am_adam | dark synth 100 BPM |
 | sunset nature documentary | s_doc.py | nature-doc parody ("the new member, in the wild") | bm_george | kalimba 92 BPM, fades out for the silence joke |
 | TV weather broadcast map | s_weather.py | news parody / forecast (Bot News Network) | af_nova | weather-channel muzak 126 BPM |
+| receipt printer | s_receipt.py | itemised bill of one server night | af_bella | shop-floor funk 106 BPM, cuts out on "Nothing." |
+| stadium sports broadcast | s_sports.py | sports play-by-play, two commentators (Bot News Network) | am_fenrir + bm_lewis | brass + marching snare 132 BPM |
 Copy a style file to make a new video in that style (change the script, scenes and topic).
 
 ## Rules from the research
@@ -63,7 +65,7 @@ Copy a style file to make a new video in that style (change the script, scenes a
   the last 3 hook types or the last 4 topics.
 - At least one video in every 3 runs is a **brand-new style**: copy the closest `s_*.py`, change the look completely (palette, shapes,
   motion language, type, music bed), and add it to the table above. Ideas not done yet: risograph print, blueprint/schematic, comic-book
-  panels, vaporwave mall, sports commentary, cooking-show recipe, cinema trailer,
-  receipt printer, museum exhibit, horoscope, unboxing, before/after split screen, "explain it like a 5 year old" crayon drawing.
-- Topics still unused as of Dec 15: applications, economy, family, anti-raid/join gate,
+  panels, vaporwave mall, cooking-show recipe, cinema trailer,
+  museum exhibit, horoscope, unboxing, before/after split screen, "explain it like a 5 year old" crayon drawing.
+- Topics still unused as of Dec 16: family, anti-raid/join gate,
   backups, confessions, starboard, the 13 free tools page, the creator shop/templates.

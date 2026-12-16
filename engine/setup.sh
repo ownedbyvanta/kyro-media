@@ -9,4 +9,4 @@ mkdir -p models
 if ! fc-list | grep -i "inter" >/dev/null; then echo "warning: Inter font missing; captions fall back to another sans-serif"; fi
 python3 -c "import cairocffi, kokoro_onnx, soundfile; print('setup ok')"
 # display fonts used by the studio styles (all OFL)
-mkdir -p ~/.fonts && cp "$(dirname "$0")/assets/fonts/"*.ttf ~/.fonts/ && fc-cache -f >/dev/null && echo "fonts ok"
+mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f >/dev/null && echo "fonts ok"

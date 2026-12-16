@@ -334,6 +334,22 @@ def fx(kind):
         for at, y in parts: place(x, y, at)
     elif kind == 'rewind':
         T = t(1.0); x = np.sin(2 * np.pi * np.cumsum(1400 - 1100 * T) / SR) * 0.15 + lowpass(rng.standard_normal(len(T)), 2500) * 0.15
+    elif kind == 'print':  # dot-matrix receipt printer: one line feed
+        T = t(0.42); x = signal.lfilter(*signal.butter(2, [900 / (SR / 2), 4200 / (SR / 2)], 'band'), rng.standard_normal(len(T)))
+        x = x * (np.sin(2 * np.pi * 38 * T) > -0.2) * np.minimum(1, (0.42 - T) * 12) * 0.55 + np.sin(2 * np.pi * 142 * T) * 0.05
+    elif kind == 'tear':
+        T = t(0.3); x = signal.lfilter(*signal.butter(2, 1800 / (SR / 2), 'high'), rng.standard_normal(len(T))) * (T / 0.3) ** 0.7 * (rng.random(len(T)) > 0.3) * 0.6
+    elif kind == 'coin':
+        T = t(0.5); x = (np.sin(2 * np.pi * 2093 * T) + 0.7 * np.sin(2 * np.pi * 3136 * np.maximum(0, T - 0.06)) + 0.3 * np.sin(2 * np.pi * 5274 * T)) * np.exp(-T * 11) * 0.3
+    elif kind == 'cheer':  # stadium crowd swell
+        T = t(2.2); x = signal.lfilter(*signal.butter(2, [450 / (SR / 2), 2400 / (SR / 2)], 'band'), rng.standard_normal(len(T)))
+        x = x * np.minimum(1, T * 5) * np.minimum(1, (2.2 - T) * 0.9) * (1 + 0.25 * np.sin(2 * np.pi * 5 * T)) * 0.6
+    elif kind == 'groan':  # the crowd goes "ohhh"
+        T = t(1.3); f = 190 - 70 * T
+        x = sum(np.sign(np.sin(2 * np.pi * np.cumsum(f * d) / SR + i)) for i, d in enumerate((0.8, 0.97, 1.0, 1.04, 1.26, 1.5)))
+        x = lowpass(lowpass(x, 620), 620) * np.minimum(1, T * 9) * np.minimum(1, (1.3 - T) * 2) * 0.18
+    elif kind == 'whistle':
+        T = t(0.55); x = np.sin(2 * np.pi * np.cumsum(2850 + 160 * np.sign(np.sin(2 * np.pi * 28 * T))) / SR) * np.minimum(1, T * 60) * np.minimum(1, (0.55 - T) * 20) * 0.22
     else:
         x = audio.sfx(kind)
     return np.asarray(x, dtype=np.float32)

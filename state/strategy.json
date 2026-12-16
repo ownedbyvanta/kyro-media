@@ -2,8 +2,8 @@
  "series": {
   "bot-news-network": {
    "status": "active",
-   "episodes": 2,
-   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52"
+   "episodes": 3,
+   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52; ep.3 2026-12-16-bnn-mod-final (stadium sports) drafted 16 Dec. Ep.1 so far: 117 views, 4.3 s average watch on Instagram, 0 views on TikTok"
   }
  },
  "lessons": [
@@ -16,6 +16,11 @@
    "text": "TikTok viewers leave in ~2 s on legacy clips: the first second matters most; keep hooks visual and in frame 1.",
    "at": "2026-12-14",
    "from": "weekly"
+  },
+  {
+   "text": "All 12 TikTok posts published since Dec 14 still show 0 views in Buffer (data from Dec 16 01:19 UTC), against 67-189 views each for the Nov 26 posts. Treat TikTok scores as missing, not as bad creative, until the owner has checked the account.",
+   "at": "2026-12-16",
+   "from": "daily"
   }
  ],
  "retired": []

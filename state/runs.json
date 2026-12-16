@@ -44,5 +44,20 @@
   "errors": [
    "Kyro site pages could not be fetched (permission request unanswered); scripts used only existing verified facts"
   ]
+ },
+ {
+  "at": "2026-12-16T10:40:00Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "Made 2 videos in 2 new styles (A: receipt printer about economy, B: Bot News Network ep. 3 as a stadium sports broadcast about applications), 4 Buffer drafts. Nothing scheduled: Buffer holds 13 scheduled posts, over the 10-post cap.",
+  "made": 2,
+  "uploaded": 4,
+  "scheduled": 0,
+  "errors": [
+   "All 12 TikTok posts since Dec 14 show 0 views in Buffer; needs an account check",
+   "TikTok post 6b1e2a382efac0defcf98a42 (family tree, due Dec 15 19:00 Toronto) failed: stuck processing; not retried",
+   "13 posts scheduled vs 10-post cap (none scheduled by this run)",
+   "Kyro site could not be fetched; scripts used only existing verified facts"
+  ]
  }
 ]
