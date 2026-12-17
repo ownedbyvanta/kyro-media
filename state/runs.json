@@ -59,5 +59,19 @@
    "13 posts scheduled vs 10-post cap (none scheduled by this run)",
    "Kyro site could not be fetched; scripts used only existing verified facts"
   ]
+ },
+ {
+  "at": "2026-12-17T10:35:00Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "No production: Buffer holds 26 drafts (skip threshold is 24 = 2x draftTarget). Nothing scheduled: 9/10 slots used and a TikTok + Instagram pair needs 2. Metrics updated for 49 posts.",
+  "made": 0,
+  "uploaded": 0,
+  "scheduled": 0,
+  "errors": [
+   "All 15 TikTok posts since Dec 14 show 0 views in Buffer; needs an account check",
+   "TikTok post 6b1e2a382efac0defcf98a42 (family tree) still in error in Buffer, but the video shows as published on TikTok Dec 15 19:03 Toronto (post 6b23385246a4b69dfdf64955): do not retry it",
+   "Buffer's saved file format changed; engine.py now reads it (fixed)"
+  ]
  }
 ]

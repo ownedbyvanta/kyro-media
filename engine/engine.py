@@ -57,6 +57,9 @@ def posts_of(dump) -> list[dict]:
         dump = json.loads(dump[0]['text'])
     if isinstance(dump, dict) and 'edges' in dump:
         dump = [e['node'] for e in dump['edges']]
+    elif isinstance(dump, list) and dump and isinstance(dump[0], dict) and 'edges' in dump[0]:
+        # a saved file: [{edges, pageInfo}, {rateLimit}]
+        dump = [e['node'] for page in dump for e in page.get('edges', [])]
     elif isinstance(dump, dict) and 'posts' in dump:
         dump = dump['posts']
     out = []
