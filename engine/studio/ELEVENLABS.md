@@ -1,0 +1,30 @@
+# ElevenLabs voiceovers and sound effects
+
+Account: free plan, 10,000 credits a month (next reset 2027-01-17). Connector is the restricted one: speech, sound effects and transcription only, no music.
+
+## Costs seen on 2026-12-17
+- Speech, eleven_v4: about 1 credit per character. A 25-30 s ad script of about 390 characters costs about 390 credits per take.
+- Sound effect, eleven_text_to_sound_v3: about 17 credits each (the estimate said 100).
+- Budget per ad: one take plus at most one retake, and 2-3 sound effects: about 450-850 credits. That is roughly 12-20 ads a month on the free plan.
+
+## How
+1. creative_create_flow first, then pass its flow_id to every generation.
+2. Voice: creative_list_voices and pick by mood (trailer: "David - The Movie Trailer"; calm explainer, energetic gamer, spooky, etc.). Note the voice_id in the run report.
+3. Write the script with eleven_v4 audio tags: [deep voice], [dramatically], [whispers], [excited], [pause], [long pause]. Use "…" for drawn-out words.
+4. Poll creative_get_flow_run_status; never call a generation again to retry, since it charges again.
+5. Download with the storage.googleapis.com fallback_download_url (elevenlabsusercontent.com is blocked from the session).
+6. The speech result includes word timestamps: save them as JSON and time captions and cuts to them (load them with `Timeline.say_file(mp3, words_json)` in core.py, which places the take and its word timings on the timeline).
+7. Long pauses in the voice are where to put a joke beat or a music cut. Splitting the voice file in a pause and adding a gap is free.
+
+## Still synthesized locally
+Music beds, ticks, whooshes, pings and the logo chime, as before.
+
+## In a studio style
+```python
+tl = Timeline()
+tl.say_file('assets/vo_take1.mp3', 'assets/vo_take1.words.json', who='narrator')   # instead of tl.say(...)
+```
+The words file is a JSON list of `{"text", "start", "end"}` (seconds from the start of the take), as ElevenLabs returns them.
+Audio tags like `[deep voice]` are left out of the captions. `captions()`, `talk()` and `mixdown()` work the same as for Kokoro lines.
+Keep the mp3 and words file next to the video's script (not in `out/`), and record `voice: "elevenlabs:<voice name>"` and the credits spent on the library item.
+If ElevenLabs is out of credits or unavailable, fall back to Kokoro with `tl.say(...)`.

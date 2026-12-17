@@ -330,6 +330,9 @@ def brief(at: datetime | None = None) -> dict:
         'recentStyles': [it.get('style') for it in sorted(items, key=lambda x: x.get('createdAt') or '', reverse=True) if it.get('style')][:6],
         'recentHooks': [it.get('hookType') for it in sorted(items, key=lambda x: x.get('createdAt') or '', reverse=True) if it.get('hookType')][:6],
         'recentTopics': [it.get('topic') for it in sorted(items, key=lambda x: x.get('createdAt') or '', reverse=True) if it.get('topic')][:8],
+        # creative rules every new video follows (hook first, trend check, voice): read these before writing
+        'readFirst': ['engine/studio/PLAYBOOK.md', 'engine/studio/HOOKS.md', 'engine/studio/TRENDS.md', 'engine/studio/ELEVENLABS.md'],
+        'trendCheck': 'calendar for the next 7 days plus one web search for films, games or big updates out this week; pick one theme or none (see TRENDS.md)',
         'studioStyles': sorted(f[2:-3] for f in os.listdir(os.path.join(os.path.dirname(CATALOG), 'studio')) if f.startswith('s_') and f.endswith('.py')),
     }
 

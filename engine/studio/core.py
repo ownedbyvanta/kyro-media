@@ -122,6 +122,23 @@ class Timeline:
               'words': word_times(text_, self.t + 0.04, d - 0.18)}
         self.lines.append(ln); self.t += d + gap
         return ln
+    def say_file(self, path, words_json=None, who=None, gap=0.12, at=None, caption=True, gain=1.0):
+        """place a recorded voice take (e.g. an ElevenLabs mp3) instead of a Kokoro line.
+        words_json: list of {"text", "start", "end"} in seconds from the start of the take; audio tags like [pause] are skipped."""
+        import json
+        if at is not None: self.t = at
+        raw = subprocess.run(['ffmpeg', '-loglevel', 'error', '-i', path, '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'],
+                             check=True, capture_output=True).stdout
+        x = np.frombuffer(raw, dtype=np.float32).copy() * gain; d = len(x) / SR
+        if words_json:
+            ws = [w for w in json.load(open(words_json)) if w.get('text', '').strip() and not w['text'].strip().startswith('[')]
+            words = [(w['text'].strip(), self.t + float(w['start']), self.t + float(w['end'])) for w in ws]
+            text_ = ' '.join(w for w, _, _ in words)
+        else:
+            text_ = ''; words = []
+        ln = {'t': self.t, 'dur': d, 'text': text_, 'who': who, 'audio': x, 'caption': caption and bool(words), 'words': words}
+        self.lines.append(ln); self.t += d + gap
+        return ln
     def wait(self, s): self.t += s
     def mark(self, name): self.marks[name] = self.t; return self.t
     def sfx(self, kind, at=None, gain=1.0): self.fx.append((self.t if at is None else at, kind, gain))

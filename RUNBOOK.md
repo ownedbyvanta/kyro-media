@@ -54,7 +54,13 @@ Then `db_write` the doc with `status: "done"` and a short `result`, and append `
    - **C** (experiments): use a format from `formatsNotTriedIn30Days`, or invent a new one (add it to `engine/catalog/formats.json`).
    - While there's little data (`dataNote` says so), lean on variety: try different formats, moods and lengths, and note what each one is testing in `concept`.
 2. **Research before writing.** Do at least one WebSearch for something timely (Discord changes, problems server owners complain about, a trend in Discord or tech TikTok) and use it if it fits. Any new factual claim needs a source you fetched. Add it to `state/facts.json` as `{claim, value, source, checked: today, kind}` before a script uses it.
-3. Write each script to `engine/scripts/<YYYY-MM-DD>-<slug>.json` following **Script format** below. Then `python3 engine/engine.py add engine/scripts/<file>.json`.
+   **Trend check** (every video, see `engine/studio/TRENDS.md`): look at the calendar for the next 7 days and do one search for films,
+   major games or big updates out this week. Pick one theme or none, use only its format or mood (never names, logos, characters
+   or footage), and note the theme (or "none") in the run summary.
+3. **Hook first** (see `engine/studio/HOOKS.md`): write the opening line and pick its hook type before anything else, then plan the
+   flow from it (second hook at 3-6 s, proof beats, payoff around 70%, CTA in the last 5-8 s). Voice it with ElevenLabs where credits
+   allow (`engine/studio/ELEVENLABS.md`), otherwise Kokoro.
+   Write each script to `engine/scripts/<YYYY-MM-DD>-<slug>.json` following **Script format** below. Then `python3 engine/engine.py add engine/scripts/<file>.json`.
 4. Render: `cd engine && python3 render.py scripts/<file>.json ../out/<id>.mp4`
 5. Check: `python3 qa.py ../out/<id>.mp4 scripts/<file>.json ../state/facts.json`. If it fails, fix the script (shorten lines, fix claims, adjust length) and re-render, at most twice. Then look at 3 stills yourself (`ffmpeg -ss <t> -i ... -frames:v 1 x.png` and Read them) for glitches: text running off screen, overlapping elements, unreadable captions. Record it: `python3 engine.py set <id> qa '<qa json>'` and set `status` to `rendered` or `qa_failed`.
 
@@ -91,7 +97,7 @@ Append to `state/runs.json`: `{"at", "kind": "daily"|"weekly", "ok", "summary", 
 ---
 
 ## Creative styles
-Read `engine/studio/PLAYBOOK.md` before writing anything. Every video is made with a studio style (`engine/studio/s_*.py`); the basic
+Read `engine/studio/PLAYBOOK.md`, `HOOKS.md`, `TRENDS.md` and `ELEVENLABS.md` (same folder) before writing anything. `brief` lists them under `readFirst`. Every video is made with a studio style (`engine/studio/s_*.py`); the basic
 character renderer (`render.py`) is retired for new videos. Follow the playbook's rotation rules (no repeat of the last 3 styles,
 hooks or 4 topics; a brand-new style at least every third run). Never put dashboard screenshots in a video: draw big mock UI instead. Also rotate styles, hook types and topics, and record `style`, `hookType` and `music` on the library item so the
 weekly review can compare them. Studio videos are checked with ffprobe and loudness (see PLAYBOOK) instead of `qa.py`'s script checks,

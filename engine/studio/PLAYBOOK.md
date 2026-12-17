@@ -4,6 +4,9 @@ The studio styles (`engine/studio/s_*.py`) are the engine's main creative tool. 
 the same as the last two videos, and vary hook type, flow and topic too. Render with `python3 s_<style>.py ../../out/<id>.mp4`.
 Preview first with `stills(draw, [times], '/tmp/x.jpg')` and look at it.
 
+**Before every video, also read:** `HOOKS.md` (pick the hook first and plan the flow from it), `TRENDS.md` (calendar plus one
+search for what's out this week) and `ELEVENLABS.md` (voiceovers and sound effects on the free plan). Added Dec 17, 2026.
+
 ## Styles available
 | style | file | hook type | voice | music |
 |---|---|---|---|---|
@@ -25,12 +28,14 @@ Copy a style file to make a new video in that style (change the script, scenes a
 
 ## Rules from the research
 - **Hook:** name the subject in the first 2 s, on screen and out loud; motion in frame 1. 71% of viewers decide in the first 3 s.
+  Full hook types, the first-2-seconds rules and the flow map are in `HOOKS.md`.
 - **Length:** 15–30 s (TikTok: 21–34 s performs best for ads). Cut any line a stranger wouldn't miss.
 - **Text:** captions always on (a large share of Reels are watched muted); 5–10 words a second max; keep text out of the
   bottom 360 px and right 120 px (platform buttons).
 - **Slang:** studies (Univ. of Iowa 2025; Statista 2026) find brand slang usually reads as inauthentic. Be casual and funny
   through situations, not through "no cap" or "bestie". Lowercase TikTok captions are fine.
-- **Voice:** most natural Kokoro voices are af_heart and af_bella; am_michael and am_fenrir for male. Write how people talk
+- **Voice:** prefer an ElevenLabs voice picked for the ad's setting (`ELEVENLABS.md`, `Timeline.say_file`) while credits allow;
+  otherwise Kokoro. Most natural Kokoro voices are af_heart and af_bella; am_michael and am_fenrir for male. Write how people talk
   (contractions, short clauses); spell out awkward words ("Kyro hosting dot X Y Z"). Voices go through the mastering chain in core.py.
 - **No dashboard screenshots.** Cropped screenshots are unreadable on a phone (owner feedback, Dec 14). Build big, simple, animated
   mock UI instead (see the panels in s_tour.py): one idea per panel, text 40 px or larger, real feature names only, no invented numbers.
@@ -65,7 +70,7 @@ Copy a style file to make a new video in that style (change the script, scenes a
   the last 3 hook types or the last 4 topics.
 - At least one video in every 3 runs is a **brand-new style**: copy the closest `s_*.py`, change the look completely (palette, shapes,
   motion language, type, music bed), and add it to the table above. Ideas not done yet: risograph print, blueprint/schematic, comic-book
-  panels, vaporwave mall, cooking-show recipe, cinema trailer,
+  panels, vaporwave mall, cooking-show recipe, cinema trailer (first done Dec 17 as "premiere night", built outside the studio),
   museum exhibit, horoscope, unboxing, before/after split screen, "explain it like a 5 year old" crayon drawing.
 - Topics still unused as of Dec 16: family, anti-raid/join gate,
   backups, confessions, starboard, the 13 free tools page, the creator shop/templates.
