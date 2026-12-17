@@ -58,7 +58,9 @@ Then `db_write` the doc with `status: "done"` and a short `result`, and append `
    major games or big updates out this week. Pick one theme or none, use only its format or mood (never names, logos, characters
    or footage), and note the theme (or "none") in the run summary.
 3. **Hook first** (see `engine/studio/HOOKS.md`): write the opening line and pick its hook type before anything else, then plan the
-   flow from it (second hook at 3-6 s, proof beats, payoff around 70%, CTA in the last 5-8 s). Voice it with ElevenLabs where credits
+   flow from it (second hook at 3-6 s, proof beats, payoff around 70%, CTA in the last 5-8 s). Within the first 5 s the screen must
+   say Kyro is a **free, no-code Discord bot maker** (facts `kyro_free`, `kyro_no_code`), worked into the hook, and both captions
+   mention the free plan. Voice it with ElevenLabs where credits
    allow (`engine/studio/ELEVENLABS.md`), otherwise Kokoro.
    Write each script to `engine/scripts/<YYYY-MM-DD>-<slug>.json` following **Script format** below. Then `python3 engine/engine.py add engine/scripts/<file>.json`.
 4. Render: `cd engine && python3 render.py scripts/<file>.json ../out/<id>.mp4`
@@ -131,12 +133,12 @@ music, length, script, qa, posts). Post captions follow the same TikTok/Instagra
   ],
   "claims": [{"text": "Kyro has a free plan", "fact": "kyro_free"}],
   "captions": {
-    "tiktok": "lowercase, casual, 1-2 short lines + kyrohosting.xyz + 5 hashtags",
-    "instagram": "Sentence case. Hook line, 2-3 short lines of value, CTA with 'kyrohosting.xyz (link in bio)', 8-9 hashtags"
+    "tiktok": "lowercase, casual, 1-2 short lines that mention it's free + kyrohosting.xyz + 5 hashtags",
+    "instagram": "Sentence case. Hook line, 2-3 short lines of value (one says it's a free, no-code bot maker), CTA with 'kyrohosting.xyz (link in bio)', 8-9 hashtags"
   }
 }
 ```
 Overlay types: `text` (big words), `screenshot` (real Kyro dashboard), `price` (every non-Kyro row needs `fact`; the price must appear in that fact's `value`), `chat` (`messages: [{name, text, bot?, color?}]`), `code` (`lines`, `error_line`), `error` (`title`, `text`), `list` (`title`, `items`), `logo` (end card, required as the last beat).
 Voices: `kyro`, `narrator`, `dev`, `girl`, `reporter`, `support`, `boss`, `friend`. A beat with `who: "narrator"` has no character on screen.
 
-**Writing well:** open on the conflict or the payoff within the first line (no "Hey guys", no intro). Short lines, real situations server owners recognise, a joke or a turn every few seconds, and a clear payoff showing the product. 15–45 s. End on the logo card. Keep each recurring character's personality from `characters.json`.
+**Writing well:** open on the conflict or the payoff within the first line (no "Hey guys", no intro), and say on screen within 5 s that Kyro is a free, no-code Discord bot maker. Short lines, real situations server owners recognise, a joke or a turn every few seconds, and a clear payoff showing the product. 15–45 s. End on the logo card. Keep each recurring character's personality from `characters.json`.
