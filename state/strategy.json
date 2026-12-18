@@ -18,8 +18,8 @@
    "from": "weekly"
   },
   {
-   "text": "All 15 TikTok posts published since Dec 14 still show 0 views in Buffer (data from Dec 17 01:18 UTC), against 67-189 views each for the Nov 26 posts. Treat TikTok scores as missing, not as bad creative, until the owner has checked the account.",
-   "at": "2026-12-17",
+   "text": "All 16 TikTok posts published since Dec 14 show 0 views in Buffer (data from Dec 17 23:21 UTC), although a few show some watch time and the channel is connected. Earlier TikTok posts (Nov 26) got 67-189 views each. Treat TikTok scores as missing, not as bad creative, until the owner has checked the account.",
+   "at": "2026-12-18",
    "from": "daily"
   }
  ],

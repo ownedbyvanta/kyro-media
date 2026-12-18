@@ -20,18 +20,18 @@
      "reactions": 1,
      "comments": 0,
      "engagementRate": 2.7,
-     "views": 43,
+     "views": 44,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 4.09,
-     "averageTimeWatched": 5.99,
+     "totalTimeWatched": 4.1,
+     "averageTimeWatched": 5.86,
      "reach": 37,
-     "engagementPerView": 0.0233,
+     "engagementPerView": 0.0227,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
      "watchShare": null,
-     "score": 0.1399,
-     "updatedAt": "2026-12-17T03:32:33.116Z",
+     "score": 0.1389,
+     "updatedAt": "2026-12-18T03:32:42.686Z",
      "sentAt": "2026-11-27T00:41:46.000Z"
     }
    },
@@ -68,7 +68,7 @@
      "savesPerView": 0.0,
      "watchShare": null,
      "score": 0.143,
-     "updatedAt": "2026-12-17T03:32:33.120Z",
+     "updatedAt": "2026-12-18T03:32:42.731Z",
      "sentAt": "2026-11-27T00:41:22.000Z"
     }
    },
@@ -105,7 +105,7 @@
      "savesPerView": 0.0,
      "watchShare": null,
      "score": 0.1252,
-     "updatedAt": "2026-12-17T03:32:33.099Z",
+     "updatedAt": "2026-12-18T03:32:42.690Z",
      "sentAt": "2026-11-27T00:40:59.000Z"
     }
    },
@@ -142,7 +142,7 @@
      "savesPerView": 0.0,
      "watchShare": null,
      "score": 0.0452,
-     "updatedAt": "2026-12-17T03:32:33.106Z",
+     "updatedAt": "2026-12-18T03:32:42.702Z",
      "sentAt": "2026-11-27T00:40:39.000Z"
     }
    },
@@ -179,7 +179,7 @@
      "savesPerView": 0.0,
      "watchShare": null,
      "score": 0.0151,
-     "updatedAt": "2026-12-17T03:32:33.104Z",
+     "updatedAt": "2026-12-18T03:32:42.746Z",
      "sentAt": "2026-11-27T00:40:16.000Z"
     }
    },
@@ -216,7 +216,7 @@
      "savesPerView": 0.0,
      "watchShare": null,
      "score": 0.2889,
-     "updatedAt": "2026-12-17T03:32:33.146Z",
+     "updatedAt": "2026-12-18T03:32:42.694Z",
      "sentAt": "2026-11-27T00:39:57.000Z"
     }
    },
@@ -253,7 +253,7 @@
      "savesPerView": 0.0,
      "watchShare": null,
      "score": 0.0858,
-     "updatedAt": "2026-12-17T03:32:33.145Z",
+     "updatedAt": "2026-12-18T03:32:42.692Z",
      "sentAt": "2026-11-27T00:39:44.000Z"
     }
    },
@@ -290,7 +290,7 @@
      "savesPerView": 0.0,
      "watchShare": null,
      "score": 0.0,
-     "updatedAt": "2026-12-17T03:32:33.137Z",
+     "updatedAt": "2026-12-18T03:32:42.733Z",
      "sentAt": "2026-11-27T00:39:36.000Z"
     }
    },
@@ -327,7 +327,7 @@
      "savesPerView": 0.0,
      "watchShare": null,
      "score": 0.25,
-     "updatedAt": "2026-12-17T03:32:33.102Z",
+     "updatedAt": "2026-12-18T03:32:42.712Z",
      "sentAt": "2026-11-27T00:38:10.000Z"
     }
    },
@@ -364,7 +364,7 @@
      "savesPerView": 0.0,
      "watchShare": null,
      "score": 0.0731,
-     "updatedAt": "2026-12-17T03:32:33.115Z",
+     "updatedAt": "2026-12-18T03:32:42.704Z",
      "sentAt": "2026-11-27T00:38:04.000Z"
     }
    },
@@ -756,18 +756,18 @@
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
-     "views": 2,
+     "views": 4,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 0.08,
-     "averageTimeWatched": 4.85,
-     "reach": 1,
+     "totalTimeWatched": 0.33,
+     "averageTimeWatched": 4.98,
+     "reach": 3,
      "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.261,
-     "score": 0.1064,
-     "updatedAt": "2026-12-17T03:32:33.121Z",
+     "watchShare": 0.268,
+     "score": 0.1239,
+     "updatedAt": "2026-12-18T03:32:42.734Z",
      "sentAt": "2026-12-16T00:13:00.483Z"
     },
     "tiktok": {
@@ -784,7 +784,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.181Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-15T11:47:43.740Z"
     }
    },
@@ -826,25 +826,25 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.140Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-14T05:31:40.254Z"
     },
     "instagram": {
      "reactions": 0,
      "comments": 0,
-     "engagementRate": 0,
-     "views": 37,
+     "engagementRate": 1.03,
+     "views": 114,
      "shares": 0,
-     "saves": 0,
-     "totalTimeWatched": 2.5,
-     "averageTimeWatched": 4.41,
-     "reach": 30,
-     "engagementPerView": 0.0,
+     "saves": 1,
+     "totalTimeWatched": 7.61,
+     "averageTimeWatched": 4.43,
+     "reach": 97,
+     "engagementPerView": 0.0263,
      "sharesPerView": 0.0,
-     "savesPerView": 0.0,
-     "watchShare": 0.238,
-     "score": 0.1617,
-     "updatedAt": "2026-12-17T03:32:33.105Z",
+     "savesPerView": 0.0088,
+     "watchShare": 0.239,
+     "score": 0.2522,
+     "updatedAt": "2026-12-18T03:32:42.750Z",
      "sentAt": "2026-12-16T23:26:00.643Z"
     }
    },
@@ -886,25 +886,25 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.145Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-14T05:32:38.604Z"
     },
     "instagram": {
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
-     "views": 141,
+     "views": 142,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 10.32,
-     "averageTimeWatched": 5.03,
-     "reach": 123,
+     "totalTimeWatched": 10.67,
+     "averageTimeWatched": 5.16,
+     "reach": 124,
      "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.247,
-     "score": 0.1939,
-     "updatedAt": "2026-12-17T03:32:33.141Z",
+     "watchShare": 0.253,
+     "score": 0.1962,
+     "updatedAt": "2026-12-18T03:32:42.714Z",
      "sentAt": "2026-12-15T02:56:59.913Z"
     }
    },
@@ -946,25 +946,25 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.110Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-14T05:32:38.511Z"
     },
     "instagram": {
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
-     "views": 76,
+     "views": 77,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 7.21,
-     "averageTimeWatched": 6.76,
-     "reach": 62,
+     "totalTimeWatched": 7.23,
+     "averageTimeWatched": 6.68,
+     "reach": 63,
      "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.378,
-     "score": 0.2263,
-     "updatedAt": "2026-12-17T03:32:33.135Z",
+     "watchShare": 0.373,
+     "score": 0.2249,
+     "updatedAt": "2026-12-18T03:32:42.696Z",
      "sentAt": "2026-12-15T02:54:28.932Z"
     }
    },
@@ -1054,25 +1054,25 @@
      "savesPerView": null,
      "watchShare": 0.169,
      "score": 0.0592,
-     "updatedAt": "2026-12-17T01:18:10.150Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-14T05:38:30.833Z"
     },
     "instagram": {
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
-     "views": 148,
+     "views": 149,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 7.9,
-     "averageTimeWatched": 3.44,
-     "reach": 126,
+     "totalTimeWatched": 7.93,
+     "averageTimeWatched": 3.42,
+     "reach": 127,
      "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.16,
-     "score": 0.1645,
-     "updatedAt": "2026-12-17T03:32:33.108Z",
+     "watchShare": 0.159,
+     "score": 0.1643,
+     "updatedAt": "2026-12-18T03:32:42.728Z",
      "sentAt": "2026-12-15T02:57:01.128Z"
     }
    },
@@ -1114,25 +1114,25 @@
      "savesPerView": null,
      "watchShare": 0.07,
      "score": 0.0245,
-     "updatedAt": "2026-12-17T01:18:10.142Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-14T05:38:33.325Z"
     },
     "instagram": {
      "reactions": 1,
      "comments": 0,
-     "engagementRate": 0.99,
-     "views": 117,
+     "engagementRate": 0.97,
+     "views": 119,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 8.86,
-     "averageTimeWatched": 5.11,
-     "reach": 101,
-     "engagementPerView": 0.0085,
+     "totalTimeWatched": 8.94,
+     "averageTimeWatched": 5.06,
+     "reach": 103,
+     "engagementPerView": 0.0084,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.2,
-     "score": 0.1947,
-     "updatedAt": "2026-12-17T03:32:33.110Z",
+     "watchShare": 0.198,
+     "score": 0.1941,
+     "updatedAt": "2026-12-18T03:32:42.723Z",
      "sentAt": "2026-12-15T02:57:02.576Z"
     }
    },
@@ -1174,25 +1174,25 @@
      "savesPerView": null,
      "watchShare": 0.075,
      "score": 0.0262,
-     "updatedAt": "2026-12-17T01:18:10.137Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-14T05:38:38.840Z"
     },
     "instagram": {
      "reactions": 0,
      "comments": 0,
-     "engagementRate": 1.41,
-     "views": 79,
+     "engagementRate": 1.39,
+     "views": 81,
      "shares": 1,
      "saves": 0,
-     "totalTimeWatched": 3.67,
-     "averageTimeWatched": 2.9,
-     "reach": 71,
-     "engagementPerView": 0.038,
-     "sharesPerView": 0.0127,
+     "totalTimeWatched": 3.77,
+     "averageTimeWatched": 2.94,
+     "reach": 72,
+     "engagementPerView": 0.037,
+     "sharesPerView": 0.0123,
      "savesPerView": 0.0,
-     "watchShare": 0.145,
-     "score": 0.3676,
-     "updatedAt": "2026-12-17T03:32:33.113Z",
+     "watchShare": 0.147,
+     "score": 0.3624,
+     "updatedAt": "2026-12-18T03:32:42.687Z",
      "sentAt": "2026-12-15T02:55:06.160Z"
     }
    },
@@ -1223,19 +1223,19 @@
     "instagram": {
      "reactions": 3,
      "comments": 0,
-     "engagementRate": 2.36,
-     "views": 141,
+     "engagementRate": 2.34,
+     "views": 142,
      "shares": 0,
      "saves": 0,
      "totalTimeWatched": 9.51,
-     "averageTimeWatched": 4.39,
-     "reach": 127,
-     "engagementPerView": 0.0213,
+     "averageTimeWatched": 4.36,
+     "reach": 128,
+     "engagementPerView": 0.0211,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.201,
-     "score": 0.2311,
-     "updatedAt": "2026-12-17T03:32:33.109Z",
+     "watchShare": 0.2,
+     "score": 0.2304,
+     "updatedAt": "2026-12-18T03:32:42.735Z",
      "sentAt": "2026-12-14T00:02:49.121Z"
     },
     "tiktok": {
@@ -1252,7 +1252,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.179Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-14T00:03:16.931Z"
     }
    },
@@ -1284,18 +1284,18 @@
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
-     "views": 152,
+     "views": 153,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 9.45,
-     "averageTimeWatched": 4.11,
-     "reach": 137,
+     "totalTimeWatched": 9.46,
+     "averageTimeWatched": 4.09,
+     "reach": 138,
      "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.201,
-     "score": 0.1794,
-     "updatedAt": "2026-12-17T03:32:33.139Z",
+     "watchShare": 0.2,
+     "score": 0.1792,
+     "updatedAt": "2026-12-18T03:32:42.747Z",
      "sentAt": "2026-12-15T00:07:23.653Z"
     },
     "tiktok": {
@@ -1312,7 +1312,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.144Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-15T00:04:24.623Z"
     }
    },
@@ -1334,7 +1334,7 @@
     },
     "tiktok": {
      "id": "6b1e2a382efac0defcf98a42",
-     "status": "error",
+     "status": "sent",
      "dueAt": "2026-12-16T00:00:00.000Z",
      "assetId": "6b1e299527e599f27e678682"
     }
@@ -1344,19 +1344,36 @@
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
-     "views": 143,
+     "views": 145,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 17.93,
-     "averageTimeWatched": 8.82,
-     "reach": 122,
+     "totalTimeWatched": 17.99,
+     "averageTimeWatched": 8.71,
+     "reach": 124,
      "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.387,
-     "score": 0.2432,
-     "updatedAt": "2026-12-17T03:32:33.140Z",
+     "watchShare": 0.383,
+     "score": 0.2421,
+     "updatedAt": "2026-12-18T03:32:42.708Z",
      "sentAt": "2026-12-16T00:07:52.819Z"
+    },
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 0,
+     "averageTimeWatched": 0,
+     "engagementPerView": 0.0,
+     "sharesPerView": 0.0,
+     "savesPerView": null,
+     "watchShare": 0.0,
+     "score": 0.0,
+     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "sentAt": "2026-12-17T14:48:17.342Z"
     }
    },
    "legacy": true,
@@ -1386,20 +1403,20 @@
    "metrics": {
     "instagram": {
      "reactions": 0,
-     "comments": 1,
-     "engagementRate": 1.35,
-     "views": 93,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 119,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 7.83,
-     "averageTimeWatched": 6.19,
-     "reach": 74,
-     "engagementPerView": 0.0215,
+     "totalTimeWatched": 16.89,
+     "averageTimeWatched": 9.47,
+     "reach": 100,
+     "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.298,
-     "score": 0.2565,
-     "updatedAt": "2026-12-17T03:32:33.114Z",
+     "watchShare": 0.456,
+     "score": 0.2634,
+     "updatedAt": "2026-12-18T03:32:42.680Z",
      "sentAt": "2026-12-17T00:08:31.709Z"
     },
     "tiktok": {
@@ -1416,7 +1433,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.119Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-17T00:04:26.977Z"
     }
    },
@@ -1458,25 +1475,25 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.087Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-14T05:32:02.551Z"
     },
     "instagram": {
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
-     "views": 112,
+     "views": 113,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 11,
-     "averageTimeWatched": 6.41,
-     "reach": 102,
+     "totalTimeWatched": 11.05,
+     "averageTimeWatched": 6.37,
+     "reach": 103,
      "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.309,
-     "score": 0.2106,
-     "updatedAt": "2026-12-17T03:32:33.124Z",
+     "watchShare": 0.307,
+     "score": 0.2101,
+     "updatedAt": "2026-12-18T03:32:42.677Z",
      "sentAt": "2026-12-15T02:54:58.609Z"
     }
    },
@@ -1560,25 +1577,25 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.177Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-14T05:31:41.686Z"
     },
     "instagram": {
      "reactions": 2,
      "comments": 0,
-     "engagementRate": 2.74,
-     "views": 78,
+     "engagementRate": 2.7,
+     "views": 79,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 6.35,
-     "averageTimeWatched": 5.08,
-     "reach": 73,
-     "engagementPerView": 0.0256,
+     "totalTimeWatched": 6.36,
+     "averageTimeWatched": 5.02,
+     "reach": 74,
+     "engagementPerView": 0.0253,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.213,
-     "score": 0.2332,
-     "updatedAt": "2026-12-17T03:32:33.122Z",
+     "watchShare": 0.21,
+     "score": 0.2316,
+     "updatedAt": "2026-12-18T03:32:42.659Z",
      "sentAt": "2026-12-15T02:54:27.617Z"
     }
    },
@@ -1648,18 +1665,18 @@
      "reactions": 0,
      "comments": 0,
      "engagementRate": 0,
-     "views": 117,
+     "views": 118,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 7.96,
-     "averageTimeWatched": 4.27,
-     "reach": 109,
+     "totalTimeWatched": 7.98,
+     "averageTimeWatched": 4.24,
+     "reach": 110,
      "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.16,
-     "score": 0.1594,
-     "updatedAt": "2026-12-17T03:32:33.111Z",
+     "watchShare": 0.159,
+     "score": 0.1592,
+     "updatedAt": "2026-12-18T03:32:42.744Z",
      "sentAt": "2026-12-14T23:42:58.360Z"
     },
     "tiktok": {
@@ -1676,7 +1693,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.111Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-14T14:08:45.508Z"
     }
    },
@@ -1712,7 +1729,7 @@
     },
     "instagram": {
      "id": "6b1f84034e5641fbcc079adb",
-     "status": "scheduled",
+     "status": "sent",
      "assetId": "6b1f83f8936793d3fd2ad8ad",
      "dueAt": "2026-12-17T17:00:00.000Z"
     }
@@ -1735,8 +1752,26 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.117Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-16T17:09:07.738Z"
+    },
+    "instagram": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 122,
+     "shares": 0,
+     "saves": 0,
+     "totalTimeWatched": 11.14,
+     "averageTimeWatched": 6.25,
+     "reach": 105,
+     "engagementPerView": 0.0,
+     "sharesPerView": 0.0,
+     "savesPerView": 0.0,
+     "watchShare": 0.282,
+     "score": 0.203,
+     "updatedAt": "2026-12-18T03:32:42.719Z",
+     "sentAt": "2026-12-17T17:13:32.278Z"
     }
    }
   },
@@ -3069,10 +3104,106 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T01:18:10.115Z",
+     "updatedAt": "2026-12-17T23:21:19.675Z",
      "sentAt": "2026-12-16T00:03:05.000Z"
     }
    },
+   "legacy": true
+  },
+  "legacy-00a4fdde": {
+   "id": "legacy-00a4fdde",
+   "title": "\"Just use Vercel, it's free.\" So is Kyro.",
+   "foundation": "legacy",
+   "format": "legacy",
+   "createdAt": "2026-12-18T00:44:36.402Z",
+   "status": "uploaded",
+   "posts": {
+    "instagram": {
+     "id": "6b2481f49ad967ec1edf959c",
+     "status": "scheduled",
+     "dueAt": "2026-12-18T12:14:00.000Z",
+     "assetId": "6b24184119798f1a00a4fdde"
+    },
+    "tiktok": {
+     "id": "6b2481ec51188606e6033272",
+     "status": "scheduled",
+     "dueAt": "2026-12-19T03:02:00.000Z",
+     "assetId": "6b24184119798f1a00a4fdde"
+    }
+   },
+   "metrics": {},
+   "legacy": true
+  },
+  "legacy-3f75da32": {
+   "id": "legacy-3f75da32",
+   "title": "Every mod in your server is at the movies tonight. So who's watching chat? 🍿",
+   "foundation": "legacy",
+   "format": "legacy",
+   "createdAt": "2026-12-17T15:16:59.303Z",
+   "status": "uploaded",
+   "posts": {
+    "instagram": {
+     "id": "6b23fceb43faec031b78cec4",
+     "status": "scheduled",
+     "dueAt": "2026-12-19T01:00:00.000Z",
+     "assetId": "6b23fc9d3044980c3f75da32"
+    },
+    "tiktok": {
+     "id": "6b23fceab3471151f1677cfc",
+     "status": "scheduled",
+     "dueAt": "2026-12-19T01:00:00.000Z",
+     "assetId": "6b23fc9d3044980c3f75da32"
+    }
+   },
+   "metrics": {},
+   "legacy": true
+  },
+  "legacy-3434ca96": {
+   "id": "legacy-3434ca96",
+   "title": "whose name is on your discord bot? on kyro's free plan it's yours: name, picture, banner, ",
+   "foundation": "legacy",
+   "format": "legacy",
+   "createdAt": "2026-12-18T00:44:45.367Z",
+   "status": "uploaded",
+   "posts": {
+    "tiktok": {
+     "id": "6b2481fd1944729d889b4288",
+     "status": "scheduled",
+     "dueAt": "2026-12-19T22:32:00.000Z",
+     "assetId": "6b24818d331d97ed3434ca96"
+    },
+    "instagram": {
+     "id": "6b2481fdfe56bf747cda3048",
+     "status": "scheduled",
+     "dueAt": "2026-12-21T23:42:00.000Z",
+     "assetId": "6b24818d331d97ed3434ca96"
+    }
+   },
+   "metrics": {},
+   "legacy": true
+  },
+  "legacy-687fadbf": {
+   "id": "legacy-687fadbf",
+   "title": "price check: a discord bot with your name on it. kyro? $0. free, no-code bot maker. kyroho",
+   "foundation": "legacy",
+   "format": "legacy",
+   "createdAt": "2026-12-18T00:44:53.989Z",
+   "status": "uploaded",
+   "posts": {
+    "tiktok": {
+     "id": "6b2482069ad967ec1edf95ee",
+     "status": "scheduled",
+     "dueAt": "2026-12-20T14:47:00.000Z",
+     "assetId": "6b2481a514537338687fadbf"
+    },
+    "instagram": {
+     "id": "6b248206c0c7ba1de16811c1",
+     "status": "scheduled",
+     "dueAt": "2026-12-23T00:12:00.000Z",
+     "assetId": "6b2481a514537338687fadbf"
+    }
+   },
+   "metrics": {},
    "legacy": true
   }
  }

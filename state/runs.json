@@ -73,5 +73,19 @@
    "TikTok post 6b1e2a382efac0defcf98a42 (family tree) still in error in Buffer, but the video shows as published on TikTok Dec 15 19:03 Toronto (post 6b23385246a4b69dfdf64955): do not retry it",
    "Buffer's saved file format changed; engine.py now reads it (fixed)"
   ]
+ },
+ {
+  "at": "2026-12-18T10:26:00Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "No production: Buffer holds 25 drafts (skip threshold is 24 = 2x draftTarget), so no trend check was needed. Nothing scheduled: 17 posts already scheduled, over the 10-post cap. Metrics updated for 41 posts; 4 new owner-made videos adopted.",
+  "made": 0,
+  "uploaded": 0,
+  "scheduled": 0,
+  "errors": [
+   "All 16 TikTok posts since Dec 14 show 0 views in Buffer; needs an account check",
+   "17 posts scheduled vs 10-post cap (none scheduled by this run)",
+   "Family tree video went out on TikTok twice: Dec 15 19:03 and Dec 17 09:48 Toronto (post 6b1e2a382efac0defcf98a42 was retried outside this engine run)"
+  ]
  }
 ]
