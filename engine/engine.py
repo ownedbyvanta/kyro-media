@@ -27,14 +27,23 @@ CHANNELS = {'tiktok': '6b1e1c12ce80d47a49964413', 'instagram': '6b1e1fb7ce80d47a
 PLATFORM_OF = {v: k for k, v in CHANNELS.items()}
 
 
+# secrets that may arrive with the dashboard's settings but must never land in state/ (git) or the dashboard data
+SECRET_KEYS = ('kyroStatsKey',)
+
+
+def strip_secrets(data):
+    return {k: v for k, v in data.items() if k not in SECRET_KEYS} if isinstance(data, dict) else data
+
+
 def load(name, default=None):
     p = os.path.join(STATE, name)
     if not os.path.exists(p):
         return default
-    return json.load(open(p))
+    return strip_secrets(json.load(open(p)))
 
 
 def save(name, data):
+    data = strip_secrets(data)
     p = os.path.join(STATE, name)
     tmp = p + '.tmp'
     json.dump(data, open(tmp, 'w'), indent=1, ensure_ascii=False)
@@ -358,7 +367,26 @@ def weekly(at: datetime | None = None) -> dict:
                         'avgViews': round(sum(x['views'] or 0 for x in v) / len(v), 1)} for k, v in g.items()), key=lambda x: (x['platform'], -x['avgScore']))
 
     return {'videos': len(rows), 'byFormat': group('format'), 'byFoundation': group('foundation'), 'bySeries': group('series'), 'byCharacters': group('characters'),
-            'byMood': group('mood'), 'best': sorted(rows, key=lambda r: -(r['score'] or 0))[:5], 'worst': sorted(rows, key=lambda r: r['score'] or 0)[:5]}
+            'byMood': group('mood'), 'best': sorted(rows, key=lambda r: -(r['score'] or 0))[:5], 'worst': sorted(rows, key=lambda r: r['score'] or 0)[:5],
+            'signups': signups_vs_views(rows)}
+
+
+def signups_vs_views(rows: list[dict]) -> dict | None:
+    """Kyro's real signups by source (state/signups.json, fetched in the weekly run) next to each platform's views."""
+    path = os.path.join(STATE, 'signups.json')
+    if not os.path.exists(path):
+        return None
+    data = json.load(open(path))
+    week = {s['source']: s for s in (data.get('sources') or {}).get('d7', [])}
+    out = []
+    for plat in sorted({r['platform'] for r in rows} | {'tiktok', 'instagram'}):
+        views = sum(r['views'] or 0 for r in rows if r['platform'] == plat)
+        s = week.get(plat, {})
+        n = s.get('signups', 0)
+        out.append({'platform': plat, 'views7': views, 'signups7': n, 'madeBot7': s.get('made_bot', 0), 'paid7': s.get('paid', 0),
+                    'signupsPer1kViews': round(n * 1000 / views, 2) if views else None})
+    return {'fetchedAt': data.get('generatedAt'), 'totals': data.get('totals'), 'byPlatform': out,
+            'otherSources7': [s for k, s in week.items() if k not in ('tiktok', 'instagram')]}
 
 
 if __name__ == '__main__':

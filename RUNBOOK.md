@@ -29,7 +29,7 @@ cd /home/claude/kyro-media && bash engine/setup.sh
 ```
 
 ## 1. Controls from the dashboard
-- `db_get` the doc `settings/main` on the dashboard artifact (slug in `state/dashboard.json`). If it exists, merge it over `state/settings.json` and save. The dashboard wins.
+- `db_get` the doc `settings/main` on the dashboard artifact (slug in `state/dashboard.json`). If it exists, merge it over `state/settings.json` and save. The dashboard wins. **Exception:** `kyroStatsKey` (a key for Kyro's signup numbers) is never written to `state/` or anywhere in git: keep it only in memory for step 7.
 - If `paused` is true: skip steps 4, 5 and 6 (no new videos, nothing newly scheduled), but still do 2, 3, 7, 8 and 9.
 
 ## 2. Requests from the dashboard
@@ -82,9 +82,9 @@ For each video with `status: rendered` and no Buffer post ids yet:
 - The planner never goes over the 10-post cap or 2 posts a day per platform, only starts a video when every platform it's going to fits, and pairs TikTok and Instagram in the same slot where possible. Trust it; don't schedule anything it didn't list.
 
 ## 7. Weekly review (Mondays, or when the run is the weekly one)
-1. `python3 engine/engine.py weekly` gives per-platform numbers by format, foundation, series, characters and mood, plus the best and worst videos.
-2. Write `state/reports/<YYYY>-W<ww>.md` answering, **separately for TikTok and Instagram**: best concepts, hooks, styles, character pairings and topics; which videos got meaningful engagement (shares, saves, watch time, not just views); what underperformed; what to repeat; what to drop; and which new experiments to run. Use numbers, and say plainly when there's too little data to conclude anything.
-3. Update `state/strategy.json`: `lessons` (dated, short), `series` (start, continue, or add to `retired`), `ideas`. Only change `allocation` in `state/settings.json` when there are at least 10 measured videos per platform. Move at most 10 points a week, and write the change into both the report and the dashboard settings doc (`db_write settings/main`).
+1. **Where signups really come from.** If the dashboard settings doc has `kyroStatsKey`, `WebFetch` `https://kyrohosting.xyz/api/public/marketing-stats?key=<kyroStatsKey>` (read-only counts, nothing personal) and save the JSON, **without the key**, to `state/signups.json`. It lists signups by source for 7 and 30 days, with how many of them made a bot (`made_bot`) or paid (`paid`). Sources look like `tiktok`, `instagram`, `youtube`, `google`, `referral`, `direct`, `unknown`. A 401 means the key was replaced: say so in the report and skip this. Then `python3 engine/engine.py weekly` gives per-platform numbers by format, foundation, series, characters and mood, plus the best and worst videos, and (when `state/signups.json` exists) a signups-by-source table next to the views.
+2. Write `state/reports/<YYYY>-W<ww>.md`. Start with **what actually brought people in**: signups per platform from `state/signups.json`, and the share that went on to make a bot. Views that don't turn into signups count for less than fewer views that do. Then answer, **separately for TikTok and Instagram**: best concepts, hooks, styles, character pairings and topics; which videos got meaningful engagement (shares, saves, watch time, not just views); what underperformed; what to repeat; what to drop; and which new experiments to run. Use numbers, and say plainly when there's too little data to conclude anything.
+3. Update `state/strategy.json`: `lessons` (dated, short), `series` (start, continue, or add to `retired`), `ideas`. When choosing next week's topics and the share between platforms, weigh signups (and bots made) above views. Only change `allocation` in `state/settings.json` when there are at least 10 measured videos per platform. Move at most 10 points a week, and write the change into both the report and the dashboard settings doc (`db_write settings/main`).
 4. Re-verify every competitor fact in `state/facts.json` (search, then fetch the source). Update `checked`, or remove the fact if it changed or can't be confirmed.
 
 ## 8. Dashboard
