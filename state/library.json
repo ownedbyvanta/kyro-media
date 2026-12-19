@@ -759,15 +759,15 @@
      "views": 4,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 0.33,
-     "averageTimeWatched": 4.98,
+     "totalTimeWatched": 0.36,
+     "averageTimeWatched": 3.62,
      "reach": 3,
      "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.268,
-     "score": 0.1239,
-     "updatedAt": "2026-12-18T03:32:42.734Z",
+     "watchShare": 0.195,
+     "score": 0.0984,
+     "updatedAt": "2026-12-19T03:32:52.112Z",
      "sentAt": "2026-12-16T00:13:00.483Z"
     },
     "tiktok": {
@@ -784,7 +784,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-15T11:47:43.740Z"
     }
    },
@@ -826,25 +826,25 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-14T05:31:40.254Z"
     },
     "instagram": {
      "reactions": 0,
      "comments": 0,
      "engagementRate": 1.03,
-     "views": 114,
+     "views": 119,
      "shares": 0,
      "saves": 1,
-     "totalTimeWatched": 7.61,
-     "averageTimeWatched": 4.43,
+     "totalTimeWatched": 8.12,
+     "averageTimeWatched": 4.6,
      "reach": 97,
-     "engagementPerView": 0.0263,
+     "engagementPerView": 0.0252,
      "sharesPerView": 0.0,
-     "savesPerView": 0.0088,
-     "watchShare": 0.239,
-     "score": 0.2522,
-     "updatedAt": "2026-12-18T03:32:42.750Z",
+     "savesPerView": 0.0084,
+     "watchShare": 0.248,
+     "score": 0.2536,
+     "updatedAt": "2026-12-19T03:32:52.077Z",
      "sentAt": "2026-12-16T23:26:00.643Z"
     }
    },
@@ -886,7 +886,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-14T05:32:38.604Z"
     },
     "instagram": {
@@ -904,7 +904,7 @@
      "savesPerView": 0.0,
      "watchShare": 0.253,
      "score": 0.1962,
-     "updatedAt": "2026-12-18T03:32:42.714Z",
+     "updatedAt": "2026-12-19T03:32:52.052Z",
      "sentAt": "2026-12-15T02:56:59.913Z"
     }
    },
@@ -946,7 +946,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-14T05:32:38.511Z"
     },
     "instagram": {
@@ -964,7 +964,7 @@
      "savesPerView": 0.0,
      "watchShare": 0.373,
      "score": 0.2249,
-     "updatedAt": "2026-12-18T03:32:42.696Z",
+     "updatedAt": "2026-12-19T03:32:52.111Z",
      "sentAt": "2026-12-15T02:54:28.932Z"
     }
    },
@@ -976,17 +976,17 @@
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-12-13T05:17:22.450Z",
-   "status": "uploaded",
+   "status": "withdrawn",
    "posts": {
     "instagram": {
      "id": "6b1e2a62cc218f1d97862e62",
-     "status": "draft",
+     "status": "deleted",
      "dueAt": null,
      "assetId": "6b1e298eac2f055e929b66ea"
     },
     "tiktok": {
      "id": "6b1e2a5f57640054285988eb",
-     "status": "draft",
+     "status": "deleted",
      "dueAt": null,
      "assetId": "6b1e298eac2f055e929b66ea"
     }
@@ -1000,22 +1000,58 @@
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-12-13T05:17:17.357Z",
-   "status": "uploaded",
+   "status": "published",
    "posts": {
     "instagram": {
      "id": "6b1e2a5d57640054285988de",
-     "status": "draft",
+     "status": "sent",
      "dueAt": null,
      "assetId": "6b1e299275ca88f1d01c2fbd"
     },
     "tiktok": {
      "id": "6b1e2a5a2efac0defcf99596",
-     "status": "draft",
+     "status": "sent",
      "dueAt": null,
      "assetId": "6b1e299275ca88f1d01c2fbd"
     }
    },
-   "metrics": {},
+   "metrics": {
+    "instagram": {
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 1.82,
+     "views": 67,
+     "shares": 0,
+     "saves": 0,
+     "totalTimeWatched": 5.99,
+     "averageTimeWatched": 6.19,
+     "reach": 55,
+     "engagementPerView": 0.0149,
+     "sharesPerView": 0.0,
+     "savesPerView": 0.0,
+     "watchShare": 0.307,
+     "score": 0.236,
+     "updatedAt": "2026-12-19T03:32:52.046Z",
+     "sentAt": "2026-12-19T00:07:34.953Z"
+    },
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 0,
+     "averageTimeWatched": 0,
+     "engagementPerView": 0.0,
+     "sharesPerView": 0.0,
+     "savesPerView": null,
+     "watchShare": 0.0,
+     "score": 0.0,
+     "updatedAt": "2026-12-13T05:17:14.588Z",
+     "sentAt": "2026-12-19T00:05:00.386Z"
+    }
+   },
    "legacy": true
   },
   "legacy-6ca189b5": {
@@ -1054,7 +1090,7 @@
      "savesPerView": null,
      "watchShare": 0.169,
      "score": 0.0592,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-14T05:38:30.833Z"
     },
     "instagram": {
@@ -1072,7 +1108,7 @@
      "savesPerView": 0.0,
      "watchShare": 0.159,
      "score": 0.1643,
-     "updatedAt": "2026-12-18T03:32:42.728Z",
+     "updatedAt": "2026-12-19T03:32:52.044Z",
      "sentAt": "2026-12-15T02:57:01.128Z"
     }
    },
@@ -1114,7 +1150,7 @@
      "savesPerView": null,
      "watchShare": 0.07,
      "score": 0.0245,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-14T05:38:33.325Z"
     },
     "instagram": {
@@ -1132,7 +1168,7 @@
      "savesPerView": 0.0,
      "watchShare": 0.198,
      "score": 0.1941,
-     "updatedAt": "2026-12-18T03:32:42.723Z",
+     "updatedAt": "2026-12-19T03:32:52.056Z",
      "sentAt": "2026-12-15T02:57:02.576Z"
     }
    },
@@ -1174,7 +1210,7 @@
      "savesPerView": null,
      "watchShare": 0.075,
      "score": 0.0262,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-14T05:38:38.840Z"
     },
     "instagram": {
@@ -1184,15 +1220,15 @@
      "views": 81,
      "shares": 1,
      "saves": 0,
-     "totalTimeWatched": 3.77,
-     "averageTimeWatched": 2.94,
+     "totalTimeWatched": 3.82,
+     "averageTimeWatched": 2.93,
      "reach": 72,
      "engagementPerView": 0.037,
      "sharesPerView": 0.0123,
      "savesPerView": 0.0,
-     "watchShare": 0.147,
-     "score": 0.3624,
-     "updatedAt": "2026-12-18T03:32:42.687Z",
+     "watchShare": 0.146,
+     "score": 0.362,
+     "updatedAt": "2026-12-19T03:32:52.083Z",
      "sentAt": "2026-12-15T02:55:06.160Z"
     }
    },
@@ -1235,7 +1271,7 @@
      "savesPerView": 0.0,
      "watchShare": 0.2,
      "score": 0.2304,
-     "updatedAt": "2026-12-18T03:32:42.735Z",
+     "updatedAt": "2026-12-19T03:32:52.081Z",
      "sentAt": "2026-12-14T00:02:49.121Z"
     },
     "tiktok": {
@@ -1252,7 +1288,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-14T00:03:16.931Z"
     }
    },
@@ -1295,7 +1331,7 @@
      "savesPerView": 0.0,
      "watchShare": 0.2,
      "score": 0.1792,
-     "updatedAt": "2026-12-18T03:32:42.747Z",
+     "updatedAt": "2026-12-19T03:32:52.088Z",
      "sentAt": "2026-12-15T00:07:23.653Z"
     },
     "tiktok": {
@@ -1312,7 +1348,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-15T00:04:24.623Z"
     }
    },
@@ -1355,7 +1391,7 @@
      "savesPerView": 0.0,
      "watchShare": 0.383,
      "score": 0.2421,
-     "updatedAt": "2026-12-18T03:32:42.708Z",
+     "updatedAt": "2026-12-19T03:32:52.117Z",
      "sentAt": "2026-12-16T00:07:52.819Z"
     },
     "tiktok": {
@@ -1372,7 +1408,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-17T14:48:17.342Z"
     }
    },
@@ -1408,15 +1444,15 @@
      "views": 119,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 16.89,
-     "averageTimeWatched": 9.47,
+     "totalTimeWatched": 16.9,
+     "averageTimeWatched": 9.39,
      "reach": 100,
      "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.456,
-     "score": 0.2634,
-     "updatedAt": "2026-12-18T03:32:42.680Z",
+     "watchShare": 0.452,
+     "score": 0.262,
+     "updatedAt": "2026-12-19T03:32:52.072Z",
      "sentAt": "2026-12-17T00:08:31.709Z"
     },
     "tiktok": {
@@ -1433,7 +1469,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-17T00:04:26.977Z"
     }
    },
@@ -1475,7 +1511,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-14T05:32:02.551Z"
     },
     "instagram": {
@@ -1493,7 +1529,7 @@
      "savesPerView": 0.0,
      "watchShare": 0.307,
      "score": 0.2101,
-     "updatedAt": "2026-12-18T03:32:42.677Z",
+     "updatedAt": "2026-12-19T03:32:52.062Z",
      "sentAt": "2026-12-15T02:54:58.609Z"
     }
    },
@@ -1577,7 +1613,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-14T05:31:41.686Z"
     },
     "instagram": {
@@ -1595,7 +1631,7 @@
      "savesPerView": 0.0,
      "watchShare": 0.21,
      "score": 0.2316,
-     "updatedAt": "2026-12-18T03:32:42.659Z",
+     "updatedAt": "2026-12-19T03:32:52.066Z",
      "sentAt": "2026-12-15T02:54:27.617Z"
     }
    },
@@ -1676,7 +1712,7 @@
      "savesPerView": 0.0,
      "watchShare": 0.159,
      "score": 0.1592,
-     "updatedAt": "2026-12-18T03:32:42.744Z",
+     "updatedAt": "2026-12-19T03:32:52.079Z",
      "sentAt": "2026-12-14T23:42:58.360Z"
     },
     "tiktok": {
@@ -1693,7 +1729,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-14T14:08:45.508Z"
     }
    },
@@ -1752,7 +1788,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-16T17:09:07.738Z"
     },
     "instagram": {
@@ -1762,15 +1798,15 @@
      "views": 122,
      "shares": 0,
      "saves": 0,
-     "totalTimeWatched": 11.14,
-     "averageTimeWatched": 6.25,
+     "totalTimeWatched": 11.53,
+     "averageTimeWatched": 6.4,
      "reach": 105,
      "engagementPerView": 0.0,
      "sharesPerView": 0.0,
      "savesPerView": 0.0,
-     "watchShare": 0.282,
-     "score": 0.203,
-     "updatedAt": "2026-12-18T03:32:42.719Z",
+     "watchShare": 0.289,
+     "score": 0.2055,
+     "updatedAt": "2026-12-19T03:32:52.054Z",
      "sentAt": "2026-12-17T17:13:32.278Z"
     }
    }
@@ -1786,18 +1822,18 @@
    "music": "chiptune 150 BPM",
    "length": 24.5,
    "createdAt": "2026-12-14T05:52:00Z",
-   "status": "draft",
+   "status": "withdrawn",
    "qa": "pass",
    "script": "engine/studio/s_pixel.py",
    "posts": {
     "tiktok": {
      "id": "6b1f84055f81751efe4ef618",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f83f9ee74fb26b3c275c9"
     },
     "instagram": {
      "id": "6b1f84085764005428c0aa1e",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f83f9ee74fb26b3c275c9"
     }
    },
@@ -1816,18 +1852,18 @@
    "music": "tension, drop on the ban",
    "length": 19.4,
    "createdAt": "2026-12-14T05:52:00Z",
-   "status": "draft",
+   "status": "withdrawn",
    "qa": "pass",
    "script": "engine/studio/s_phone.py",
    "posts": {
     "tiktok": {
      "id": "6b1f840abee0e9daae24f233",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f889a936793d3fd2adb6d"
     },
     "instagram": {
      "id": "6b1f840cbee0e9daae24f238",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f889a936793d3fd2adb6d"
     }
    },
@@ -1846,18 +1882,18 @@
    "music": "synthwave 120 BPM, cut on the beat",
    "length": 19.9,
    "createdAt": "2026-12-14T05:52:00Z",
-   "status": "draft",
+   "status": "withdrawn",
    "qa": "pass",
    "script": "engine/studio/s_neon.py",
    "posts": {
     "tiktok": {
      "id": "6b1f840e5f81751efe4ef620",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f83fb199b1d116ca286c9"
     },
     "instagram": {
      "id": "6b1f8410bee0e9daae24f29f",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f83fb199b1d116ca286c9"
     }
    },
@@ -1876,18 +1912,18 @@
    "music": "lo-fi 84 BPM",
    "length": 29.7,
    "createdAt": "2026-12-14T05:52:00Z",
-   "status": "draft",
+   "status": "withdrawn",
    "qa": "pass",
    "script": "engine/studio/s_notebook.py",
    "posts": {
     "tiktok": {
      "id": "6b1f84125f81751efe4ef6af",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f83fd936793d3fd2ad8ae"
     },
     "instagram": {
      "id": "6b1f84145764005428c0ac51",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f83fd936793d3fd2ad8ae"
     }
    },
@@ -1906,7 +1942,7 @@
    "music": "trap 140 BPM",
    "length": 23.8,
    "createdAt": "2026-12-14T06:16:30Z",
-   "status": "draft",
+   "status": "withdrawn",
    "qa": "pass",
    "script": "engine/studio/s_tour.py",
    "mediaFile": "media/ad-tour.mp4",
@@ -1914,12 +1950,12 @@
    "posts": {
     "tiktok": {
      "id": "6b1f89be5764005428c26290",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f889475ca88f1d01d2fd7"
     },
     "instagram": {
      "id": "6b1f89becc218f1d97ee1911",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f889475ca88f1d01d2fd7"
     }
    }
@@ -1935,7 +1971,7 @@
    "music": "pop plucks 118 BPM",
    "length": 18.2,
    "createdAt": "2026-12-14T06:16:30Z",
-   "status": "draft",
+   "status": "withdrawn",
    "qa": "pass",
    "script": "engine/studio/s_iso.py",
    "mediaFile": "media/ad-iso.mp4",
@@ -1943,12 +1979,12 @@
    "posts": {
     "tiktok": {
      "id": "6b1f89becc218f1d97ee1913",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f889575ca88f1d01d2fd8"
     },
     "instagram": {
      "id": "6b1f89bf409ff95798b5e7ae",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f889575ca88f1d01d2fd8"
     }
    }
@@ -1964,7 +2000,7 @@
    "music": "marimba 112 BPM",
    "length": 16.7,
    "createdAt": "2026-12-14T06:16:30Z",
-   "status": "draft",
+   "status": "withdrawn",
    "qa": "pass",
    "script": "engine/studio/s_clay.py",
    "mediaFile": "media/ad-clay.mp4",
@@ -1972,12 +2008,12 @@
    "posts": {
     "tiktok": {
      "id": "6b1f89bf5764005428c26292",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f889627e599f27e6885e1"
     },
     "instagram": {
      "id": "6b1f89bfbee0e9daae267f44",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f889627e599f27e6885e1"
     }
    }
@@ -1993,7 +2029,7 @@
    "music": "tension, then music box",
    "length": 20.4,
    "createdAt": "2026-12-14T06:16:30Z",
-   "status": "draft",
+   "status": "withdrawn",
    "qa": "pass",
    "script": "engine/studio/s_ransom.py",
    "mediaFile": "media/ad-ransom.mp4",
@@ -2001,12 +2037,12 @@
    "posts": {
     "tiktok": {
      "id": "6b1f89c0cc218f1d97ee1917",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f8898485fe0072f215c0d"
     },
     "instagram": {
      "id": "6b1f89c0cc218f1d97ee1918",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f8898485fe0072f215c0d"
     }
    }
@@ -2022,7 +2058,7 @@
    "music": "dark synth 100 BPM",
    "length": 19.5,
    "createdAt": "2026-12-14T06:16:30Z",
-   "status": "draft",
+   "status": "withdrawn",
    "qa": "pass",
    "script": "engine/studio/s_term.py",
    "mediaFile": "media/ad-term.mp4",
@@ -2030,12 +2066,12 @@
    "posts": {
     "tiktok": {
      "id": "6b1f89c0bee0e9daae267f46",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f8899485fe0072f215c0e"
     },
     "instagram": {
      "id": "6b1f89c1409ff95798b5e7af",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b1f8899485fe0072f215c0e"
     }
    }
@@ -2761,7 +2797,7 @@
     "instagram": "The new member, in the wild.\n\nIt says hi. Nobody answers. Moments later, it's gone.\n\nA welcome bot greets every newcomer, even when the regulars are busy. Make your own with your name and picture on it, no code needed.\n\nStart free: kyrohosting.xyz (link in bio)\n\n#discord #discordserver #discordbot #naturedocumentary #discordfunny #animation #discordcommunity #gamingcommunity"
    },
    "createdAt": "2026-12-15T10:35:00Z",
-   "status": "uploaded",
+   "status": "withdrawn",
    "qa": {
     "pass": true,
     "checks": [
@@ -2782,12 +2818,12 @@
    "posts": {
     "tiktok": {
      "id": "6b211804db2b2670abc5f89d",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b2117f8176e615eb355c111"
     },
     "instagram": {
      "id": "6b21180578b271d337d05455",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b2117f8176e615eb355c111"
     }
    },
@@ -2833,7 +2869,7 @@
     "instagram": "Bot News Network, episode 2: the server forecast.\n\n#general is frozen solid. Heavy reposts in #memes. One guy in voice chat.\n\nWarm front: levels, streaks and giveaways, all from your own bot. No code needed.\n\nStart free: kyrohosting.xyz (link in bio)\n\n#discord #discordserver #discordbot #deadchat #weatherreport #discordfunny #discordcommunity #gamingcommunity"
    },
    "createdAt": "2026-12-15T10:35:00Z",
-   "status": "uploaded",
+   "status": "withdrawn",
    "qa": {
     "pass": true,
     "checks": [
@@ -2854,12 +2890,12 @@
    "posts": {
     "tiktok": {
      "id": "6b21180586da2d3c36670ce0",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b2117f9aa512c45064819a2"
     },
     "instagram": {
      "id": "6b21180586da2d3c36670ce2",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b2117f9aa512c45064819a2"
     }
    },
@@ -2876,17 +2912,17 @@
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-12-16T04:53:46.590Z",
-   "status": "uploaded",
+   "status": "withdrawn",
    "posts": {
     "tiktok": {
      "id": "6b22195aff6a6920646d64f5",
-     "status": "scheduled",
+     "status": "deleted",
      "dueAt": "2026-12-25T00:00:00.000Z",
      "assetId": "6b221942cf7ca8bfdadb5fef"
     },
     "instagram": {
      "id": "6b22195a1052e0dcc41993ce",
-     "status": "scheduled",
+     "status": "deleted",
      "dueAt": "2026-12-25T00:00:00.000Z",
      "assetId": "6b221942cf7ca8bfdadb5fef"
     }
@@ -2900,17 +2936,17 @@
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-12-16T04:53:47.172Z",
-   "status": "uploaded",
+   "status": "withdrawn",
    "posts": {
     "tiktok": {
      "id": "6b22195bff6a6920646d64f6",
-     "status": "scheduled",
+     "status": "deleted",
      "dueAt": "2026-12-26T00:00:00.000Z",
      "assetId": "6b221943f1d901741d9b4f05"
     },
     "instagram": {
      "id": "6b22195b15fab30c3c57f008",
-     "status": "scheduled",
+     "status": "deleted",
      "dueAt": "2026-12-26T00:00:00.000Z",
      "assetId": "6b221943f1d901741d9b4f05"
     }
@@ -2955,7 +2991,7 @@
     "instagram": "The receipt for one night in your Discord server.\n\n1x good morning: no reply.\n1x pizza debate: no refunds.\n1x lurker: just looking.\n\nGive your server an economy, built into your own bot with your name and picture on it. No code needed.\n\nStart free: kyrohosting.xyz (link in bio)\n\n#discord #discordserver #discordbot #discordeconomy #receipt #discordfunny #discordcommunity #gamingcommunity"
    },
    "createdAt": "2026-12-16T10:34:26.726012+00:00",
-   "status": "uploaded",
+   "status": "withdrawn",
    "qa": {
     "pass": true,
     "checks": [
@@ -2976,12 +3012,12 @@
    "posts": {
     "tiktok": {
      "id": "6b2269472991220855a2d85a",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b22693ae127c9298fcac083"
     },
     "instagram": {
      "id": "6b2269470a8d40d498d06c69",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b22693ae127c9298fcac083"
     }
    },
@@ -3032,7 +3068,7 @@
     "instagram": "Bot News Network, episode 3: the mod application final.\n\nQuestion one: why do you want to be a mod?\nHe wrote \"idk\".\n\nStaff applications, built into your own bot. No code needed.\n\nStart free: kyrohosting.xyz (link in bio)\n\n#discord #discordserver #discordbot #discordmod #sportscommentary #discordfunny #discordcommunity #gamingcommunity"
    },
    "createdAt": "2026-12-16T10:34:26.726012+00:00",
-   "status": "uploaded",
+   "status": "withdrawn",
    "qa": {
     "pass": true,
     "checks": [
@@ -3053,12 +3089,12 @@
    "posts": {
     "tiktok": {
      "id": "6b2269480a8d40d498d06c6a",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b22693c5e93792054b92bad"
     },
     "instagram": {
      "id": "6b22694849a8613af832abef",
-     "status": "draft",
+     "status": "deleted",
      "assetId": "6b22693c5e93792054b92bad"
     }
    },
@@ -3104,7 +3140,7 @@
      "savesPerView": null,
      "watchShare": 0.0,
      "score": 0.0,
-     "updatedAt": "2026-12-17T23:21:19.675Z",
+     "updatedAt": "2026-12-18T22:22:42.317Z",
      "sentAt": "2026-12-16T00:03:05.000Z"
     }
    },
@@ -3116,22 +3152,58 @@
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-12-18T00:44:36.402Z",
-   "status": "uploaded",
+   "status": "published",
    "posts": {
     "instagram": {
      "id": "6b2481f49ad967ec1edf959c",
-     "status": "scheduled",
+     "status": "sent",
      "dueAt": "2026-12-18T12:14:00.000Z",
      "assetId": "6b24184119798f1a00a4fdde"
     },
     "tiktok": {
      "id": "6b2481ec51188606e6033272",
-     "status": "scheduled",
+     "status": "sent",
      "dueAt": "2026-12-19T03:02:00.000Z",
      "assetId": "6b24184119798f1a00a4fdde"
     }
    },
-   "metrics": {},
+   "metrics": {
+    "instagram": {
+     "reactions": 3,
+     "comments": 0,
+     "engagementRate": 5.88,
+     "views": 130,
+     "shares": 0,
+     "saves": 2,
+     "totalTimeWatched": 16.61,
+     "averageTimeWatched": 8.52,
+     "reach": 102,
+     "engagementPerView": 0.0692,
+     "sharesPerView": 0.0,
+     "savesPerView": 0.0154,
+     "watchShare": 0.277,
+     "score": 0.3756,
+     "updatedAt": "2026-12-19T03:32:52.064Z",
+     "sentAt": "2026-12-18T12:17:10.333Z"
+    },
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 0,
+     "averageTimeWatched": 0,
+     "engagementPerView": 0.0,
+     "sharesPerView": 0.0,
+     "savesPerView": null,
+     "watchShare": 0.0,
+     "score": 0.0,
+     "updatedAt": "2026-12-18T00:44:28.092Z",
+     "sentAt": "2026-12-19T03:04:26.066Z"
+    }
+   },
    "legacy": true
   },
   "legacy-3f75da32": {
@@ -3140,22 +3212,58 @@
    "foundation": "legacy",
    "format": "legacy",
    "createdAt": "2026-12-17T15:16:59.303Z",
-   "status": "uploaded",
+   "status": "published",
    "posts": {
     "instagram": {
      "id": "6b23fceb43faec031b78cec4",
-     "status": "scheduled",
+     "status": "sent",
      "dueAt": "2026-12-19T01:00:00.000Z",
      "assetId": "6b23fc9d3044980c3f75da32"
     },
     "tiktok": {
      "id": "6b23fceab3471151f1677cfc",
-     "status": "scheduled",
+     "status": "sent",
      "dueAt": "2026-12-19T01:00:00.000Z",
      "assetId": "6b23fc9d3044980c3f75da32"
     }
    },
-   "metrics": {},
+   "metrics": {
+    "instagram": {
+     "reactions": 1,
+     "comments": 0,
+     "engagementRate": 1.57,
+     "views": 144,
+     "shares": 0,
+     "saves": 1,
+     "totalTimeWatched": 15.09,
+     "averageTimeWatched": 6.86,
+     "reach": 127,
+     "engagementPerView": 0.0278,
+     "sharesPerView": 0.0,
+     "savesPerView": 0.0069,
+     "watchShare": 0.207,
+     "score": 0.2499,
+     "updatedAt": "2026-12-19T03:32:52.048Z",
+     "sentAt": "2026-12-19T01:04:27.296Z"
+    },
+    "tiktok": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementRate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totalTimeWatched": 0,
+     "averageTimeWatched": 0,
+     "engagementPerView": 0.0,
+     "sharesPerView": 0.0,
+     "savesPerView": null,
+     "watchShare": 0.0,
+     "score": 0.0,
+     "updatedAt": "2026-12-17T15:16:58.952Z",
+     "sentAt": "2026-12-19T01:02:57.388Z"
+    }
+   },
    "legacy": true
   },
   "legacy-3434ca96": {
@@ -3168,7 +3276,7 @@
    "posts": {
     "tiktok": {
      "id": "6b2481fd1944729d889b4288",
-     "status": "scheduled",
+     "status": "deleted",
      "dueAt": "2026-12-19T22:32:00.000Z",
      "assetId": "6b24818d331d97ed3434ca96"
     },
@@ -3192,7 +3300,7 @@
    "posts": {
     "tiktok": {
      "id": "6b2482069ad967ec1edf95ee",
-     "status": "scheduled",
+     "status": "deleted",
      "dueAt": "2026-12-20T14:47:00.000Z",
      "assetId": "6b2481a514537338687fadbf"
     },
@@ -3205,6 +3313,173 @@
    },
    "metrics": {},
    "legacy": true
+  },
+  "2026-12-19-advent-calendar": {
+   "id": "2026-12-19-advent-calendar",
+   "title": "I opened the whole advent calendar early",
+   "foundation": "A",
+   "parent": "legacy-fd29dc4a",
+   "format": "studio:advent",
+   "style": "paper advent calendar",
+   "hookType": "confession / curiosity gap",
+   "topic": "tickets, birthdays, family, anti-nuke (what your bot can do)",
+   "music": "toy-shop celeste 138 BPM",
+   "length": 31.5,
+   "voice": "kokoro:af_bella",
+   "concept": "Repeats the \"list of free things\" pattern of the 13 free tools reel as an advent calendar. Tests a holiday countdown and a reveal per beat.",
+   "hook": "I opened it all early",
+   "trend": "Christmas countdown",
+   "claims": [
+    {
+     "text": "free plan",
+     "fact": "kyro_free"
+    },
+    {
+     "text": "no code",
+     "fact": "kyro_no_code"
+    },
+    {
+     "text": "your name and picture on the bot",
+     "fact": "kyro_branding"
+    },
+    {
+     "text": "tickets, birthdays, family and anti-nuke with restore are built in",
+     "fact": "kyro_modules"
+    },
+    {
+     "text": "it remembers members' birthdays",
+     "fact": "kyro_birthdays"
+    }
+   ],
+   "script": "engine/studio/s_advent.py",
+   "cost": {
+    "usd": 0,
+    "note": "rendered locally; 587 ElevenLabs credits spent on a take that could not be downloaded (flow G1PZOdrYmGGHm4S2d1I5)"
+   },
+   "captions": {
+    "tiktok": "i opened the whole advent calendar early 🎄 every door is something your own discord bot can do\nfree, no code → kyrohosting.xyz\n#discord #discordbot #discordserver #adventcalendar #nocode",
+    "instagram": "I opened the whole advent calendar early. 🎄\n\nDoor 3: tickets, so support leaves your DMs.\nDoor 8: birthdays. It remembered Dave's.\nDoor 19: anti-nuke that puts your channels back.\nThe big door: your own bot, with your name and picture.\n\nKyro is a free, no-code Discord bot maker. Make yours: kyrohosting.xyz (link in bio)\n\n#discord #discordbot #discordserver #adventcalendar #discordcommunity #nocode #botmaker #gamingcommunity"
+   },
+   "createdAt": "2026-12-19T10:37:35.631918+00:00",
+   "status": "uploaded",
+   "qa": {
+    "pass": true,
+    "checks": [
+     {
+      "check": "h264 1080x1920 30fps, aac",
+      "ok": true
+     },
+     {
+      "check": "loudness -16 to -14 LUFS",
+      "ok": true
+     },
+     {
+      "check": "stills reviewed",
+      "ok": true
+     }
+    ]
+   },
+   "posts": {
+    "tiktok": {
+     "id": "6b265e8287352906be18f533",
+     "status": "draft",
+     "assetId": "6b265e7671214e902cea3c0d"
+    },
+    "instagram": {
+     "id": "6b265e8326775268ff4520bd",
+     "status": "scheduled",
+     "assetId": "6b265e7671214e902cea3c0d",
+     "dueAt": "2026-12-19T12:00:00-05:00"
+    }
+   },
+   "metrics": {},
+   "mediaFile": "media/2026-12-19-advent-calendar.mp4",
+   "thumbFile": "media/2026-12-19-advent-calendar.jpg",
+   "uploadedAt": "2026-12-19T10:38:00.702601+00:00",
+   "video": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b265e7671214e902cea3c0d",
+   "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b265e7671214e902cea3c0d/thumbnail"
+  },
+  "2026-12-19-museum-dead-servers": {
+   "id": "2026-12-19-museum-dead-servers",
+   "title": "Museum of Dead Servers, ep. 1",
+   "foundation": "B",
+   "series": "museum-of-dead-servers",
+   "episode": 1,
+   "format": "studio:museum",
+   "style": "museum audio tour",
+   "hookType": "deadpan misdirect",
+   "topic": "dead chat: birthdays, giveaways, levels",
+   "music": "gallery waltz 96 BPM, then upbeat 124 BPM",
+   "length": 36.7,
+   "voice": "kokoro:bm_george",
+   "concept": "Starts a new series: a deadpan museum tour of things that kill a server. Tests a recurring premise that does not depend on the news format.",
+   "hook": "Welcome to the museum of dead Discord servers",
+   "trend": "none",
+   "claims": [
+    {
+     "text": "free plan",
+     "fact": "kyro_free"
+    },
+    {
+     "text": "no code",
+     "fact": "kyro_no_code"
+    },
+    {
+     "text": "your name and picture on the bot",
+     "fact": "kyro_branding"
+    },
+    {
+     "text": "birthdays, giveaways and levels are built in",
+     "fact": "kyro_modules"
+    }
+   ],
+   "script": "engine/studio/s_museum.py",
+   "cost": {
+    "usd": 0,
+    "note": "rendered locally; 636 ElevenLabs credits spent on a take that could not be downloaded (flow vQIQvp7PQgZtPI0icHvr)"
+   },
+   "captions": {
+    "tiktok": "welcome to the museum of dead discord servers 🏛️ admission is free, so is making your own bot\nno code → kyrohosting.xyz\n#discord #discordserver #discordbot #deadchat #discordfunny",
+    "instagram": "Welcome to the museum of dead Discord servers. 🏛️\n\nExhibit 1: general chat. Last message: brb.\nExhibit 2: the rules. Never read.\nExhibit 3: forty people said hi. Nobody answered.\n\nKeep yours out of here: birthdays, giveaways and levels from one bot with your name on it. Kyro is a free, no-code Discord bot maker.\n\nMake yours: kyrohosting.xyz (link in bio)\n\n#discord #discordserver #discordbot #deadchat #discordfunny #discordcommunity #nocode #botmaker"
+   },
+   "createdAt": "2026-12-19T10:37:35.632112+00:00",
+   "status": "uploaded",
+   "qa": {
+    "pass": true,
+    "checks": [
+     {
+      "check": "h264 1080x1920 30fps, aac",
+      "ok": true
+     },
+     {
+      "check": "loudness -16 to -14 LUFS",
+      "ok": true
+     },
+     {
+      "check": "stills reviewed",
+      "ok": true
+     }
+    ]
+   },
+   "posts": {
+    "tiktok": {
+     "id": "6b265e83d0c4ec9f2a540546",
+     "status": "draft",
+     "assetId": "6b265e778802ed390b7e190d"
+    },
+    "instagram": {
+     "id": "6b265e8387352906be18f5c5",
+     "status": "scheduled",
+     "assetId": "6b265e778802ed390b7e190d",
+     "dueAt": "2026-12-19T18:00:00-05:00"
+    }
+   },
+   "metrics": {},
+   "mediaFile": "media/2026-12-19-museum-dead-servers.mp4",
+   "thumbFile": "media/2026-12-19-museum-dead-servers.jpg",
+   "uploadedAt": "2026-12-19T10:38:00.702623+00:00",
+   "video": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b265e778802ed390b7e190d",
+   "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b265e778802ed390b7e190d/thumbnail"
   }
  }
 }

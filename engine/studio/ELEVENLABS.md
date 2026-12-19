@@ -16,6 +16,10 @@ Account: free plan, 10,000 credits a month (next reset 2027-01-17). Connector is
 6. The speech result includes word timestamps: save them as JSON and time captions and cuts to them (load them with `Timeline.say_file(mp3, words_json)` in core.py, which places the take and its word timings on the timeline).
 7. Long pauses in the voice are where to put a joke beat or a music cut. Splitting the voice file in a pause and adding a gap is free.
 
+**Check the download route before spending credits** (Dec 19, 2026): in the scheduled session both storage.googleapis.com and
+elevenlabsusercontent.com were blocked (HTTP 403 from the proxy), so two finished takes could not be used. Test first with
+`curl -sI https://storage.googleapis.com`; if the proxy refuses it, use Kokoro and don't generate anything.
+
 ## Still synthesized locally
 Music beds, ticks, whooshes, pings and the logo chime, as before.
 

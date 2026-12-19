@@ -24,6 +24,8 @@ search for what's out this week) and `ELEVENLABS.md` (voiceovers and sound effec
 | TV weather broadcast map | s_weather.py | news parody / forecast (Bot News Network) | af_nova | weather-channel muzak 126 BPM |
 | receipt printer | s_receipt.py | itemised bill of one server night | af_bella | shop-floor funk 106 BPM, cuts out on "Nothing." |
 | stadium sports broadcast | s_sports.py | sports play-by-play, two commentators (Bot News Network) | am_fenrir + bm_lewis | brass + marching snare 132 BPM |
+| paper advent calendar | s_advent.py | confession / curiosity gap | af_bella | toy-shop celeste + sleigh bells 138 BPM, cuts out while the channels are gone |
+| museum audio tour | s_museum.py | deadpan misdirect (Museum of Dead Servers) | bm_george | gallery waltz 96 BPM, then upbeat 124 BPM |
 Copy a style file to make a new video in that style (change the script, scenes and topic).
 
 ## Rules from the research
@@ -71,6 +73,6 @@ Copy a style file to make a new video in that style (change the script, scenes a
 - At least one video in every 3 runs is a **brand-new style**: copy the closest `s_*.py`, change the look completely (palette, shapes,
   motion language, type, music bed), and add it to the table above. Ideas not done yet: risograph print, blueprint/schematic, comic-book
   panels, vaporwave mall, cooking-show recipe, cinema trailer (first done Dec 17 as "premiere night", built outside the studio),
-  museum exhibit, horoscope, unboxing, before/after split screen, "explain it like a 5 year old" crayon drawing.
-- Topics still unused as of Dec 16: family, anti-raid/join gate,
+  horoscope, unboxing, before/after split screen, "explain it like a 5 year old" crayon drawing.
+- Topics still unused as of Dec 19: anti-raid/join gate,
   backups, confessions, starboard, the 13 free tools page, the creator shop/templates.

@@ -3,7 +3,18 @@
   "bot-news-network": {
    "status": "active",
    "episodes": 3,
-   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52; ep.3 2026-12-16-bnn-mod-final (stadium sports) drafted 16 Dec. Ep.1 so far: 117 views, 4.3 s average watch on Instagram, 0 views on TikTok"
+   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52; ep.3 2026-12-16-bnn-mod-final (stadium sports) drafted 16 Dec. Ep.1 so far: 117 views, 4.3 s average watch on Instagram, 0 views on TikTok. Ep.2 and ep.3 were deleted from Buffer outside the engine before publishing (seen Dec 19); do not recreate them."
+  },
+  "museum-of-dead-servers": {
+   "status": "active",
+   "episodes": 1,
+   "premise": "A deadpan audio guide walks through exhibits from servers that died",
+   "note": "ep.1 2026-12-19-museum-dead-servers: Instagram Dec 19 18:00, TikTok held as a draft",
+   "nextIdeas": [
+    "the hall of unused roles",
+    "the lost ticket office",
+    "the raid room"
+   ]
   }
  },
  "lessons": [
@@ -20,6 +31,11 @@
   {
    "text": "All 16 TikTok posts published since Dec 14 show 0 views in Buffer (data from Dec 17 23:21 UTC), although a few show some watch time and the channel is connected. Earlier TikTok posts (Nov 26) got 67-189 views each. Treat TikTok scores as missing, not as bad creative, until the owner has checked the account.",
    "at": "2026-12-18",
+   "from": "daily"
+  },
+  {
+   "text": "Between Dec 18 and 19 all 25 drafts and 7 scheduled posts were deleted in Buffer outside the engine; 2 more scheduled TikTok posts disappeared during the Dec 19 run while Instagram ones stayed. Read as deliberate: deleted posts are not recreated, and TikTok drafts are held (not scheduled) until the owner says TikTok is on.",
+   "at": "2026-12-19",
    "from": "daily"
   }
  ],

@@ -87,5 +87,20 @@
    "17 posts scheduled vs 10-post cap (none scheduled by this run)",
    "Family tree video went out on TikTok twice: Dec 15 19:03 and Dec 17 09:48 Toronto (post 6b1e2a382efac0defcf98a42 was retried outside this engine run)"
   ]
+ },
+ {
+  "at": "2026-12-19T10:38:36Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "Made 2 videos in 2 new styles (A: paper advent calendar, B: Museum of Dead Servers ep. 1), 4 Buffer drafts. Scheduled both on Instagram for Dec 19 (12:00 and 18:00 Toronto); TikTok versions held as drafts because scheduled TikTok posts were being deleted during the run. Trend: Christmas countdown (advent), none (museum). Metrics updated for 37 posts.",
+  "made": 2,
+  "uploaded": 4,
+  "scheduled": 2,
+  "errors": [
+   "32 posts (25 drafts, 7 scheduled) deleted in Buffer outside the engine since Dec 18, plus 2 scheduled TikTok posts during this run; not recreated",
+   "All TikTok posts since Dec 14 still show 0 views in Buffer; needs an account check",
+   "ElevenLabs takes (1,223 credits) could not be downloaded: storage.googleapis.com is blocked in this session; used Kokoro voices",
+   "kyrohosting.xyz could not be fetched (permission request unanswered); scripts used only existing verified facts"
+  ]
  }
 ]
