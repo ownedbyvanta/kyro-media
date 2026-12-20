@@ -16,9 +16,11 @@ Account: free plan, 10,000 credits a month (next reset 2027-01-17). Connector is
 6. The speech result includes word timestamps: save them as JSON and time captions and cuts to them (load them with `Timeline.say_file(mp3, words_json)` in core.py, which places the take and its word timings on the timeline).
 7. Long pauses in the voice are where to put a joke beat or a music cut. Splitting the voice file in a pause and adding a gap is free.
 
-**Check the download route before spending credits** (Dec 19, 2026): in the scheduled session both storage.googleapis.com and
-elevenlabsusercontent.com were blocked (HTTP 403 from the proxy), so two finished takes could not be used. Test first with
-`curl -sI https://storage.googleapis.com`; if the proxy refuses it, use Kokoro and don't generate anything.
+**Gate: check the download route before spending any credits.** Run `python3 engine/voice.py check` first. If it says
+`"download": false`, use Kokoro (`tl.say`) and call no ElevenLabs generation tool at all, and add "ElevenLabs skipped: download
+hosts blocked" to the run's errors. Why: on Dec 19, 2026 the scheduled session's network refused storage.googleapis.com and
+elevenlabsusercontent.com, so two finished takes (1,223 credits) could not be used. Don't look for another way to fetch them
+(mirrors, relays, other hosts): the fix is the run's cloud environment allowing storage.googleapis.com, which is the owner's setting.
 
 ## Still synthesized locally
 Music beds, ticks, whooshes, pings and the logo chime, as before.

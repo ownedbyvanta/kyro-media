@@ -61,7 +61,8 @@ Then `db_write` the doc with `status: "done"` and a short `result`, and append `
    flow from it (second hook at 3-6 s, proof beats, payoff around 70%, CTA in the last 5-8 s). Within the first 5 s the screen must
    say Kyro is a **free, no-code Discord bot maker** (facts `kyro_free`, `kyro_no_code`), worked into the hook, and both captions
    mention the free plan. Voice it with ElevenLabs where credits
-   allow (`engine/studio/ELEVENLABS.md`), otherwise Kokoro.
+   allow (`engine/studio/ELEVENLABS.md`), but only after `python3 engine/voice.py check` says `"download": true`;
+   otherwise Kokoro, and generate nothing on ElevenLabs.
    Write each script to `engine/scripts/<YYYY-MM-DD>-<slug>.json` following **Script format** below. Then `python3 engine/engine.py add engine/scripts/<file>.json`.
 4. Render: `cd engine && python3 render.py scripts/<file>.json ../out/<id>.mp4`
 5. Check: `python3 qa.py ../out/<id>.mp4 scripts/<file>.json ../state/facts.json`. If it fails, fix the script (shorten lines, fix claims, adjust length) and re-render, at most twice. Then look at 3 stills yourself (`ffmpeg -ss <t> -i ... -frames:v 1 x.png` and Read them) for glitches: text running off screen, overlapping elements, unreadable captions. Record it: `python3 engine.py set <id> qa '<qa json>'` and set `status` to `rendered` or `qa_failed`.
