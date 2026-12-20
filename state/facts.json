@@ -119,5 +119,12 @@
   "source": "Kyro dashboard script editor (Code | Blocks toggle)",
   "checked": "2026-12-14",
   "kind": "kyro"
+ },
+ "kyro_tools_list": {
+  "claim": "The 13 free tools include downloading a profile picture and banner, seeing how old an account is, and checking an invite before joining",
+  "value": "pfp download, account age, invite checker",
+  "source": "Kyro's own published Instagram post (Buffer post 6b1e2a4e4e5641fbcca170a6, read 2026-12-20); kyrohosting.xyz/tools itself could not be fetched that day",
+  "checked": "2026-12-20",
+  "kind": "kyro"
  }
 }

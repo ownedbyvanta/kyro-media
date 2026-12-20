@@ -102,5 +102,19 @@
    "ElevenLabs takes (1,223 credits) could not be downloaded: storage.googleapis.com is blocked in this session; used Kokoro voices",
    "kyrohosting.xyz could not be fetched (permission request unanswered); scripts used only existing verified facts"
   ]
+ },
+ {
+  "at": "2026-12-20T10:38:02Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "Made 2 videos in 2 new styles (both A: late-night TV infomercial about the 13 free tools; superhero comic about branding), 4 Buffer drafts. Nothing scheduled: 10/10 slots used. Trend: superhero film week (comic, format and mood only), none (infomercial). Metrics updated for 39 posts.",
+  "made": 2,
+  "uploaded": 4,
+  "scheduled": 0,
+  "errors": [
+   "TikTok posts since Dec 14 still show almost no views in Buffer (one has 2, the rest 0); needs an account check",
+   "ElevenLabs skipped: download hosts blocked; used Kokoro voices, no credits spent",
+   "kyrohosting.xyz could not be fetched (permission request unanswered); tool names taken from Kyro's own published post"
+  ]
  }
 ]

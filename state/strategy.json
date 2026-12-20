@@ -3,7 +3,7 @@
   "bot-news-network": {
    "status": "active",
    "episodes": 3,
-   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52; ep.3 2026-12-16-bnn-mod-final (stadium sports) drafted 16 Dec. Ep.1 so far: 117 views, 4.3 s average watch on Instagram, 0 views on TikTok. Ep.2 and ep.3 were deleted from Buffer outside the engine before publishing (seen Dec 19); do not recreate them."
+   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52; ep.3 2026-12-16-bnn-mod-final (stadium sports) drafted 16 Dec. Ep.1 so far: 117 views, 4.3 s average watch on Instagram, 0 views on TikTok. Ep.2 and ep.3 were deleted from Buffer outside the engine before publishing (seen Dec 19); do not recreate them. Dec 20: ep.2 and ep.3 are back in Buffer as Instagram drafts (made outside the engine); leave them to the owner's dates."
   },
   "museum-of-dead-servers": {
    "status": "active",
@@ -36,6 +36,11 @@
   {
    "text": "Between Dec 18 and 19 all 25 drafts and 7 scheduled posts were deleted in Buffer outside the engine; 2 more scheduled TikTok posts disappeared during the Dec 19 run while Instagram ones stayed. Read as deliberate: deleted posts are not recreated, and TikTok drafts are held (not scheduled) until the owner says TikTok is on.",
    "at": "2026-12-19",
+   "from": "daily"
+  },
+  {
+   "text": "On Dec 19 (after the run) 16 videos were put back in Buffer outside the engine, Instagram only: 8 scheduled through Dec 25 and 8 drafts with planned dates through Dec 28. Reposts of engine videos carry repostOf plus their original style, hook and topic in the library, so the weekly review can compare styles. TikTok drafts stay held.",
+   "at": "2026-12-20",
    "from": "daily"
   }
  ],

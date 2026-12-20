@@ -26,6 +26,8 @@ search for what's out this week) and `ELEVENLABS.md` (voiceovers and sound effec
 | stadium sports broadcast | s_sports.py | sports play-by-play, two commentators (Bot News Network) | am_fenrir + bm_lewis | brass + marching snare 132 BPM |
 | paper advent calendar | s_advent.py | confession / curiosity gap | af_bella | toy-shop celeste + sleigh bells 138 BPM, cuts out while the channels are gone |
 | museum audio tour | s_museum.py | deadpan misdirect (Museum of Dead Servers) | bm_george | gallery waltz 96 BPM, then upbeat 124 BPM |
+| halftone superhero comic | s_comic.py | origin-story mystery ("nobody knows who made him") | am_onyx + af_sarah | caped-crusader surf 152 BPM, stops dead before the unmasking |
+| late-night TV infomercial | s_infomercial.py | "has this ever happened to you?" (black and white, then colour) | am_puck + af_sky | shopping-channel slap pop 118 BPM, drum roll before "nothing" |
 Copy a style file to make a new video in that style (change the script, scenes and topic).
 
 ## Rules from the research
@@ -71,8 +73,7 @@ Copy a style file to make a new video in that style (change the script, scenes a
 - `brief` lists `recentStyles`, `recentHooks`, `recentTopics` and `studioStyles`. A new video must not reuse any of the last 3 styles,
   the last 3 hook types or the last 4 topics.
 - At least one video in every 3 runs is a **brand-new style**: copy the closest `s_*.py`, change the look completely (palette, shapes,
-  motion language, type, music bed), and add it to the table above. Ideas not done yet: risograph print, blueprint/schematic, comic-book
-  panels, vaporwave mall, cooking-show recipe, cinema trailer (first done Dec 17 as "premiere night", built outside the studio),
+  motion language, type, music bed), and add it to the table above. Ideas not done yet: risograph print, blueprint/schematic, vaporwave mall, cooking-show recipe, cinema trailer (first done Dec 17 as "premiere night", built outside the studio),
   horoscope, unboxing, before/after split screen, "explain it like a 5 year old" crayon drawing.
-- Topics still unused as of Dec 19: anti-raid/join gate,
-  backups, confessions, starboard, the 13 free tools page, the creator shop/templates.
+- Topics still unused as of Dec 20: anti-raid/join gate,
+  backups, confessions, starboard, the creator shop/templates.
