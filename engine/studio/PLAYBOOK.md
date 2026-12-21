@@ -28,6 +28,7 @@ search for what's out this week) and `ELEVENLABS.md` (voiceovers and sound effec
 | museum audio tour | s_museum.py | deadpan misdirect (Museum of Dead Servers) | bm_george | gallery waltz 96 BPM, then upbeat 124 BPM |
 | halftone superhero comic | s_comic.py | origin-story mystery ("nobody knows who made him") | am_onyx + af_sarah | caped-crusader surf 152 BPM, stops dead before the unmasking |
 | late-night TV infomercial | s_infomercial.py | "has this ever happened to you?" (black and white, then colour) | am_puck + af_sky | shopping-channel slap pop 118 BPM, drum roll before "nothing" |
+| zodiac horoscope | s_horoscope.py | horoscope / prediction, one tarot card per sign (Bot News Network) | af_nova | celestial harp arps + sleigh bells 120 BPM, drop before the lucky item |
 Copy a style file to make a new video in that style (change the script, scenes and topic).
 
 ## Rules from the research
@@ -74,6 +75,6 @@ Copy a style file to make a new video in that style (change the script, scenes a
   the last 3 hook types or the last 4 topics.
 - At least one video in every 3 runs is a **brand-new style**: copy the closest `s_*.py`, change the look completely (palette, shapes,
   motion language, type, music bed), and add it to the table above. Ideas not done yet: risograph print, blueprint/schematic, vaporwave mall, cooking-show recipe, cinema trailer (first done Dec 17 as "premiere night", built outside the studio),
-  horoscope, unboxing, before/after split screen, "explain it like a 5 year old" crayon drawing.
+  unboxing, before/after split screen, "explain it like a 5 year old" crayon drawing.
 - Topics still unused as of Dec 20: anti-raid/join gate,
   backups, confessions, starboard, the creator shop/templates.

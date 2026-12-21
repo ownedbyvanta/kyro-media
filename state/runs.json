@@ -116,5 +116,21 @@
    "ElevenLabs skipped: download hosts blocked; used Kokoro voices, no credits spent",
    "kyrohosting.xyz could not be fetched (permission request unanswered); tool names taken from Kyro's own published post"
   ]
+ },
+ {
+  "at": "2026-12-21T10:45:21Z",
+  "kind": "weekly",
+  "ok": true,
+  "summary": "Daily + weekly (W52). Made 2 videos: A notebook doodle \"just code it yourself, it's easy\" (builds on the Vercel objection reel), B Bot News Network ep. 4 in a new zodiac horoscope style (Christmas week). 4 Buffer drafts. Nothing scheduled: 10/10 slots used. Trend: Christmas week (horoscope), none (notebook). Weekly report 2026-W52 written; allocation unchanged; competitor facts re-checked (Bot Studio on a 20% Steam sale).",
+  "made": 2,
+  "uploaded": 4,
+  "scheduled": 0,
+  "errors": [
+   "ElevenLabs skipped: download hosts blocked (storage.googleapis.com, elevenlabsusercontent.com); used Kokoro voices, no credits spent",
+   "No kyroStatsKey in dashboard settings: signups by source unavailable for the weekly review",
+   "TikTok still effectively dark (2 views across 19 posts since Dec 14); on hold pending the owner's appeals",
+   "Bot Studio for Discord is on sale ($7.99, regular $9.99); Instagram post 6b265f7226775268ff456819 scheduled Dec 22 12:00 Toronto quotes $9.99 (not edited)",
+   "store.steampowered.com and botghost.com/docs fetch permission requests went unanswered; verified via gg.deals, a cached Steam copy and BotGhost's help center instead"
+  ]
  }
 ]

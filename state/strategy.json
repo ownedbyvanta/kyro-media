@@ -2,8 +2,8 @@
  "series": {
   "bot-news-network": {
    "status": "active",
-   "episodes": 3,
-   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52; ep.3 2026-12-16-bnn-mod-final (stadium sports) drafted 16 Dec. Ep.1 so far: 117 views, 4.3 s average watch on Instagram, 0 views on TikTok. Ep.2 and ep.3 were deleted from Buffer outside the engine before publishing (seen Dec 19); do not recreate them. Dec 20: ep.2 and ep.3 are back in Buffer as Instagram drafts (made outside the engine); leave them to the owner's dates."
+   "episodes": 4,
+   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52; ep.3 2026-12-16-bnn-mod-final (stadium sports) drafted 16 Dec. Ep.1 so far: 117 views, 4.3 s average watch on Instagram, 0 views on TikTok. Ep.2 and ep.3 were deleted from Buffer outside the engine before publishing (seen Dec 19); do not recreate them. Dec 20: ep.2 and ep.3 are back in Buffer as Instagram drafts (made outside the engine); leave them to the owner's dates. Dec 21: ep.4 2026-12-21-bnn-horoscope (new zodiac horoscope style), drafted."
   },
   "museum-of-dead-servers": {
    "status": "active",
@@ -42,7 +42,44 @@
    "text": "On Dec 19 (after the run) 16 videos were put back in Buffer outside the engine, Instagram only: 8 scheduled through Dec 25 and 8 drafts with planned dates through Dec 28. Reposts of engine videos carry repostOf plus their original style, hook and topic in the library, so the weekly review can compare styles. TikTok drafts stay held.",
    "at": "2026-12-20",
    "from": "daily"
+  },
+  {
+   "text": "W52 Instagram: 22 reels, 77-170 views (avg ~119, 3.4x the W51 baseline). Best watch share: secret/confession hooks about your own bot (45%, 38%). Most likes+saves: quoting an objection and answering it honestly (Vercel). Most views: event/trailer framing (movie night).",
+   "at": "2026-12-21",
+   "from": "weekly"
+  },
+  {
+   "text": "W52: tools lists and price comparisons used as the opening hook had the lowest watch time (13 tools 2.9 s, $380 79 views). Keep those facts, but after a story hook.",
+   "at": "2026-12-21",
+   "from": "weekly"
+  },
+  {
+   "text": "W52: no kyroStatsKey yet, so signups by source are unknown; views are the only signal until the owner adds it.",
+   "at": "2026-12-21",
+   "from": "weekly"
   }
  ],
- "retired": []
+ "retired": [],
+ "ideas": [
+  {
+   "idea": "objection quote #2: \"just use a public bot, it's free\" -> your own bot with your name (kyro_branding, kyro_free)",
+   "at": "2026-12-21",
+   "from": "weekly"
+  },
+  {
+   "idea": "New Year's Eve countdown: who's watching chat at midnight? (event framing, like the movie-night trailer)",
+   "at": "2026-12-21",
+   "from": "weekly"
+  },
+  {
+   "idea": "confession hook in a new style: \"my server thinks a developer made our bot\"",
+   "at": "2026-12-21",
+   "from": "weekly"
+  },
+  {
+   "idea": "Museum of Dead Servers ep. 2: the hall of unused roles (when the museum style is outside the last-3 rotation)",
+   "at": "2026-12-21",
+   "from": "weekly"
+  }
+ ]
 }

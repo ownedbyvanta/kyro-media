@@ -87,15 +87,16 @@
   "claim": "Bot Studio for Discord costs $9.99 on Steam (Windows app)",
   "value": "$9.99",
   "source": "store.steampowered.com/app/1118380",
-  "checked": "2026-12-14",
+  "checked": "2026-12-21",
   "kind": "competitor",
-  "competitor": "Bot Studio for Discord"
+  "competitor": "Bot Studio for Discord",
+  "note": "Regular price still $9.99 (Steam store page). On Dec 21, 2026 it is on a 20% sale at $7.99 for about two weeks (gg.deals). While the sale runs, say \"regular price $9.99\" or avoid quoting it."
  },
  "botghost_premium_paid": {
   "claim": "BotGhost Premium is a paid monthly or yearly subscription, per bot or for unlimited bots; prices are only shown inside its dashboard",
   "value": "paid subscription",
-  "source": "botghost.com/docs/premium/premium-and-priority-hosting-plans ; botghost.freshdesk.com article 205000041146 (Single Bot / Unlimited Bots, monthly or yearly, no prices listed)",
-  "checked": "2026-12-14",
+  "source": "botghost.com/docs/premium/premium-and-priority-hosting-plans ; botghost.freshdesk.com article 205000041146 (Single Bot / Unlimited Bots, monthly or yearly, no prices listed) ; re-checked 2026-12-21: botghost.freshdesk.com \"Comparing available subscription\" (Single Bot or Unlimited Bots, monthly or yearly, no public prices)",
+  "checked": "2026-12-21",
   "kind": "competitor",
   "competitor": "BotGhost"
  },
@@ -103,7 +104,7 @@
   "claim": "Hiring a Discord bot developer on Fiverr runs about $70 to $380 per project (2026 guide)",
   "value": "$70-$380",
   "source": "fiverr.com/resources/guides/costs/discord-bot-developer (Feb 2026)",
-  "checked": "2026-12-14",
+  "checked": "2026-12-21",
   "kind": "market"
  },
  "kyro_birthdays": {
