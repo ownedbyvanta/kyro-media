@@ -9,6 +9,7 @@ and Instagram, keeps the publishing queue full, measures what works and adjusts.
 - Never invent facts, statistics, user counts, testimonials or prices. Every factual claim in a script cites an id in `state/facts.json`. A competitor fact is used only if its `checked` date is within 7 days (re-verify it otherwise).
 - Never mention a competitor's price unless it's a verified fact. BotGhost's prices are not public, so never state one.
 - Bots made with Kyro never mention Kyro. Don't show or imply "powered by Kyro" inside a user's bot.
+- **Platforms on hold** (`scheduleHold` in `state/settings.json`; TikTok since Dec 19, 2026, while the owner's appeals are pending): keep making and uploading drafts for them, but never schedule, publish or edit them onto the schedule. Fill gaps with the other platforms. Only the owner lifts a hold (they say the appeals cleared); never remove it yourself.
 - Only upload videos that pass `qa.py`. Never delete or edit posts that the engine didn't create, except to schedule drafts (step 6) or when a dashboard request asks for it.
 - If something fails, log it (step 9) and carry on with what still works. Never retry a Buffer write blindly: check the post's current state first.
 
@@ -48,7 +49,7 @@ Then `db_write` the doc with `status: "done"` and a short `result`, and append `
 - `python3 engine/engine.py metrics state/sent.json`
 
 ## 4. Make today's videos
-1. `python3 engine/engine.py brief` decides how many videos to make and which foundation each one belongs to (`make`: a list like `["A", "C"]`). Make exactly that many. Skip production for the day only if Buffer already holds at least twice `draftTarget` draft posts (the backlog is big enough).
+1. `python3 engine/engine.py brief` decides how many videos to make and which foundation each one belongs to (`make`: a list like `["A", "C"]`). Make exactly that many. Skip production for the day only if Buffer already holds at least twice `draftTarget` draft posts on platforms that aren't on hold (the backlog is big enough; drafts waiting on a held platform don't count).
    - **A** (repeat what works): take the strongest pattern in `topLast7Days` (format, hook style, character pairing, mood) and make a **new** video in that pattern: a different situation, feature, setting or joke. Never the same video with new words. Set `parent` to the video it builds on.
    - **B** (series and expansions): continue an active series in `series` (next episode, recurring characters, a follow-up on a question a past video raised) or start a new series when a concept clearly has legs. Set `series` and `episode`. Never continue a series flagged `retire`.
    - **C** (experiments): use a format from `formatsNotTriedIn30Days`, or invent a new one (add it to `engine/catalog/formats.json`).
@@ -80,6 +81,7 @@ For each video with `status: rendered` and no Buffer post ids yet:
 ## 6. Keep the schedule full
 - Refresh `state/buffer.json` (as in step 3) and run `python3 engine/engine.py queue state/buffer.json`.
 - For each action: `edit_post` with `postId`, `mode: "customScheduled"`, `dueAt` from the action, and `saveToDraft: false`. Check the response says `scheduled` with that `dueAt`. Then set `posts.<platform>.status` to `scheduled` and `posts.<platform>.dueAt` on the library item (find it by post id).
+- The planner leaves drafts on held platforms (`scheduleHold`) alone; never schedule one by hand either.
 - The planner never goes over the 10-post cap or 2 posts a day per platform, only starts a video when every platform it's going to fits, and pairs TikTok and Instagram in the same slot where possible. Trust it; don't schedule anything it didn't list.
 
 ## 7. Weekly review (Mondays, or when the run is the weekly one)

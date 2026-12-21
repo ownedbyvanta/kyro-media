@@ -175,7 +175,9 @@ def queue_plan(dump, settings=None, at: datetime | None = None) -> dict:
     if settings.get('paused'):
         return {'paused': True, 'actions': []}
     scheduled = [p for p in posts if p['status'] in ('scheduled', 'sending')]
-    drafts = [p for p in posts if p['status'] == 'draft']
+    # platforms on hold (e.g. TikTok during an appeal): their drafts stay drafts and are never scheduled
+    hold = set(settings.get('scheduleHold') or [])
+    drafts = [p for p in posts if p['status'] == 'draft' and PLATFORM_OF.get(p['channelId']) not in hold]
     cap = settings.get('scheduledCap', 10)
     free = cap - len(scheduled)
     per_day = settings.get('videosPerDay', 2)
@@ -237,6 +239,7 @@ def queue_plan(dump, settings=None, at: datetime | None = None) -> dict:
     draft_posts_left = sum(len(g) for g in groups.values()) - len(actions) + sum(1 for a in actions if False)
     return {
         'paused': False,
+        'onHold': sorted(hold),
         'scheduledNow': len(scheduled),
         'cap': cap,
         'actions': actions,

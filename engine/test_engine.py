@@ -92,6 +92,16 @@ def test_scoring_prefers_retention_and_sharing_over_raw_views():
     b = engine.score_post({'views': 5000, 'reactions': 300, 'comments': 40, 'shares': 120, 'averageTimeWatched': 18}, 30)
     assert b['score'] > a['score'], (a, b)
 
+def test_held_platform_is_never_scheduled():
+    setup()
+    held = dict(SETTINGS, scheduleHold=['tiktok'])
+    r = engine.queue_plan(account([15, 16], 4), held, NOW)
+    a = r['actions']
+    assert a, r
+    assert all(x['platform'] == 'instagram' for x in a), a
+    assert r['onHold'] == ['tiktok'], r
+
+
 if __name__ == '__main__':
     n = 0
     for k, f in list(globals().items()):
