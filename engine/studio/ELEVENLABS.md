@@ -37,3 +37,5 @@ The words file is a JSON list of `{"text", "start", "end"}` (seconds from the st
 Audio tags like `[deep voice]` are left out of the captions. `captions()`, `talk()` and `mixdown()` work the same as for Kokoro lines.
 Keep the mp3 and words file next to the video's script (not in `out/`), and record `voice: "elevenlabs:<voice name>"` and the credits spent on the library item.
 If ElevenLabs is out of credits or unavailable, fall back to Kokoro with `tl.say(...)`.
+
+**Dec 22, 2026:** `python3 vo_split.py assets/vo_<id> 1.1` cuts a take at every `[pause]`/`[long pause]` tag into `assets/vo_<id>_<n>.mp3` + `.words.json` (sped up, pitch kept); load them in order with a `vo()` helper (see `s_museum_wing2.py`). Spent 669 credits on the museum ep. 2 take (Giles); about 355 credits left until the Jan 17 reset, so no more ElevenLabs ads this month: use Kokoro.

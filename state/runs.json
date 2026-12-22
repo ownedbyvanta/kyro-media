@@ -142,5 +142,19 @@
   "uploaded": 4,
   "scheduled": 0,
   "errors": []
+ },
+ {
+  "at": "2026-12-22T10:42:00Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "Made 2 videos: B Museum of Dead Servers ep. 2 'a new wing' (ticket office, a giveaway nobody won, a friend's dead bot; ElevenLabs Giles, 669 credits, 41.6 s) and A a phone-POV confession 'my 4 servers share one bot' (builds on the confession reel; one bot, any number of servers, no per-server fee; Kokoro, 27.2 s). 4 Buffer drafts. Nothing scheduled: 10/10 slots used. Trend: Christmas week (festive yarn giveaway in grandma's server, mood only), none (museum). Metrics updated for 43 posts. Dashboard updated.",
+  "made": 2,
+  "uploaded": 4,
+  "scheduled": 0,
+  "errors": [
+   "kyrohosting.xyz/changelog could not be fetched (permission request unanswered), so kyro_minigames, kyro_activity_checks and kyro_raid_shield (liveAfter) stay unused; the owner's game-night and raid-room ideas wait",
+   "ElevenLabs: about 355 credits left until Jan 17, not enough for another ad; Kokoro from now on this month",
+   "Instagram post 6b265f7226775268ff456819 (today 12:00 Toronto) still quotes Bot Studio at $9.99 while it is on a 20% Steam sale ($7.99); not edited (from yesterday's note)"
+  ]
  }
 ]
