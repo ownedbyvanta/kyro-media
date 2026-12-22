@@ -18,7 +18,10 @@ Account: free plan, 10,000 credits a month (next reset 2027-01-17). Connector is
 
 **Gate: check the download route before spending any credits.** Run `python3 engine/voice.py check` first. If it says
 `"download": false`, use Kokoro (`tl.say`) and call no ElevenLabs generation tool at all, and add "ElevenLabs skipped: download
-hosts blocked" to the run's errors. Why: on Dec 19, 2026 the scheduled session's network refused storage.googleapis.com and
+hosts blocked" to the run's errors.
+**Dec 21, 2026 (evening):** the owner allowed both hosts in claude.ai Settings > Capabilities > Allowed websites; the check passes from fresh sessions. Credits left after re-voicing the Dec 21 videos: about 1,020 until the Jan 17 reset, so roughly one more ad this month (1 take each, no retakes).
+
+**Per-line clips:** for studio styles that time visuals to `tl.say` lines, generate ONE take with `[pause]` between lines, then cut it per line (see `vo()` in `s_notebook_code.py` / `s_horoscope.py`, clips in `assets/vo_<id>_<n>.mp3`). eleven_v4 reads slower than Kokoro: a 10% `atempo=1.1` keeps ads near 35 s. Why: on Dec 19, 2026 the scheduled session's network refused storage.googleapis.com and
 elevenlabsusercontent.com, so two finished takes (1,223 credits) could not be used. Don't look for another way to fetch them
 (mirrors, relays, other hosts): the fix is the run's cloud environment allowing storage.googleapis.com, which is the owner's setting.
 

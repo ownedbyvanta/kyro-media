@@ -11,15 +11,20 @@ from core import _env
 GOLD, GOLD2, INK, NIGHT1, NIGHT2, RED = '#f5c96a', '#ffe7a8', '#1b1036', '#0b0626', '#341257', '#e11d48'
 V = 'af_nova'
 tl = Timeline()
+# ElevenLabs take, cut into one clip per line (assets/vo_2026-12-21-bnn-horoscope_<n>.mp3 + .words.json)
+_VO = iter(range(99))
+def vo(_text, _voice=None, _speed=None, gap=0.12):
+    i = next(_VO); base = os.path.join(HERE, 'assets', f'vo_2026-12-21-bnn-horoscope_{i}')
+    return tl.say_file(base + '.mp3', base + '.words.json', gap=gap)
 tl.wait(0.1)
-tl.say("Bot News Network horoscope, Christmas week. What do the stars say about your Discord server?", V, 1.1, gap=0.3); tl.mark('aries'); tl.sfx('riser', at=tl.t - 0.5, gain=0.5)
-tl.say("Aries. Everyone's home for the holidays. Your chat will be loud.", V, 1.08, gap=0.3); tl.mark('cancer')
-tl.say("Cancer. Someone posts the same cat picture. Again. Let it happen.", V, 1.08, gap=0.3); tl.mark('leo')
-tl.say("Leo. Big week for your bot. Twenty plus people using it, and a hundred plus commands in a day?", V, 1.1, gap=0.1)
-tl.mark('pro'); tl.say("Free Pro, the next day.", V, 1.0, gap=0.3); tl.mark('cap')
-tl.say("Capricorn. On the free plan, a bot nobody uses for five days takes a nap. One click wakes it.", V, 1.1, gap=0.45); tl.mark('lucky')
-tl.say("Lucky item of the week: a bot with your server's name on it.", V, 1.05, gap=0.35); tl.mark('cta'); tl.sfx('logo', at=tl.t + 0.2)
-tl.say("Make yours free, no code. Kyro hosting dot X Y Z.", V, 1.05, gap=0.2)
+vo("Bot News Network horoscope, Christmas week. What do the stars say about your Discord server?", V, 1.1, gap=0.3); tl.mark('aries'); tl.sfx('riser', at=tl.t - 0.5, gain=0.5)
+vo("Aries. Everyone's home for the holidays. Your chat will be loud.", V, 1.08, gap=0.3); tl.mark('cancer')
+vo("Cancer. Someone posts the same cat picture. Again. Let it happen.", V, 1.08, gap=0.3); tl.mark('leo')
+vo("Leo. Big week for your bot. Twenty plus people using it, and a hundred plus commands in a day?", V, 1.1, gap=0.1)
+tl.mark('pro'); vo("Free Pro, the next day.", V, 1.0, gap=0.3); tl.mark('cap')
+vo("Capricorn. On the free plan, a bot nobody uses for five days takes a nap. One click wakes it.", V, 1.1, gap=0.45); tl.mark('lucky')
+vo("Lucky item of the week: a bot with your server's name on it.", V, 1.05, gap=0.35); tl.mark('cta'); tl.sfx('logo', at=tl.t + 0.2)
+vo("Make yours free, no code. Kyro hosting dot X Y Z.", V, 1.05, gap=0.2)
 DUR = tl.t + 1.8; M = tl.marks
 for k in ('aries', 'cancer', 'leo', 'cap', 'lucky'): tl.sfx('whoosh' if False else 'ping', at=M[k] - 0.05, gain=0.35)
 tl.sfx('powerup', at=M['pro'] + 0.05, gain=0.5)

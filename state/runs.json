@@ -132,5 +132,15 @@
    "Bot Studio for Discord is on sale ($7.99, regular $9.99); Instagram post 6b265f7226775268ff456819 scheduled Dec 22 12:00 Toronto quotes $9.99 (not edited)",
    "store.steampowered.com and botghost.com/docs fetch permission requests went unanswered; verified via gg.deals, a cached Steam copy and BotGhost's help center instead"
   ]
+ },
+ {
+  "at": "2026-12-22T00:41:30Z",
+  "kind": "manual",
+  "ok": true,
+  "summary": "Owner allowed storage.googleapis.com and elevenlabsusercontent.com; download check now passes. Re-voiced both Dec 21 videos with ElevenLabs (James for just-code-it, Madison Rae for the BNN horoscope; 1,206 credits), re-rendered (36.2 s and 39.5 s, -15.7 and -14.5 LUFS) and swapped the new files into the 4 drafts (still drafts).",
+  "made": 0,
+  "uploaded": 4,
+  "scheduled": 0,
+  "errors": []
  }
 ]

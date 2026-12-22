@@ -4098,8 +4098,8 @@
    "hookType": "objection (quote, then flip it)",
    "topic": "blocks or code: 'just code it yourself'",
    "music": "lo-fi 88 BPM",
-   "length": 32.2,
-   "voice": "kokoro:am_michael",
+   "length": 36.2,
+   "voice": "elevenlabs:James - Authentic Content Creator (eGFTcLJzQbjjyhEIyyET)",
    "concept": "Builds on the week's best Instagram post (\"Just use Vercel, it's free.\" So is Kyro): open on a dismissive quote, answer it honestly, and flip the quote in the payoff (\"it IS easy\"). Tests whether the quote-objection pattern holds with a new objection and the notebook style.",
    "hook": "\"just code your own Discord bot.. it's easy\"",
    "claims": [
@@ -4144,7 +4144,7 @@
      {
       "check": "loudness -16 to -14 LUFS",
       "ok": true,
-      "value": -15.2
+      "value": -15.7
      },
      {
       "check": "stills reviewed",
@@ -4156,24 +4156,25 @@
     "tiktok": {
      "id": "6b290074e68c80fa912d8da9",
      "status": "draft",
-     "assetId": "6b290067a2d2116296d764c9"
+     "assetId": "6b29c71effe73299a48d7bd9"
     },
     "instagram": {
      "id": "6b290074e68c80fa912d8daa",
      "status": "draft",
-     "assetId": "6b290067a2d2116296d764c9"
+     "assetId": "6b29c71effe73299a48d7bd9"
     }
    },
    "metrics": {},
    "cost": {
     "usd": 0,
-    "note": "rendered locally; no ElevenLabs credits spent"
+    "elevenlabsCredits": 553,
+    "note": "one eleven_v4 take, cut per line and sped up 10% (pitch kept); re-voiced Dec 21 evening after the owner allowed the ElevenLabs download hosts (Kokoro version replaced)"
    },
    "createdAt": "2026-12-21T10:33:01.036368+00:00",
    "updatedAt": "2026-12-21T10:44:56.187045+00:00",
-   "video": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b290067a2d2116296d764c9",
-   "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b290067a2d2116296d764c9/thumbnail",
-   "uploadedAt": "2026-12-21T10:33:32+00:00",
+   "video": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b29c71effe73299a48d7bd9",
+   "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b29c71effe73299a48d7bd9/thumbnail",
+   "uploadedAt": "2026-12-22T00:41:30.431303+00:00",
    "mediaFile": "media/2026-12-21-just-code-it.mp4",
    "thumbFile": "media/2026-12-21-just-code-it.jpg"
   },
@@ -4189,8 +4190,8 @@
    "hookType": "horoscope / prediction",
    "topic": "holiday busy servers: bot rewards + the sleep catch + branding",
    "music": "celestial harp arps + sleigh bells 120 BPM, drops before the lucky item",
-   "length": 35.1,
-   "voice": "kokoro:af_nova",
+   "length": 39.5,
+   "voice": "elevenlabs:Madison Rae (FyrYFW3P9GUxA348YGWu)",
    "concept": "BNN ep. 4 in a brand-new style: a late-night horoscope for your Discord server, one tarot card per sign. Tests a prediction hook and the honest catch (free bots nap) inside entertainment, plus bot rewards as the payoff of a busy holiday week.",
    "hook": "YOUR SERVER'S HOROSCOPE (for your Discord server)",
    "claims": [
@@ -4231,7 +4232,7 @@
      {
       "check": "loudness -16 to -14 LUFS",
       "ok": true,
-      "value": -15.2
+      "value": -14.5
      },
      {
       "check": "stills reviewed",
@@ -4243,24 +4244,25 @@
     "tiktok": {
      "id": "6b29007518b726ae31c7eaf1",
      "status": "draft",
-     "assetId": "6b290068f4a8544a378fa1f1"
+     "assetId": "6b29c7201a6d36ca2b329be1"
     },
     "instagram": {
      "id": "6b290075e68c80fa912d8e36",
      "status": "draft",
-     "assetId": "6b290068f4a8544a378fa1f1"
+     "assetId": "6b29c7201a6d36ca2b329be1"
     }
    },
    "metrics": {},
    "cost": {
     "usd": 0,
-    "note": "rendered locally; no ElevenLabs credits spent"
+    "elevenlabsCredits": 653,
+    "note": "one eleven_v4 take, cut per line and sped up 10% (pitch kept); re-voiced Dec 21 evening after the owner allowed the ElevenLabs download hosts (Kokoro version replaced)"
    },
    "createdAt": "2026-12-21T10:33:01.036368+00:00",
    "updatedAt": "2026-12-21T10:44:56.516856+00:00",
-   "video": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b290068f4a8544a378fa1f1",
-   "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b290068f4a8544a378fa1f1/thumbnail",
-   "uploadedAt": "2026-12-21T10:33:32+00:00",
+   "video": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b29c7201a6d36ca2b329be1",
+   "thumbnail": "https://buffer-media-uploads.s3.amazonaws.com/6b15fdbc56640375c0e5aa7a/6b29c7201a6d36ca2b329be1/thumbnail",
+   "uploadedAt": "2026-12-22T00:41:30.431303+00:00",
    "mediaFile": "media/2026-12-21-bnn-horoscope.mp4",
    "thumbFile": "media/2026-12-21-bnn-horoscope.jpg"
   }

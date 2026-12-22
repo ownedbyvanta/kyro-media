@@ -10,15 +10,20 @@ HAND = 'Caveat'
 INK, BLUE, RED, GREEN, GREY = '#1f2937', '#1d4ed8', '#dc2626', '#15803d', '#6b7280'
 V = 'am_michael'
 tl = Timeline()
+# ElevenLabs take, cut into one clip per line (assets/vo_2026-12-21-just-code-it_<n>.mp3 + .words.json)
+_VO = iter(range(99))
+def vo(_text, _voice=None, _speed=None, gap=0.12):
+    i = next(_VO); base = os.path.join(HERE, 'assets', f'vo_2026-12-21-just-code-it_{i}')
+    return tl.say_file(base + '.mp3', base + '.words.json', gap=gap)
 tl.wait(0.1)
-tl.say("\"Just code your own Discord bot,\" they said. \"It's easy.\"", V, 1.12, gap=0.2); tl.mark('two'); tl.sfx('scribble')
-tl.say("Okay. Two ways to make the same bot.", V, 1.1, gap=0.15); tl.mark('one')
-tl.say("Way one: learn to code, build the ticket system, fix the error. Fix the next error.", V, 1.14, gap=0.2); tl.mark('way2')
-tl.say("Way two: Kyro. Free, no code. Tickets is already a module. Flip it on.", V, 1.12, gap=0.2); tl.mark('blocks')
-tl.say("Want something custom? Snap blocks together, or write code. Switch any time.", V, 1.12, gap=0.15); tl.mark('cmds')
-tl.say("Plus four hundred fifty commands, ready to go.", V, 1.1, gap=0.35); tl.mark('easy'); tl.sfx('scribble')
-tl.say("So yeah. It is easy.", V, 1.0, gap=0.35); tl.mark('cta'); tl.sfx('logo', at=tl.t + 0.3)
-tl.say("Start free, with five dollars of credit. Kyro hosting dot X Y Z.", V, 1.1, gap=0.2)
+vo("\"Just code your own Discord bot,\" they said. \"It's easy.\"", V, 1.12, gap=0.2); tl.mark('two'); tl.sfx('scribble')
+vo("Okay. Two ways to make the same bot.", V, 1.1, gap=0.15); tl.mark('one')
+vo("Way one: learn to code, build the ticket system, fix the error. Fix the next error.", V, 1.14, gap=0.2); tl.mark('way2')
+vo("Way two: Kyro. Free, no code. Tickets is already a module. Flip it on.", V, 1.12, gap=0.2); tl.mark('blocks')
+vo("Want something custom? Snap blocks together, or write code. Switch any time.", V, 1.12, gap=0.15); tl.mark('cmds')
+vo("Plus four hundred fifty commands, ready to go.", V, 1.1, gap=0.35); tl.mark('easy'); tl.sfx('scribble')
+vo("So yeah. It is easy.", V, 1.0, gap=0.35); tl.mark('cta'); tl.sfx('logo', at=tl.t + 0.3)
+vo("Start free, with five dollars of credit. Kyro hosting dot X Y Z.", V, 1.1, gap=0.2)
 DUR = tl.t + 1.6; M = tl.marks
 for k in ('one', 'way2', 'blocks', 'cmds'): tl.sfx('scribble', at=M[k] + 0.1, gain=0.6)
 
@@ -129,32 +134,32 @@ def draw(c, t):
         write(c, 'Kyro', 600, 520, 84, GREEN, M['two'] + 0.3, 24)
         write(c, 'free, no-code', 600, 590, 58, GREEN, M['two'] + 0.5, 45)
         write(c, 'Discord bot maker', 600, 650, 58, GREEN, M['two'] + 0.8, 45)
-        steps = [('learn to code', 0.4), ('build tickets', 1.6), ('fix the error', 2.9), ('fix the NEXT', 3.7), ('error...', 4.1)]
+        steps = [('learn to code', 0.95), ('build tickets', 1.8), ('fix the error', 3.05), ('fix the NEXT', 5.1), ('error...', 5.5)]
         for i, (s, d) in enumerate(steps):
             write(c, s, 160, 790 + i * 110, 70, INK, M['one'] + d, 26)
-        if t > M['one'] + 4.6: face(c, 330, 1400, M['one'] + 4.6, 'sweat', 0.9)
+        if t > M['one'] + 5.9: face(c, 330, 1400, M['one'] + 5.9, 'sweat', 0.9)
         if t > M['way2']:
-            write(c, 'tickets', 600, 820, 80, INK, M['way2'] + 2.2, 24)
-            toggle(c, 780, 860, M['way2'] + 3.4)
-            tick(c, 640, 1010, GREEN, M['way2'] + 3.7)
-            write(c, 'done.', 720, 1040, 90, GREEN, M['way2'] + 3.8, 20)
+            write(c, 'tickets', 600, 820, 80, INK, M['way2'] + 3.25, 24)
+            toggle(c, 780, 860, M['way2'] + 4.75)
+            tick(c, 640, 1010, GREEN, M['way2'] + 5.0)
+            write(c, 'done.', 720, 1040, 90, GREEN, M['way2'] + 5.1, 20)
     elif t < M['easy']:
         write(c, 'want custom stuff?', 170, 380, 100, BLUE, M['blocks'] - 0.1, 26)
-        block(c, 170, 520, 380, 'when /hello', '#f59e0b', M['blocks'] + 1.0)
-        block(c, 170, 620, 380, 'reply "hi!"', '#8b5cf6', M['blocks'] + 1.5)
-        write(c, 'blocks', 250, 820, 90, INK, M['blocks'] + 1.2, 24)
+        block(c, 170, 520, 380, 'when /hello', '#f59e0b', M['blocks'] + 1.3)
+        block(c, 170, 620, 380, 'reply "hi!"', '#8b5cf6', M['blocks'] + 1.6)
+        write(c, 'blocks', 250, 820, 90, INK, M['blocks'] + 1.4, 24)
         # code side
         c.set_source_rgb(*hexrgb('#111827')); rrect(c, 610, 500, 330, 220, 18); c.fill()
         font(c, 38, 'DejaVu Sans Mono')
         for i, ln in enumerate(['on /hello:', '  reply "hi!"']):
-            k = prog(t, M['blocks'] + 2.1 + i * 0.3, 0.3)
+            k = prog(t, M['blocks'] + 2.45 + i * 0.3, 0.3)
             if k > 0: text(c, ln[:int(len(ln) * k)], 640, 580 + i * 70, 38, '#86efac', 'DejaVu Sans Mono', align='left')
-        write(c, 'or code', 650, 820, 90, INK, M['blocks'] + 2.2, 24)
+        write(c, 'or code', 650, 820, 90, INK, M['blocks'] + 2.5, 24)
         # swap arrows
-        if t > M['blocks'] + 3.0:
+        if t > M['blocks'] + 3.4:
             c.set_source_rgb(*hexrgb(RED)); c.set_line_width(6)
             c.arc(590, 620, 60, math.pi * 1.1, math.pi * 1.9); c.stroke()
-            write(c, 'switch any time', W / 2, 980, 80, RED, M['blocks'] + 3.1, 26, 'center')
+            write(c, 'switch any time', W / 2, 980, 80, RED, M['blocks'] + 3.45, 26, 'center')
         if t > M['cmds']:
             write(c, '+ 450+ commands', W / 2, 1240, 130, GREEN, M['cmds'] - 0.05, 18, 'center', -0.02)
             scrawl_ellipse(c, W / 2, 1200, 440, 110, RED, M['cmds'] + 1.2, 0.5)
@@ -163,10 +168,10 @@ def draw(c, t):
         write(c, 'Discord bot.."', W / 2 + 20, 590, 100, GREY, M['easy'] - 1, 999, 'center', -0.03)
         write(c, "it's easy", W / 2, 820, 190, RED, M['easy'] - 1, 999, 'center', -0.05)
         font(c, 190, HAND); ew = tw(c, "it's easy")
-        strike(c, W / 2 - ew / 2, 770, ew, INK, M['easy'] + 0.1)
-        write(c, 'it IS easy.', W / 2, 1060, 180, GREEN, M['easy'] + 0.5, 14, 'center', 0.03)
-        write(c, '(just not like that)', W / 2, 1200, 74, INK, M['easy'] + 1.0, 26, 'center')
-        face(c, W / 2, 1410, M['easy'] + 0.6, 'happy', 0.8)
+        strike(c, W / 2 - ew / 2, 770, ew, INK, M['easy'] + 0.9)
+        write(c, 'it IS easy.', W / 2, 1060, 180, GREEN, M['easy'] + 1.6, 14, 'center', 0.03)
+        write(c, '(just not like that)', W / 2, 1200, 74, INK, M['easy'] + 2.4, 26, 'center')
+        face(c, W / 2, 1410, M['easy'] + 1.7, 'happy', 0.8)
     else:
         write(c, 'start free', W / 2, 520, 150, INK, M['cta'] - 0.05, 16, 'center', -0.03)
         write(c, 'no code · + $5 credit', W / 2, 680, 84, GREEN, M['cta'] + 0.8, 26, 'center')

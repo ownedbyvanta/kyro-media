@@ -1,0 +1,698 @@
+[
+{
+"text": "[warmly]",
+"type": "word",
+"start": 0,
+"end": 0.067
+},
+{
+"text": "Bot",
+"type": "word",
+"start": 0.08,
+"end": 0.32
+},
+{
+"text": "News",
+"type": "word",
+"start": 0.4,
+"end": 0.56
+},
+{
+"text": "Network",
+"type": "word",
+"start": 0.64,
+"end": 0.96
+},
+{
+"text": "horoscope,",
+"type": "word",
+"start": 1.04,
+"end": 1.92
+},
+{
+"text": "Christmas",
+"type": "word",
+"start": 2,
+"end": 2.4
+},
+{
+"text": "week.",
+"type": "word",
+"start": 2.48,
+"end": 2.92
+},
+{
+"text": "[dramatically]",
+"type": "word",
+"start": 3.12,
+"end": 3.184
+},
+{
+"text": "What",
+"type": "word",
+"start": 3.2,
+"end": 3.28
+},
+{
+"text": "do",
+"type": "word",
+"start": 3.36,
+"end": 3.44
+},
+{
+"text": "the",
+"type": "word",
+"start": 3.52,
+"end": 3.6
+},
+{
+"text": "stars",
+"type": "word",
+"start": 3.68,
+"end": 4.08
+},
+{
+"text": "say",
+"type": "word",
+"start": 4.16,
+"end": 4.32
+},
+{
+"text": "about",
+"type": "word",
+"start": 4.4,
+"end": 4.64
+},
+{
+"text": "your",
+"type": "word",
+"start": 4.8,
+"end": 5.04
+},
+{
+"text": "Discord",
+"type": "word",
+"start": 5.12,
+"end": 5.52
+},
+{
+"text": "server?",
+"type": "word",
+"start": 5.6,
+"end": 6.08
+},
+{
+"text": "[pause]",
+"type": "word",
+"start": 6.72,
+"end": 6.816
+},
+{
+"text": "Aries.",
+"type": "word",
+"start": 6.848,
+"end": 7.56
+},
+{
+"text": "Everyone's",
+"type": "word",
+"start": 7.76,
+"end": 8.24
+},
+{
+"text": "home",
+"type": "word",
+"start": 8.32,
+"end": 8.4
+},
+{
+"text": "for",
+"type": "word",
+"start": 8.48,
+"end": 8.56
+},
+{
+"text": "the",
+"type": "word",
+"start": 8.6,
+"end": 8.64
+},
+{
+"text": "holidays.",
+"type": "word",
+"start": 8.72,
+"end": 9.4
+},
+{
+"text": "Your",
+"type": "word",
+"start": 9.52,
+"end": 9.68
+},
+{
+"text": "chat",
+"type": "word",
+"start": 9.84,
+"end": 10.08
+},
+{
+"text": "will",
+"type": "word",
+"start": 10.24,
+"end": 10.4
+},
+{
+"text": "be",
+"type": "word",
+"start": 10.48,
+"end": 10.56
+},
+{
+"text": "loud.",
+"type": "word",
+"start": 10.72,
+"end": 11.227
+},
+{
+"text": "[pause]",
+"type": "word",
+"start": 11.253,
+"end": 11.84
+},
+{
+"text": "Cancer.",
+"type": "word",
+"start": 11.88,
+"end": 12.64
+},
+{
+"text": "Someone",
+"type": "word",
+"start": 12.88,
+"end": 13.2
+},
+{
+"text": "posts",
+"type": "word",
+"start": 13.28,
+"end": 13.6
+},
+{
+"text": "the",
+"type": "word",
+"start": 13.72,
+"end": 13.84
+},
+{
+"text": "same",
+"type": "word",
+"start": 13.92,
+"end": 14.16
+},
+{
+"text": "cat",
+"type": "word",
+"start": 14.24,
+"end": 14.4
+},
+{
+"text": "picture.",
+"type": "word",
+"start": 14.48,
+"end": 14.96
+},
+{
+"text": "[pause]",
+"type": "word",
+"start": 15.36,
+"end": 15.696
+},
+{
+"text": "Again.",
+"type": "word",
+"start": 15.808,
+"end": 16
+},
+{
+"text": "Let",
+"type": "word",
+"start": 16.48,
+"end": 16.56
+},
+{
+"text": "it",
+"type": "word",
+"start": 16.64,
+"end": 16.72
+},
+{
+"text": "happen.",
+"type": "word",
+"start": 16.8,
+"end": 17.307
+},
+{
+"text": "[pause]",
+"type": "word",
+"start": 17.333,
+"end": 17.92
+},
+{
+"text": "Leo.",
+"type": "word",
+"start": 18.12,
+"end": 18.4
+},
+{
+"text": "Big",
+"type": "word",
+"start": 18.8,
+"end": 18.96
+},
+{
+"text": "week",
+"type": "word",
+"start": 19.04,
+"end": 19.2
+},
+{
+"text": "for",
+"type": "word",
+"start": 19.28,
+"end": 19.36
+},
+{
+"text": "your",
+"type": "word",
+"start": 19.44,
+"end": 19.52
+},
+{
+"text": "bot.",
+"type": "word",
+"start": 19.68,
+"end": 19.92
+},
+{
+"text": "Twenty",
+"type": "word",
+"start": 20.24,
+"end": 20.48
+},
+{
+"text": "plus",
+"type": "word",
+"start": 20.56,
+"end": 20.72
+},
+{
+"text": "people",
+"type": "word",
+"start": 20.8,
+"end": 21.04
+},
+{
+"text": "using",
+"type": "word",
+"start": 21.12,
+"end": 21.36
+},
+{
+"text": "it,",
+"type": "word",
+"start": 21.44,
+"end": 21.6
+},
+{
+"text": "and",
+"type": "word",
+"start": 21.64,
+"end": 21.68
+},
+{
+"text": "a",
+"type": "word",
+"start": 21.76,
+"end": 21.84
+},
+{
+"text": "hundred",
+"type": "word",
+"start": 21.92,
+"end": 22.16
+},
+{
+"text": "plus",
+"type": "word",
+"start": 22.24,
+"end": 22.48
+},
+{
+"text": "commands",
+"type": "word",
+"start": 22.68,
+"end": 22.88
+},
+{
+"text": "in",
+"type": "word",
+"start": 22.92,
+"end": 22.96
+},
+{
+"text": "a",
+"type": "word",
+"start": 23.04,
+"end": 23.12
+},
+{
+"text": "day?",
+"type": "word",
+"start": 23.2,
+"end": 23.72
+},
+{
+"text": "[excited]",
+"type": "word",
+"start": 23.92,
+"end": 24.08
+},
+{
+"text": "Free",
+"type": "word",
+"start": 24.12,
+"end": 24.16
+},
+{
+"text": "Pro,",
+"type": "word",
+"start": 24.24,
+"end": 24.64
+},
+{
+"text": "the",
+"type": "word",
+"start": 24.88,
+"end": 24.96
+},
+{
+"text": "next",
+"type": "word",
+"start": 25.04,
+"end": 25.28
+},
+{
+"text": "day.",
+"type": "word",
+"start": 25.36,
+"end": 25.68
+},
+{
+"text": "[pause]",
+"type": "word",
+"start": 26.16,
+"end": 26.304
+},
+{
+"text": "Capricorn.",
+"type": "word",
+"start": 26.352,
+"end": 26.88
+},
+{
+"text": "On",
+"type": "word",
+"start": 27.2,
+"end": 27.28
+},
+{
+"text": "the",
+"type": "word",
+"start": 27.36,
+"end": 27.4
+},
+{
+"text": "free",
+"type": "word",
+"start": 27.44,
+"end": 27.6
+},
+{
+"text": "plan,",
+"type": "word",
+"start": 27.68,
+"end": 28.16
+},
+{
+"text": "a",
+"type": "word",
+"start": 28.2,
+"end": 28.24
+},
+{
+"text": "bot",
+"type": "word",
+"start": 28.32,
+"end": 28.56
+},
+{
+"text": "nobody",
+"type": "word",
+"start": 28.64,
+"end": 29.04
+},
+{
+"text": "uses",
+"type": "word",
+"start": 29.12,
+"end": 29.36
+},
+{
+"text": "for",
+"type": "word",
+"start": 29.44,
+"end": 29.52
+},
+{
+"text": "five",
+"type": "word",
+"start": 29.68,
+"end": 29.92
+},
+{
+"text": "days",
+"type": "word",
+"start": 30,
+"end": 30.32
+},
+{
+"text": "takes",
+"type": "word",
+"start": 30.4,
+"end": 30.64
+},
+{
+"text": "a",
+"type": "word",
+"start": 30.68,
+"end": 30.72
+},
+{
+"text": "nap.",
+"type": "word",
+"start": 30.88,
+"end": 31.12
+},
+{
+"text": "One",
+"type": "word",
+"start": 31.52,
+"end": 31.68
+},
+{
+"text": "click",
+"type": "word",
+"start": 31.76,
+"end": 32
+},
+{
+"text": "wakes",
+"type": "word",
+"start": 32.24,
+"end": 32.48
+},
+{
+"text": "it.",
+"type": "word",
+"start": 32.56,
+"end": 32.88
+},
+{
+"text": "[long",
+"type": "word",
+"start": 33.92,
+"end": 33.933
+},
+{
+"text": "pause]",
+"type": "word",
+"start": 33.94,
+"end": 33.953
+},
+{
+"text": "[whispers]",
+"type": "word",
+"start": 33.96,
+"end": 33.987
+},
+{
+"text": "Lucky",
+"type": "word",
+"start": 33.993,
+"end": 34.24
+},
+{
+"text": "item",
+"type": "word",
+"start": 34.32,
+"end": 34.56
+},
+{
+"text": "of",
+"type": "word",
+"start": 34.6,
+"end": 34.64
+},
+{
+"text": "the",
+"type": "word",
+"start": 34.72,
+"end": 34.8
+},
+{
+"text": "week:",
+"type": "word",
+"start": 34.88,
+"end": 35.6
+},
+{
+"text": "a",
+"type": "word",
+"start": 35.64,
+"end": 35.68
+},
+{
+"text": "bot",
+"type": "word",
+"start": 35.84,
+"end": 36.08
+},
+{
+"text": "with",
+"type": "word",
+"start": 36.16,
+"end": 36.24
+},
+{
+"text": "your",
+"type": "word",
+"start": 36.32,
+"end": 36.4
+},
+{
+"text": "server's",
+"type": "word",
+"start": 36.56,
+"end": 36.88
+},
+{
+"text": "name",
+"type": "word",
+"start": 36.96,
+"end": 37.2
+},
+{
+"text": "on",
+"type": "word",
+"start": 37.28,
+"end": 37.36
+},
+{
+"text": "it.",
+"type": "word",
+"start": 37.44,
+"end": 37.68
+},
+{
+"text": "[pause]",
+"type": "word",
+"start": 38.24,
+"end": 38.3
+},
+{
+"text": "Make",
+"type": "word",
+"start": 38.32,
+"end": 38.48
+},
+{
+"text": "yours",
+"type": "word",
+"start": 38.52,
+"end": 38.72
+},
+{
+"text": "free,",
+"type": "word",
+"start": 38.8,
+"end": 39.28
+},
+{
+"text": "no",
+"type": "word",
+"start": 39.36,
+"end": 39.44
+},
+{
+"text": "code.",
+"type": "word",
+"start": 39.52,
+"end": 40.08
+},
+{
+"text": "Kyro",
+"type": "word",
+"start": 40.16,
+"end": 40.48
+},
+{
+"text": "hosting",
+"type": "word",
+"start": 40.56,
+"end": 41.04
+},
+{
+"text": "dot",
+"type": "word",
+"start": 41.08,
+"end": 41.12
+},
+{
+"text": "X",
+"type": "word",
+"start": 41.28,
+"end": 41.44
+},
+{
+"text": "Y",
+"type": "word",
+"start": 41.52,
+"end": 41.6
+},
+{
+"text": "Z.",
+"type": "word",
+"start": 41.68,
+"end": 42.16
+}
+]
