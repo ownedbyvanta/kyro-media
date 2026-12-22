@@ -35,10 +35,10 @@
   "kind": "kyro"
  },
  "kyro_commands": {
-  "claim": "Kyro bots come with 450+ commands",
-  "value": "450+ commands",
-  "source": "kyrohosting.xyz/free-discord-bot",
-  "checked": "2026-12-13",
+  "claim": "Kyro bots come with 570+ commands across 24 modules",
+  "value": "570+ commands",
+  "source": "kyrohosting.xyz (apps/web/src/seo/data.js); counted from the bot's command registry (577 commands, 24 modules)",
+  "checked": "2026-12-22",
   "kind": "kyro"
  },
  "kyro_branding": {
@@ -63,10 +63,10 @@
   "kind": "kyro"
  },
  "kyro_modules": {
-  "claim": "Built-in modules include moderation, anti-nuke with restore, tickets, applications, levels, welcome journeys, birthdays, giveaways, streaks, economy and family",
+  "claim": "Built-in modules include moderation, anti-nuke with restore, a raid shield, tickets, applications, levels, welcome journeys, birthdays, giveaways, streaks, economy, family, activity checks and mini-games",
   "value": "modules",
   "source": "Kyro modules list (apps/runtime/src/modules)",
-  "checked": "2026-12-13",
+  "checked": "2026-12-22",
   "kind": "kyro"
  },
  "kyro_bot_rewards": {
@@ -127,5 +127,60 @@
   "source": "Kyro's own published Instagram post (Buffer post 6b1e2a4e4e5641fbcca170a6, read 2026-12-20); kyrohosting.xyz/tools itself could not be fetched that day",
   "checked": "2026-12-20",
   "kind": "kyro"
+ },
+ "kyro_minigames": {
+  "claim": "Kyro bots have 18 mini-games under /play: Wordle, Connect 4, tic-tac-toe, chat races, trivia, hangman, minesweeper, 2048, sudoku, memory match, reversi, checkers, battleship, crazy eights, werewolf, bingo, party prompts and word chain, with server leaderboards",
+  "value": "18 games",
+  "source": "Kyro /play module (apps/runtime/src/modules/play); kyrohosting.xyz/changelog Dec 22",
+  "checked": "2026-12-22",
+  "kind": "kyro",
+  "liveAfter": "the Dec 22 deploy: use only once kyrohosting.xyz/changelog lists 'Multiplayer games'"
+ },
+ "kyro_activity_checks": {
+  "claim": "Activity checks: staff post a check that members answer with a button, and optional tracking shows who has gone quiet; nothing happens to anyone until the server owner chooses",
+  "value": "activity checks",
+  "source": "Kyro activity module (apps/runtime/src/modules/activity.ts); kyrohosting.xyz/changelog Dec 22",
+  "checked": "2026-12-22",
+  "kind": "kyro",
+  "liveAfter": "the Dec 22 deploy: use only once kyrohosting.xyz/changelog lists 'Activity checks'"
+ },
+ "kyro_raid_shield": {
+  "claim": "Kyro's raid shield catches slow and disguised raids, like spaced-out invite spam and @everyone spam through external apps, has a raid mode, and anti-nuke contains hacked admin accounts and undoes what they did",
+  "value": "raid shield",
+  "source": "Kyro anti-raid and anti-nuke (apps/runtime/src/modules/raidShield.ts, antinukeCore.ts); kyrohosting.xyz/changelog",
+  "checked": "2026-12-22",
+  "kind": "kyro",
+  "liveAfter": "the Dec 22 deploy: use only once kyrohosting.xyz/changelog lists 'Anti-raid: fewer false alarms'"
+ },
+ "kyro_any_servers": {
+  "claim": "Kyro plans are per bot: one bot can join any number of servers, with no per-server fee",
+  "value": "any number of servers",
+  "source": "Kyro plan limits (no server cap in apps/api or packages/shared/src/limits.ts); kyrohosting.xyz/alternatives/scnx",
+  "checked": "2026-12-22",
+  "kind": "kyro"
+ },
+ "scnx_branding": {
+  "claim": "SCNX removes its own branding only on its Professional plan, €7.19 a month (EU price)",
+  "value": "€7.19",
+  "source": "scnx.xyz/plans",
+  "checked": "2026-12-22",
+  "kind": "competitor",
+  "competitor": "SCNX"
+ },
+ "scnx_ads": {
+  "claim": "SCNX's free Starter plan needs a short ad video every 14 days to keep the bot online, and shows ads in the dashboard",
+  "value": "ad every 14 days",
+  "source": "scnx.xyz/plans",
+  "checked": "2026-12-22",
+  "kind": "competitor",
+  "competitor": "SCNX"
+ },
+ "scnx_per_server": {
+  "claim": "SCNX's paid plans are per server; each extra server costs €1.99 to €2.49 a month",
+  "value": "€1.99-€2.49",
+  "source": "scnx.xyz/plans",
+  "checked": "2026-12-22",
+  "kind": "competitor",
+  "competitor": "SCNX"
  }
 }

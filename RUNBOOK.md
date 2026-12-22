@@ -8,6 +8,7 @@ and Instagram, keeps the publishing queue full, measures what works and adjusts.
 - Never publish directly. New posts are always created with `saveToDraft: true`. Drafts only become scheduled through step 6. Never use `shareNow` or `shareNext`.
 - Never invent facts, statistics, user counts, testimonials or prices. Every factual claim in a script cites an id in `state/facts.json`. A competitor fact is used only if its `checked` date is within 7 days (re-verify it otherwise).
 - Never mention a competitor's price unless it's a verified fact. BotGhost's prices are not public, so never state one.
+- A fact with a `liveAfter` field describes a feature that isn't released yet: use it only once that condition holds (fetch kyrohosting.xyz/changelog and look for the named entry). Once it's live, delete the `liveAfter` field.
 - Bots made with Kyro never mention Kyro. Don't show or imply "powered by Kyro" inside a user's bot.
 - **Platforms on hold** (`scheduleHold` in `state/settings.json`; TikTok since Dec 19, 2026, while the owner's appeals are pending): keep making and uploading drafts for them, but never schedule, publish or edit them onto the schedule. Fill gaps with the other platforms. Only the owner lifts a hold (they say the appeals cleared); never remove it yourself.
 - Only upload videos that pass `qa.py`. Never delete or edit posts that the engine didn't create, except to schedule drafts (step 6) or when a dashboard request asks for it.
