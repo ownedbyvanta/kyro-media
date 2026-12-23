@@ -1,0 +1,13 @@
+[
+  {
+    "at": "2026-12-23T09:38:17.062Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "First run, by hand: 2 ideas, 1 trend, 1 draft (discord-web-presence-settings); imported into a local copy of Kyro with every check passing.",
+    "ideas": 2,
+    "drafts": [
+      "discord-web-presence-settings"
+    ],
+    "errors": []
+  }
+]

@@ -1,0 +1,730 @@
+[
+  {
+    "slug": "how-to-stop-discord-raids",
+    "topic": "security",
+    "title": "How to Stop Raids on a Discord Server: Before, During and After | Kyro Learn",
+    "description": "A practical checklist to stop Discord raids: verification levels, mention limits, AutoMod, raid alerts, pausing invites, and what to do while a raid is happening.",
+    "h1": "How to stop raids on a Discord server",
+    "summary": "The settings to change before a raid, what to press while one is happening, and how a bot can do the watching for you.",
+    "keyword": "how to stop discord raids",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "body": [
+      [
+        "p",
+        "Discord defines a raid as a large number of users or bots joining a server at once to disrupt it, and raiding is against its Terms of Service. Most raids follow the same pattern: dozens of new or throwaway accounts join through a public invite, then flood channels with spam, mass mentions or shock content. The good news is that each step of that pattern has a setting that blocks it."
+      ],
+      [
+        "h2",
+        "Before a raid: five settings to change today"
+      ],
+      [
+        "steps",
+        [
+          [
+            "Raise your verification level",
+            "In **Server Settings > Safety Setup**, set a verification level. Low requires a verified email. Medium also requires the account to be registered on Discord for more than five minutes. High adds being a member of your server for more than ten minutes, and Highest adds a verified phone number. Medium or High stops most throwaway accounts from chatting the moment they join."
+          ],
+          [
+            "Limit who can mention everyone",
+            "Raiders love `@everyone`, `@here` and role pings because one message reaches everybody. Discord recommends giving the mention permission only to roles you trust, like moderators. Check the @everyone role and any default member role."
+          ],
+          [
+            "Turn on AutoMod’s spam filters",
+            "AutoMod can block messages with too many mentions (you choose the limit, up to 50 per message) and filter spam. A custom keyword rule with wildcards like `*discord.gg/*` stops new members posting invite links, with an exemption for your staff role."
+          ],
+          [
+            "Set up raid alerts",
+            "Under **Safety Setup > Raid Protection**, Discord can alert you when its systems detect a likely join raid. Send the alerts to a channel your moderators actually watch."
+          ],
+          [
+            "Keep public invites under control",
+            "Use invites that expire, and know where your permanent invite is posted. A raid almost always comes through a public link."
+          ]
+        ]
+      ],
+      [
+        "h2",
+        "During a raid: stop the flow, then clean up"
+      ],
+      [
+        "p",
+        "The first job is to stop new accounts arriving. Cleaning up comes second, because deleting spam while raiders keep joining is a losing game."
+      ],
+      [
+        "ol",
+        [
+          "**Pause invites.** Discord’s Security Actions let you pause invites, and also pause DMs between members who aren’t friends, for a set time. Paused invites keep working afterwards, so you don’t have to replace links you’ve posted elsewhere.",
+          "**Slow the channels being hit.** Turn on slowmode in the flooded channels so each raider can only post occasionally.",
+          "**Ban the raid accounts, not just the messages.** Look at the member list sorted by join date: raid accounts usually joined within the same minute or two.",
+          "**Report the raid to Discord** from the server menu (Report Raid). Discord uses these reports to build better protection."
+        ]
+      ],
+      [
+        "h2",
+        "After a raid"
+      ],
+      [
+        "ul",
+        [
+          "Turn invites and DMs back on, and keep the verification level where it was during the raid for a few days. Raiders often come back.",
+          "Check your audit log for anything a raider changed, and that no member got roles they shouldn’t have.",
+          "Tell your members what happened and that you’ve dealt with it. Silence makes people think the server is unmoderated."
+        ]
+      ],
+      [
+        "h2",
+        "What Discord’s tools don’t do"
+      ],
+      [
+        "p",
+        "Discord’s settings are a strong base, but they rely on someone noticing the raid and pressing the right buttons. They don’t hold new accounts back for review, react to a join flood on their own at 3 a.m., or protect you when a trusted staff account is hacked and starts deleting channels. That’s the gap a security bot fills."
+      ],
+      [
+        "kyro",
+        {
+          "title": "Let your bot watch the door",
+          "text": "A Kyro bot can detect join floods and lock the door for a few minutes (`/antiraid massjoin`), screen accounts made in the last week (`/antiraid newaccounts`), and start raid mode in one command (`/antiraid raidmode`), which pauses invites and DMs, turns on slowmode and holds new joiners. Anti-nuke watches for staff accounts that suddenly start deleting things, and `/logs alerts` puts every raid warning in one staff channel.",
+          "to": "/discord-security-bot",
+          "label": "See the security features"
+        }
+      ]
+    ],
+    "faq": [
+      [
+        "Can I stop raids without a bot?",
+        "Mostly, yes: a verification level of Medium or High, a mention limit, AutoMod and paused invites stop most raids. A bot adds automatic reactions when nobody is online."
+      ],
+      [
+        "Which verification level should I use?",
+        "Medium suits most public servers. Use High during or after a raid, since it also makes new members wait ten minutes before chatting."
+      ],
+      [
+        "Does pausing invites delete my invite links?",
+        "No. Paused invites stop working until you resume them, then work again as before."
+      ]
+    ],
+    "sources": [
+      [
+        "Discord: How to protect your server from raids",
+        "https://support.discord.com/hc/en-us/articles/10989121220631"
+      ],
+      [
+        "Discord: Verification Levels",
+        "https://support.discord.com/hc/en-us/articles/216679607"
+      ],
+      [
+        "Discord: Activity Alerts and Security Actions",
+        "https://support.discord.com/hc/en-us/articles/17439993574167"
+      ],
+      [
+        "Discord blog: anti-spam, raid and AutoMod update",
+        "https://discord.com/blog/new-anti-spam-raid-automod-safety-update"
+      ],
+      [
+        "Discord: Auto moderation in Discord",
+        "https://discord.com/moderation/1500000178701-321-auto-moderation-in-discord"
+      ],
+      [
+        "Discord: Securing your server",
+        "https://discord.com/community/securing-your-server"
+      ]
+    ],
+    "related": [
+      "discord-automod-vs-moderation-bot",
+      "discord-bot-permissions-explained",
+      "discord-server-rules-template"
+    ],
+    "docs": [
+      "server-tools",
+      "safety"
+    ]
+  },
+  {
+    "slug": "discord-automod-vs-moderation-bot",
+    "topic": "moderation",
+    "title": "Discord AutoMod vs a Moderation Bot: What Each One Does | Kyro Learn",
+    "description": "What Discord’s built-in AutoMod can and can’t do, its real limits (rules, keywords, regex), and when a moderation bot is worth adding on top.",
+    "h1": "Discord AutoMod vs a moderation bot",
+    "summary": "AutoMod blocks messages before anyone sees them; a bot remembers who broke the rules. Most servers want both.",
+    "keyword": "discord automod vs bot",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "body": [
+      [
+        "p",
+        "AutoMod is Discord’s built-in filter. It checks messages as they’re sent and can block them, alert your moderators or time someone out. A moderation bot is an app you add to the server that reads messages after they’re posted and acts on them. They overlap, but they’re good at different things."
+      ],
+      [
+        "h2",
+        "What AutoMod can do"
+      ],
+      [
+        "ul",
+        [
+          "**Commonly flagged words:** three ready-made lists (insults and slurs, sexual content, severe profanity). They’re English only, and Discord doesn’t publish what’s on them.",
+          "**Custom keyword rules:** up to six per server, each with up to 1,000 words or phrases of 60 characters or less, in any language. Wildcards (`*`) match parts of words, and each rule can also hold up to 10 regular expressions.",
+          "**Spam filters:** one rule for messages that look like spam (trained on reports, English only) and one for mention spam, with a limit you set up to 50 mentions per message.",
+          "**Member profile filter:** blocks words in usernames and server nicknames until the member changes them.",
+          "**Responses:** block the message (with a short note only the sender sees), send an alert to a staff channel, or time the member out. Timeouts are available on keyword and mention spam rules."
+        ]
+      ],
+      [
+        "p",
+        "The big advantage is timing: a blocked message is never posted, so nobody sees it. A bot only sees a message after it’s already in the channel."
+      ],
+      [
+        "h2",
+        "Where AutoMod stops"
+      ],
+      [
+        "ul",
+        [
+          "It has no memory. It doesn’t count warnings, escalate from a warning to a timeout to a ban, or keep a case history of a member.",
+          "Admins and anyone with Manage Server are always exempt, and messages from apps installed on the server aren’t checked.",
+          "Rules can only be created and edited on desktop.",
+          "It filters messages and profiles. It doesn’t handle raids, verification, logging every edit and deletion, or punishments that expire on a schedule."
+        ]
+      ],
+      [
+        "h2",
+        "Side by side"
+      ],
+      [
+        "table",
+        {
+          "cols": [
+            "",
+            "Discord AutoMod",
+            "A moderation bot"
+          ],
+          "rows": [
+            [
+              "Blocks a message before it’s seen",
+              "Yes",
+              "No: deletes it right after"
+            ],
+            [
+              "Keyword and regex filters",
+              "Yes, with fixed limits",
+              "Yes, limits depend on the bot"
+            ],
+            [
+              "Warnings and strike escalation",
+              "No",
+              "Yes"
+            ],
+            [
+              "Case history per member",
+              "No",
+              "Yes"
+            ],
+            [
+              "Timed bans and mutes",
+              "Timeouts only",
+              "Yes"
+            ],
+            [
+              "Logs of edits, deletions and joins",
+              "Alerts for its own hits",
+              "Yes"
+            ],
+            [
+              "Raid and join-flood protection",
+              "Separate Discord settings",
+              "Depends on the bot"
+            ],
+            [
+              "Cost",
+              "Free",
+              "Free to paid"
+            ]
+          ]
+        }
+      ],
+      [
+        "h2",
+        "The setup most servers should use"
+      ],
+      [
+        "ol",
+        [
+          "Turn on AutoMod’s commonly flagged words and mention spam rule. They cost nothing and catch the worst content before it lands.",
+          "Put your server-specific words in AutoMod custom keyword rules, so those messages are blocked too.",
+          "Add a moderation bot for everything with memory: warnings that add up, timed punishments, case history, logs and raid protection.",
+          "Send AutoMod alerts and the bot’s logs to the same staff channel, so moderators see everything in one place."
+        ]
+      ],
+      [
+        "kyro",
+        {
+          "title": "A moderation bot with your server’s name",
+          "text": "Kyro bots handle the parts AutoMod doesn’t: warnings, timeouts and bans with a case history, a word censor with groups and exemptions (`/censor`), Chat Rules that escalate automatically (`/chatrules new`), full server logs and anti-raid. The bot carries your own name and avatar.",
+          "to": "/discord-moderation-bot",
+          "label": "See moderation features"
+        }
+      ]
+    ],
+    "faq": [
+      [
+        "Is AutoMod available on every server?",
+        "Yes. Discord says AutoMod is available to all servers. You need Manage Server or Administrator to set it up, and only on desktop."
+      ],
+      [
+        "How many words can AutoMod block?",
+        "Each custom keyword rule holds up to 1,000 terms, and a server can have up to six custom keyword rules."
+      ],
+      [
+        "Do I still need a bot if I use AutoMod?",
+        "For small servers, AutoMod alone may be enough. Once you need warnings that add up, logs or raid protection, add a bot."
+      ]
+    ],
+    "sources": [
+      [
+        "Discord: AutoMod FAQ",
+        "https://support.discord.com/hc/articles/4421269296535"
+      ],
+      [
+        "Discord developer docs: Auto Moderation (limits)",
+        "https://docs.discord.com/developers/resources/auto-moderation"
+      ],
+      [
+        "Discord: AutoMod regex",
+        "https://support.discord.com/hc/en-us/articles/10069840290711"
+      ]
+    ],
+    "related": [
+      "how-to-stop-discord-raids",
+      "discord-server-rules-template",
+      "how-to-make-a-ticket-system-on-discord"
+    ],
+    "docs": [
+      "moderation",
+      "chat-rules"
+    ]
+  },
+  {
+    "slug": "discord-server-rules-template",
+    "topic": "growth",
+    "title": "Discord Server Rules Template (Copy, Edit, Paste) | Kyro Learn",
+    "description": "A ready-to-use Discord server rules template you can copy and edit, plus how to write rules people actually follow and how to make new members accept them.",
+    "h1": "A Discord server rules template you can copy",
+    "summary": "A short rules list to copy and adapt, what makes rules work, and how to make new members agree to them before they chat.",
+    "keyword": "discord server rules template",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "body": [
+      [
+        "p",
+        "Good rules are short, specific and enforced the same way every time. Discord suggests basing some of your rules on its Community Guidelines and Terms of Service, then adding the ones your server needs. The template below does exactly that: copy it, delete what doesn’t fit, and add your own."
+      ],
+      [
+        "template",
+        {
+          "title": "Server rules template",
+          "text": "📜 Server rules\n\n1. Be respectful. No harassment, hate speech, slurs or personal attacks.\n2. Follow Discord’s Community Guidelines and Terms of Service: discord.com/guidelines\n3. Keep it safe for work. No NSFW content outside channels marked for it.\n4. No spam. That includes mass mentions, repeated messages and walls of emoji.\n5. No advertising or invite links without staff permission, including in DMs to members.\n6. Use the right channel. Check channel descriptions before posting.\n7. No sharing other people’s personal information.\n8. Keep usernames and avatars appropriate.\n9. Listen to staff. If you disagree with a decision, open a ticket instead of arguing in chat.\n\nBreaking the rules leads to a warning, then a timeout, then a ban. Serious breaks can mean an instant ban."
+        }
+      ],
+      [
+        "h2",
+        "How to write rules people follow"
+      ],
+      [
+        "ul",
+        [
+          "**Keep it under ten rules.** Long rule lists don’t get read. Put details in channel descriptions instead.",
+          "**Say what to do, not only what not to do.** “Open a ticket instead of arguing in chat” tells people where to go.",
+          "**Write down the consequences.** A warning, then a timeout, then a ban makes moderation feel fair rather than random.",
+          "**Number them.** Moderators can then say “rule 4” instead of retyping the rule.",
+          "**Adapt them to your server.** A gaming server might add rules about cheating; a study server about sharing answers."
+        ]
+      ],
+      [
+        "h2",
+        "Where to put your rules"
+      ],
+      [
+        "p",
+        "Post them in a read-only `#rules` channel near the top of your channel list, and pin them. If your server is a Community server, Discord requires a rules or guidelines channel, and you can also turn on **Rules Screening**: new members must agree to your rules before they can talk, react or DM other members. You’ll find it in **Server Settings > Safety Setup**, under DM and Spam Protection."
+      ],
+      [
+        "h2",
+        "Enforcing them"
+      ],
+      [
+        "p",
+        "Rules only matter if they’re enforced the same way for everyone. Keep a record of warnings, so the second break of a rule is treated as a second break, and agree as a staff team on what each consequence is for."
+      ],
+      [
+        "kyro",
+        {
+          "title": "Enforce the ladder automatically",
+          "text": "With a Kyro bot, warnings and timeouts are recorded as cases you can look up per member, and Chat Rules (`/chatrules new`) can escalate on their own: a warning first, a timeout on a repeat, then a ban. `/verify setup` can also hold new members until they press a button after reading the rules.",
+          "to": "/discord-moderation-bot",
+          "label": "See moderation features"
+        }
+      ]
+    ],
+    "faq": [
+      [
+        "Do I need Community enabled to use Rules Screening?",
+        "Yes. Rules Screening is only available on Community servers."
+      ],
+      [
+        "How many rules should a Discord server have?",
+        "There’s no official number, but short lists of around five to ten rules are much more likely to be read."
+      ],
+      [
+        "Can I copy this template?",
+        "Yes, it’s free to copy and change for your own server."
+      ]
+    ],
+    "sources": [
+      [
+        "Discord: Developing server rules",
+        "https://discord.com/community/developing-server-rules"
+      ],
+      [
+        "Discord: Rules Screening",
+        "https://support.discord.com/hc/en-us/articles/1500000466882"
+      ],
+      [
+        "Discord: Enabling Community",
+        "https://support.discord.com/hc/en-us/articles/360047132851"
+      ]
+    ],
+    "related": [
+      "discord-automod-vs-moderation-bot",
+      "how-to-stop-discord-raids",
+      "how-to-make-a-ticket-system-on-discord"
+    ],
+    "docs": [
+      "moderation",
+      "chat-rules"
+    ]
+  },
+  {
+    "slug": "discord-bot-permissions-explained",
+    "topic": "building-bots",
+    "title": "Discord Bot Permissions Explained: What to Give a Bot (and What Not To) | Kyro Learn",
+    "description": "Which permissions a Discord bot really needs, why Administrator is risky, how the role hierarchy limits bots, and how to fix “missing permissions” errors.",
+    "h1": "Discord bot permissions, explained",
+    "summary": "Why “Administrator” is the wrong default, what each common permission lets a bot do, and why a bot’s role position matters.",
+    "keyword": "discord bot permissions",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "body": [
+      [
+        "p",
+        "When you invite a bot, the invite link lists the permissions it asks for. It’s tempting to tick Administrator so everything just works. That’s the riskiest choice you can make, and usually an unnecessary one."
+      ],
+      [
+        "h2",
+        "Why Administrator is risky"
+      ],
+      [
+        "p",
+        "Administrator grants every permission and bypasses every channel-specific permission. Discord’s own moderator guidance points out what that means for a bot: if the bot or its owner’s account is ever compromised, it can delete your channels, remove your roles and emoji, and create new roles with Administrator to hand out. Give a bot only what its features need."
+      ],
+      [
+        "h2",
+        "The permissions bots usually need"
+      ],
+      [
+        "table",
+        {
+          "cols": [
+            "Feature",
+            "Permissions"
+          ],
+          "rows": [
+            [
+              "Reading and replying in chat",
+              "View Channels, Send Messages, Embed Links, Read Message History"
+            ],
+            [
+              "Deleting spam, purging",
+              "Manage Messages"
+            ],
+            [
+              "Timeouts",
+              "Moderate Members"
+            ],
+            [
+              "Kicks and bans",
+              "Kick Members, Ban Members"
+            ],
+            [
+              "Giving roles (self roles, levels, verification)",
+              "Manage Roles"
+            ],
+            [
+              "Creating ticket channels, slowmode",
+              "Manage Channels"
+            ],
+            [
+              "Logging who did what",
+              "View Audit Log"
+            ],
+            [
+              "Reposting messages under other names",
+              "Manage Webhooks"
+            ]
+          ]
+        }
+      ],
+      [
+        "h2",
+        "The role hierarchy: why a bot says “missing permissions”"
+      ],
+      [
+        "p",
+        "Permissions aren’t the whole story. Discord also compares the bot’s highest role with the member it’s acting on. A bot can only kick, ban or change the nickname of members whose highest role is below the bot’s highest role, and it can only manage roles below its own."
+      ],
+      [
+        "p",
+        "So if your bot can’t give a role or time someone out even though it has the permission, the fix is almost always the same: in **Server Settings > Roles**, drag the bot’s role above the roles it needs to manage. Keep it below your admin roles, so the bot can never act on your senior staff."
+      ],
+      [
+        "h2",
+        "Scopes: bot and applications.commands"
+      ],
+      [
+        "p",
+        "An invite link also lists scopes. `bot` adds the bot to your server with the permissions above. `applications.commands` lets it register slash commands, and Discord includes it by default with the `bot` scope."
+      ],
+      [
+        "h2",
+        "A quick permission check"
+      ],
+      [
+        "ol",
+        [
+          "Open the bot’s role in Server Settings and make sure Administrator is off unless you truly need it.",
+          "Compare the bot’s permissions with the features you actually use, and remove the rest.",
+          "Check the bot’s role position: above the roles it manages, below your admins.",
+          "Look at channel overrides on private channels. A bot can’t moderate a channel it can’t see."
+        ]
+      ],
+      [
+        "kyro",
+        {
+          "title": "Invite links that ask for less",
+          "text": "A Kyro bot’s invite link asks for the permissions its features need, not Administrator, and the dashboard tells you when a feature is missing one in a particular server. Because each Kyro bot is your own Discord application, it carries your name and avatar too.",
+          "to": "/docs/invite-permissions",
+          "label": "Read about invite permissions"
+        }
+      ]
+    ],
+    "faq": [
+      [
+        "Should I give my bot Administrator?",
+        "Only if you fully trust the bot and its developer and it really needs every permission. Most bots work with a short list of specific permissions."
+      ],
+      [
+        "Why can’t my bot ban someone even with Ban Members?",
+        "The member’s highest role is probably above or equal to the bot’s. Move the bot’s role higher in Server Settings > Roles."
+      ],
+      [
+        "What does the applications.commands scope do?",
+        "It lets the bot add slash commands to your server. Discord includes it with the bot scope by default."
+      ]
+    ],
+    "sources": [
+      [
+        "Discord developer docs: Permissions (hierarchy)",
+        "https://docs.discord.com/developers/topics/permissions"
+      ],
+      [
+        "Discord: Permissions on Discord (moderator guide)",
+        "https://discord.com/moderation/1500000176222-201-permissions-on-discord"
+      ],
+      [
+        "Discord: Roles and permissions",
+        "https://support.discord.com/hc/en-us/articles/214836687"
+      ],
+      [
+        "Discord developer docs: OAuth2 scopes",
+        "https://docs.discord.com/developers/topics/oauth2"
+      ]
+    ],
+    "related": [
+      "how-to-stop-discord-raids",
+      "how-to-make-a-ticket-system-on-discord",
+      "discord-automod-vs-moderation-bot"
+    ],
+    "docs": [
+      "invite-permissions",
+      "safety"
+    ]
+  },
+  {
+    "slug": "how-to-make-a-ticket-system-on-discord",
+    "topic": "moderation",
+    "title": "How to Make a Ticket System on Discord (3 Ways) | Kyro Learn",
+    "description": "Three ways to run support tickets on Discord: private channels, private threads, or a ticket bot with forms, claiming and transcripts. What each one is good for.",
+    "h1": "How to make a ticket system on Discord",
+    "summary": "Private channels, private threads or a ticket bot: how each works, what it costs your staff, and which to pick.",
+    "keyword": "discord ticket system",
+    "published": "2026-12-23",
+    "updated": "2026-12-23",
+    "body": [
+      [
+        "p",
+        "A ticket system gives each member’s request its own private space with your staff, so reports, appeals and questions don’t happen in public chat. There are three ways to do it, from fully manual to fully automatic."
+      ],
+      [
+        "h2",
+        "1. Private channels made by hand"
+      ],
+      [
+        "p",
+        "A moderator creates a channel, hides it from @everyone and adds the member and the staff role. It needs no tools at all, but every request needs a moderator online to set it up, and old channels pile up unless someone deletes them."
+      ],
+      [
+        "p",
+        "**Good for:** tiny servers with a handful of requests a month."
+      ],
+      [
+        "h2",
+        "2. Private threads"
+      ],
+      [
+        "p",
+        "Private threads are available on every server. They live inside a text channel and only the people added to them can see them, plus anyone with the Manage Threads permission, which makes them a light-weight ticket. Members need the Create Private Threads permission to open one, and private threads can only be made in text channels, not forums."
+      ],
+      [
+        "p",
+        "The downside is structure: there’s no form, no claiming, no record of who handled what, and no transcript when it’s closed."
+      ],
+      [
+        "p",
+        "**Good for:** small servers where members are comfortable opening a thread themselves."
+      ],
+      [
+        "h2",
+        "3. A ticket bot"
+      ],
+      [
+        "p",
+        "A ticket bot posts a panel with an “Open ticket” button. Members press it, answer a few questions, and the bot opens a private channel or thread with the right staff. Staff claim the ticket so two people don’t answer the same one, and the bot saves a transcript when it’s closed."
+      ],
+      [
+        "p",
+        "**Good for:** any server where support is a regular job, or where you need a record of reports and appeals."
+      ],
+      [
+        "h2",
+        "Which to pick"
+      ],
+      [
+        "table",
+        {
+          "cols": [
+            "",
+            "Private channels",
+            "Private threads",
+            "Ticket bot"
+          ],
+          "rows": [
+            [
+              "Member can open it alone",
+              "No",
+              "Yes",
+              "Yes"
+            ],
+            [
+              "Questions when opening",
+              "No",
+              "No",
+              "Yes"
+            ],
+            [
+              "Claiming by staff",
+              "No",
+              "No",
+              "Yes"
+            ],
+            [
+              "Transcript when closed",
+              "No",
+              "No",
+              "Yes"
+            ],
+            [
+              "Tidies up after itself",
+              "No",
+              "Threads archive",
+              "Yes"
+            ],
+            [
+              "Setup time",
+              "None",
+              "A few minutes",
+              "A few minutes"
+            ]
+          ]
+        }
+      ],
+      [
+        "h2",
+        "Tips for any ticket system"
+      ],
+      [
+        "ul",
+        [
+          "Ask for the details you always need up front (what happened, who was involved, a message link), so the first reply can help.",
+          "Agree as a team how fast a ticket should get a first reply, and check it now and then.",
+          "Keep transcripts of reports and appeals, so a later decision can refer back to them.",
+          "Close tickets with a short summary of the outcome, so the member knows it’s resolved."
+        ]
+      ],
+      [
+        "kyro",
+        {
+          "title": "Tickets in a bot with your name",
+          "text": "A Kyro bot posts ticket panels (`/ticket setup`) with up to five questions, lets staff claim and prioritise tickets, saves HTML transcripts, and can ask members how it went after closing. `/ticket stats` shows response times and staff workload.",
+          "to": "/discord-ticket-bot",
+          "label": "See the ticket bot"
+        }
+      ]
+    ],
+    "faq": [
+      [
+        "Are private threads free on Discord?",
+        "Yes. Private threads are available on all servers."
+      ],
+      [
+        "Can moderators see private threads?",
+        "Anyone with the Manage Threads permission can see private threads, as well as the people added to them."
+      ],
+      [
+        "What should a ticket form ask?",
+        "Keep it short: what the ticket is about, the details staff always need, and any links or IDs. Three to five questions is usually enough."
+      ]
+    ],
+    "sources": [
+      [
+        "Discord blog: Threads (private threads for all servers)",
+        "https://discord.com/blog/connect-the-conversation-with-threads-on-discord"
+      ],
+      [
+        "Discord developer docs: Threads",
+        "https://docs.discord.com/developers/topics/threads"
+      ],
+      [
+        "Discord: Thread permissions",
+        "https://support.discord.com/hc/articles/4404809613847"
+      ]
+    ],
+    "related": [
+      "discord-automod-vs-moderation-bot",
+      "discord-server-rules-template",
+      "discord-bot-permissions-explained"
+    ],
+    "docs": [
+      "server-tools",
+      "moderation"
+    ]
+  }
+]

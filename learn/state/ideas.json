@@ -1,0 +1,62 @@
+[
+  {
+    "id": "i-20261223-1",
+    "key": "presence-setting-web",
+    "title": "Discord server messages in Google: what admins should check in Web Presence",
+    "topic": "discord-updates",
+    "keyword": "discord web presence settings",
+    "kind": "discord-update",
+    "angle": "Since mid-December 2026 messages from public channels in Discoverable Servers can appear on the web; admins choose which channels take part in Server Settings > Community > Web Presence.",
+    "original": "A channel-by-channel decision table (help, announcements, general chat, off-topic, staff) and a ready-to-post member announcement template; most coverage only explains the member opt-out.",
+    "signals": [
+      {
+        "source": "discord blog",
+        "url": "https://discord.com/blog/making-content-from-discoverable-servers-easier-to-discover",
+        "note": "official announcement, messages rolling out from mid-December 2026"
+      },
+      {
+        "source": "techrepublic",
+        "url": "https://www.techrepublic.com/article/news-discord-messages-web-search-privacy-settings/",
+        "note": "wide coverage, admin settings path"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 5,
+      "fit": 4,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-23T09:35:31.130Z",
+    "status": "drafted",
+    "score": 78,
+    "slug": "discord-web-presence-settings"
+  },
+  {
+    "id": "i-20261223-2",
+    "key": "message-permission-pin",
+    "title": "Who can pin messages on Discord now: the Pin Messages permission",
+    "topic": "moderation",
+    "keyword": "discord pin messages permission",
+    "kind": "how-to",
+    "angle": "Manage Messages no longer grants pinning or slowmode bypass on its own; owners need to give the split permissions to the right roles.",
+    "original": "A before/after table of which roles need which of the new permissions.",
+    "signals": [
+      {
+        "source": "discord developer newsletter",
+        "url": "https://discord.com/developer-newsletter/december-2025",
+        "note": "permission split deadline Feb 23 2026"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 4,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-23T09:35:31.234Z",
+    "status": "new",
+    "score": 58
+  }
+]

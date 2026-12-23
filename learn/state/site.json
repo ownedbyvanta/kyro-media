@@ -1,0 +1,536 @@
+{
+  "generatedAt": "2026-12-23T09:31:19.023Z",
+  "note": "The Kyro site as the engine knows it: built-in articles, docs and every internal route. Refreshed from the owner’s PC by the sync run; `live` lists database articles seen on the live site.",
+  "articles": [
+    {
+      "slug": "how-to-stop-discord-raids",
+      "keyword": "how to stop discord raids",
+      "title": "How to Stop Raids on a Discord Server: Before, During and After | Kyro Learn",
+      "h1": "How to stop raids on a Discord server",
+      "topic": "security"
+    },
+    {
+      "slug": "discord-automod-vs-moderation-bot",
+      "keyword": "discord automod vs bot",
+      "title": "Discord AutoMod vs a Moderation Bot: What Each One Does | Kyro Learn",
+      "h1": "Discord AutoMod vs a moderation bot",
+      "topic": "moderation"
+    },
+    {
+      "slug": "discord-server-rules-template",
+      "keyword": "discord server rules template",
+      "title": "Discord Server Rules Template (Copy, Edit, Paste) | Kyro Learn",
+      "h1": "A Discord server rules template you can copy",
+      "topic": "growth"
+    },
+    {
+      "slug": "discord-bot-permissions-explained",
+      "keyword": "discord bot permissions",
+      "title": "Discord Bot Permissions Explained: What to Give a Bot (and What Not To) | Kyro Learn",
+      "h1": "Discord bot permissions, explained",
+      "topic": "building-bots"
+    },
+    {
+      "slug": "how-to-make-a-ticket-system-on-discord",
+      "keyword": "discord ticket system",
+      "title": "How to Make a Ticket System on Discord (3 Ways) | Kyro Learn",
+      "h1": "How to make a ticket system on Discord",
+      "topic": "moderation"
+    }
+  ],
+  "docs": [
+    {
+      "slug": "getting-started",
+      "title": "What Kyro is"
+    },
+    {
+      "slug": "dashboard",
+      "title": "Your dashboard"
+    },
+    {
+      "slug": "commands",
+      "title": "All commands"
+    },
+    {
+      "slug": "commands-editor",
+      "title": "Customising commands"
+    },
+    {
+      "slug": "easter-eggs",
+      "title": "Easter eggs"
+    },
+    {
+      "slug": "moderation",
+      "title": "Moderation"
+    },
+    {
+      "slug": "jail",
+      "title": "Jail"
+    },
+    {
+      "slug": "applications",
+      "title": "Applications"
+    },
+    {
+      "slug": "streaks",
+      "title": "Chat Streaks"
+    },
+    {
+      "slug": "wrapped",
+      "title": "Wrapped"
+    },
+    {
+      "slug": "chat-rules",
+      "title": "Chat Rules"
+    },
+    {
+      "slug": "highlights",
+      "title": "Highlights"
+    },
+    {
+      "slug": "families",
+      "title": "Families"
+    },
+    {
+      "slug": "swear-jar",
+      "title": "Swear jar"
+    },
+    {
+      "slug": "self-roles",
+      "title": "Self roles"
+    },
+    {
+      "slug": "temp-access",
+      "title": "Temporary access"
+    },
+    {
+      "slug": "embed-maker",
+      "title": "Embed maker"
+    },
+    {
+      "slug": "templates",
+      "title": "Server templates"
+    },
+    {
+      "slug": "plans",
+      "title": "Plans"
+    },
+    {
+      "slug": "limits",
+      "title": "Limits"
+    },
+    {
+      "slug": "balance",
+      "title": "Kyro balance"
+    },
+    {
+      "slug": "earnings",
+      "title": "Earnings"
+    },
+    {
+      "slug": "selling-premium",
+      "title": "Selling premium"
+    },
+    {
+      "slug": "referrals",
+      "title": "Referrals"
+    },
+    {
+      "slug": "shop",
+      "title": "Aesthetic packs"
+    },
+    {
+      "slug": "marketplace",
+      "title": "The marketplace"
+    },
+    {
+      "slug": "safety",
+      "title": "Safety & your data"
+    },
+    {
+      "slug": "account-security",
+      "title": "Account security & two-factor"
+    },
+    {
+      "slug": "invite-permissions",
+      "title": "Invite link & permissions"
+    },
+    {
+      "slug": "server-tools",
+      "title": "Server tools"
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ"
+    },
+    {
+      "slug": "compare",
+      "title": "How Kyro compares"
+    },
+    {
+      "slug": "compare-commands",
+      "title": "Comparing commands"
+    },
+    {
+      "slug": "compare-customization",
+      "title": "Comparing customization"
+    },
+    {
+      "slug": "compare-building",
+      "title": "Comparing building"
+    },
+    {
+      "slug": "compare-money",
+      "title": "Comparing cost"
+    },
+    {
+      "slug": "kyroscript",
+      "title": "KyroScript"
+    },
+    {
+      "slug": "kyroscript-basics",
+      "title": "KyroScript basics"
+    },
+    {
+      "slug": "kyroscript-logic",
+      "title": "KyroScript logic"
+    },
+    {
+      "slug": "kyroscript-functions",
+      "title": "KyroScript functions"
+    },
+    {
+      "slug": "kyroscript-commands",
+      "title": "Writing commands"
+    },
+    {
+      "slug": "kyroscript-blocks",
+      "title": "Blocks editor"
+    },
+    {
+      "slug": "kyroscript-discord",
+      "title": "Discord in KyroScript"
+    },
+    {
+      "slug": "kyroscript-data",
+      "title": "Saving data"
+    },
+    {
+      "slug": "kyroscript-internet",
+      "title": "Internet requests"
+    },
+    {
+      "slug": "kyroscript-limits",
+      "title": "KyroScript limits"
+    },
+    {
+      "slug": "kyroscript-reference",
+      "title": "KyroScript reference"
+    },
+    {
+      "slug": "kyroscript-examples",
+      "title": "KyroScript examples"
+    },
+    {
+      "slug": "kyroscript-ai",
+      "title": "Writing scripts with AI"
+    }
+  ],
+  "routes": [
+    "/",
+    "/about",
+    "/alternatives/botghost",
+    "/alternatives/carl-bot",
+    "/alternatives/dyno",
+    "/alternatives/mee6",
+    "/alternatives/scnx",
+    "/bots",
+    "/changelog",
+    "/commands",
+    "/custom-discord-bot",
+    "/discord-ai-image-bot",
+    "/discord-anti-nuke-bot",
+    "/discord-anti-raid-bot",
+    "/discord-application-bot",
+    "/discord-backup-bot",
+    "/discord-bot-for-content-creators",
+    "/discord-bot-for-gaming-servers",
+    "/discord-bot-for-roleplay-and-social-servers",
+    "/discord-bot-for-study-servers",
+    "/discord-bot-for-support-communities",
+    "/discord-bot-hosting",
+    "/discord-bot-maker",
+    "/discord-confession-bot",
+    "/discord-counting-bot",
+    "/discord-economy-bot",
+    "/discord-free-games-bot",
+    "/discord-giveaway-bot",
+    "/discord-honeypot-bot",
+    "/discord-leveling-bot",
+    "/discord-logging-bot",
+    "/discord-marriage-bot",
+    "/discord-moderation-bot",
+    "/discord-quote-bot",
+    "/discord-reaction-roles-bot",
+    "/discord-security-bot",
+    "/discord-starboard-bot",
+    "/discord-temp-voice-channels-bot",
+    "/discord-ticket-bot",
+    "/discord-verification-bot",
+    "/discord-welcome-bot",
+    "/discord-youtube-twitch-notifications-bot",
+    "/docs",
+    "/docs/account-security",
+    "/docs/applications",
+    "/docs/balance",
+    "/docs/chat-rules",
+    "/docs/commands",
+    "/docs/commands-editor",
+    "/docs/compare",
+    "/docs/compare-building",
+    "/docs/compare-commands",
+    "/docs/compare-customization",
+    "/docs/compare-money",
+    "/docs/dashboard",
+    "/docs/earnings",
+    "/docs/easter-eggs",
+    "/docs/embed-maker",
+    "/docs/families",
+    "/docs/faq",
+    "/docs/getting-started",
+    "/docs/highlights",
+    "/docs/invite-permissions",
+    "/docs/jail",
+    "/docs/kyroscript",
+    "/docs/kyroscript-ai",
+    "/docs/kyroscript-basics",
+    "/docs/kyroscript-blocks",
+    "/docs/kyroscript-commands",
+    "/docs/kyroscript-data",
+    "/docs/kyroscript-discord",
+    "/docs/kyroscript-examples",
+    "/docs/kyroscript-functions",
+    "/docs/kyroscript-internet",
+    "/docs/kyroscript-limits",
+    "/docs/kyroscript-logic",
+    "/docs/kyroscript-reference",
+    "/docs/limits",
+    "/docs/marketplace",
+    "/docs/moderation",
+    "/docs/plans",
+    "/docs/referrals",
+    "/docs/safety",
+    "/docs/self-roles",
+    "/docs/selling-premium",
+    "/docs/server-tools",
+    "/docs/shop",
+    "/docs/streaks",
+    "/docs/swear-jar",
+    "/docs/temp-access",
+    "/docs/templates",
+    "/docs/wrapped",
+    "/features",
+    "/free-discord-bot",
+    "/guides/coding-vs-no-code-discord-bot",
+    "/guides/custom-discord-bot-name-and-avatar",
+    "/guides/how-to-make-a-discord-bot",
+    "/learn",
+    "/learn/about",
+    "/learn/discord-automod-vs-moderation-bot",
+    "/learn/discord-bot-permissions-explained",
+    "/learn/discord-server-rules-template",
+    "/learn/how-to-make-a-ticket-system-on-discord",
+    "/learn/how-to-stop-discord-raids",
+    "/press",
+    "/pricing",
+    "/tools",
+    "/tools/discord-account-age-checker",
+    "/tools/discord-badge-checker",
+    "/tools/discord-banner-downloader",
+    "/tools/discord-bot-invite-link-generator",
+    "/tools/discord-color-picker",
+    "/tools/discord-embed-builder",
+    "/tools/discord-id-lookup",
+    "/tools/discord-markdown-text-formatter",
+    "/tools/discord-permissions-calculator",
+    "/tools/discord-pfp-downloader",
+    "/tools/discord-server-lookup",
+    "/tools/discord-timestamp-generator",
+    "/tools/discord-webhook-sender"
+  ],
+  "landing": [
+    {
+      "path": "/discord-bot-maker",
+      "title": "Discord Bot Maker: Build Your Own Bot, No Code | Kyro"
+    },
+    {
+      "path": "/custom-discord-bot",
+      "title": "Custom Discord Bot With Your Own Name & Avatar | Kyro"
+    },
+    {
+      "path": "/discord-bot-hosting",
+      "title": "Discord Bot Hosting: Your Bot, Hosted Around the Clock | Kyro"
+    },
+    {
+      "path": "/free-discord-bot",
+      "title": "Free Discord Bot With 570+ Commands, Branded as Yours | Kyro"
+    },
+    {
+      "path": "/discord-moderation-bot",
+      "title": "Free Discord Moderation Bot: Ban, Timeout, Warn & Logs | Kyro"
+    },
+    {
+      "path": "/discord-security-bot",
+      "title": "Free Discord Anti-Nuke & Anti-Raid Bot With Backups | Kyro"
+    },
+    {
+      "path": "/discord-ticket-bot",
+      "title": "Discord Ticket Bot: Support Tickets in Your Server | Kyro"
+    },
+    {
+      "path": "/discord-leveling-bot",
+      "title": "Discord Leveling Bot: XP, Rank Cards & Leaderboards | Kyro"
+    },
+    {
+      "path": "/discord-economy-bot",
+      "title": "Discord Economy Bot: Coins, Daily Rewards & Games | Kyro"
+    },
+    {
+      "path": "/discord-welcome-bot",
+      "title": "Free Discord Welcome Bot With Your Server’s Name | Kyro"
+    },
+    {
+      "path": "/discord-giveaway-bot",
+      "title": "Free Discord Giveaway Bot: Button Entry & Requirements | Kyro"
+    },
+    {
+      "path": "/discord-application-bot",
+      "title": "Free Discord Application Bot: Staff Application Forms | Kyro"
+    },
+    {
+      "path": "/alternatives/mee6",
+      "title": "MEE6 Alternative With Free Custom Branding | Kyro"
+    },
+    {
+      "path": "/alternatives/botghost",
+      "title": "Kyro vs BotGhost: Which No-Code Discord Bot Maker? | Kyro"
+    },
+    {
+      "path": "/alternatives/carl-bot",
+      "title": "Carl-bot Alternative With Your Own Bot Name | Kyro"
+    },
+    {
+      "path": "/alternatives/dyno",
+      "title": "Dyno Alternative: Moderation Bot With Your Own Name | Kyro"
+    },
+    {
+      "path": "/alternatives/scnx",
+      "title": "Kyro vs SCNX: Your Own Discord Bot, Compared | Kyro"
+    },
+    {
+      "path": "/guides/how-to-make-a-discord-bot",
+      "title": "How to Make a Discord Bot (No Code, Step by Step, 2026) | Kyro"
+    },
+    {
+      "path": "/guides/custom-discord-bot-name-and-avatar",
+      "title": "How to Make a Custom Discord Bot With Your Own Name & Avatar | Kyro"
+    },
+    {
+      "path": "/guides/coding-vs-no-code-discord-bot",
+      "title": "Code Your Own Discord Bot or Use a No-Code Maker? | Kyro"
+    },
+    {
+      "path": "/about",
+      "title": "About Kyro: Your Own Branded Discord Bot, Hosted | Kyro"
+    },
+    {
+      "path": "/press",
+      "title": "Kyro Press & Creator Kit: Facts, Logos and Video Ideas | Kyro"
+    },
+    {
+      "path": "/discord-bot-for-gaming-servers",
+      "title": "Discord Bot for Gaming Servers: Levels, Voice Rooms, Deals | Kyro"
+    },
+    {
+      "path": "/discord-bot-for-study-servers",
+      "title": "Discord Bot for Study Servers & School Communities | Kyro"
+    },
+    {
+      "path": "/discord-bot-for-content-creators",
+      "title": "Discord Bot for YouTubers & Streamers: Alerts, Branding | Kyro"
+    },
+    {
+      "path": "/discord-bot-for-roleplay-and-social-servers",
+      "title": "Discord Bot for Roleplay & Social Servers: Families, Economy | Kyro"
+    },
+    {
+      "path": "/discord-bot-for-support-communities",
+      "title": "Discord Bot for Support & Business Communities | Kyro"
+    },
+    {
+      "path": "/discord-anti-nuke-bot",
+      "title": "Discord Anti-Nuke Bot: Stop Nukes Instantly and Undo the Damage | Kyro"
+    },
+    {
+      "path": "/discord-anti-raid-bot",
+      "title": "Free Discord Anti-Raid Bot: Stop Spam Raids & Mass Pings | Kyro"
+    },
+    {
+      "path": "/discord-backup-bot",
+      "title": "Discord Backup Bot: Save and Restore Your Whole Server | Kyro"
+    },
+    {
+      "path": "/discord-honeypot-bot",
+      "title": "Discord Honeypot Bot: Trap Channel That Catches Spam Bots | Kyro"
+    },
+    {
+      "path": "/discord-verification-bot",
+      "title": "Discord Verification Bot: Captcha and Button Verify | Kyro"
+    },
+    {
+      "path": "/discord-logging-bot",
+      "title": "Discord Logging Bot: Audit Log, Deleted and Edited Messages | Kyro"
+    },
+    {
+      "path": "/discord-reaction-roles-bot",
+      "title": "Discord Reaction Roles Bot: Self Roles With Buttons and Menus | Kyro"
+    },
+    {
+      "path": "/discord-temp-voice-channels-bot",
+      "title": "Discord Temp Voice Channels Bot: Join to Create Rooms | Kyro"
+    },
+    {
+      "path": "/discord-quote-bot",
+      "title": "Discord Quote Bot: Turn Messages Into Quote Images | Kyro"
+    },
+    {
+      "path": "/discord-marriage-bot",
+      "title": "Discord Marriage Bot: Marry, Adopt and Family Trees | Kyro"
+    },
+    {
+      "path": "/discord-counting-bot",
+      "title": "Discord Counting Bot: Counting Channels With Leaderboards | Kyro"
+    },
+    {
+      "path": "/discord-starboard-bot",
+      "title": "Discord Starboard Bot: Hall of Fame for the Best Messages | Kyro"
+    },
+    {
+      "path": "/discord-confession-bot",
+      "title": "Discord Confession Bot: Anonymous Confessions Channel | Kyro"
+    },
+    {
+      "path": "/discord-youtube-twitch-notifications-bot",
+      "title": "Discord YouTube & Twitch Notifications Bot: Live and Upload Alerts | Kyro"
+    },
+    {
+      "path": "/discord-free-games-bot",
+      "title": "Discord Free Games Bot: Epic Free Games, Deals and Price Alerts | Kyro"
+    },
+    {
+      "path": "/discord-ai-image-bot",
+      "title": "Discord AI Image Bot: Make Pictures From a Prompt | Kyro"
+    }
+  ],
+  "live": []
+}

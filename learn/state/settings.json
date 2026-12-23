@@ -1,0 +1,11 @@
+{
+  "paused": false,
+  "timezone": "America/Toronto",
+  "writeHours": [12, 13, 14, 15],
+  "weeklyDrafts": 3,
+  "perRun": 1,
+  "backlogCap": 6,
+  "minScore": 55,
+  "fastLaneScore": 80,
+  "pcDraftsDir": "C:\\Users\\LitJo\\OneDrive\\Desktop\\FantoCodes\\BiggerProjects\\Kyro\\apps\\web\\content\\learn\\drafts"
+}
