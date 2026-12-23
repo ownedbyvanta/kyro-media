@@ -2,8 +2,8 @@
  "series": {
   "bot-news-network": {
    "status": "active",
-   "episodes": 4,
-   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52; ep.3 2026-12-16-bnn-mod-final (stadium sports) drafted 16 Dec. Ep.1 so far: 117 views, 4.3 s average watch on Instagram, 0 views on TikTok. Ep.2 and ep.3 were deleted from Buffer outside the engine before publishing (seen Dec 19); do not recreate them. Dec 20: ep.2 and ep.3 are back in Buffer as Instagram drafts (made outside the engine); leave them to the owner's dates. Dec 21: ep.4 2026-12-21-bnn-horoscope (new zodiac horoscope style), drafted."
+   "episodes": 5,
+   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52; ep.3 2026-12-16-bnn-mod-final (stadium sports) drafted 16 Dec. Ep.1 so far: 117 views, 4.3 s average watch on Instagram, 0 views on TikTok. Ep.2 and ep.3 were deleted from Buffer outside the engine before publishing (seen Dec 19); do not recreate them. Dec 20: ep.2 and ep.3 are back in Buffer as Instagram drafts (made outside the engine); leave them to the owner's dates. Dec 21: ep.4 2026-12-21-bnn-horoscope (new zodiac horoscope style), drafted. Dec 23: ep.5 2026-12-23-bnn-christmas-traffic (new helicopter traffic report style), drafted."
   },
   "museum-of-dead-servers": {
    "status": "active",

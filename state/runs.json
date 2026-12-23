@@ -156,5 +156,19 @@
    "ElevenLabs: about 355 credits left until Jan 17, not enough for another ad; Kokoro from now on this month",
    "Instagram post 6b265f7226775268ff456819 (today 12:00 Toronto) still quotes Bot Studio at $9.99 while it is on a 20% Steam sale ($7.99); not edited (from yesterday's note)"
   ]
+ },
+ {
+  "at": "2026-12-23T10:45:00Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "Made 2 videos, both in new styles: B Bot News Network ep. 5 'Christmas morning traffic report' (helicopter chopper-cam over a map of channel roads; levels, streaks, economy, 570+ commands; Kokoro am_michael, 33.9 s, -15.8 LUFS) and A 'every mod is at Christmas dinner, so who's watching chat?' (overhead dinner table, phones flip to show moderation and anti-nuke restoring channels, Grandma joke; builds on the movie-night reel; Kokoro af_heart, 27.5 s, -15.2 LUFS). 4 Buffer drafts. Nothing scheduled: 10/10 slots used (Instagram queue runs to Dec 28 00:00 UTC). Trend: Christmas Eve/Day (mood only) for both; Dec 25 film releases noted, not used. Metrics updated for 45 posts. Dashboard updated. No dashboard requests; settings unchanged.",
+  "made": 2,
+  "uploaded": 4,
+  "scheduled": 0,
+  "errors": [
+   "kyrohosting.xyz/changelog could not be fetched again (permission request unanswered; not findable by search), so kyro_minigames, kyro_activity_checks and kyro_raid_shield (liveAfter) stay unused",
+   "ElevenLabs not used: about 355 credits left until Jan 17 (Kokoro for both videos)",
+   "Note: kyro_modules (no liveAfter) also lists the raid shield, activity checks and mini-games; treated those parts as gated too"
+  ]
  }
 ]
