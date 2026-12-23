@@ -58,5 +58,74 @@
     "at": "2026-12-23T09:35:31.234Z",
     "status": "new",
     "score": 58
+  },
+  {
+    "id": "i-20261223-3",
+    "key": "activity-alert",
+    "title": "Discord Activity Alerts and Security Actions: what to do when a raid alert fires",
+    "topic": "security",
+    "keyword": "discord activity alerts",
+    "kind": "how-to",
+    "angle": "What a Discord Activity Alert means, who sees it, and the exact steps to pause invites and DMs and resolve it.",
+    "original": "A step-by-step incident playbook for moderators (check Members tab, pause invites/DMs, set duration, resolve with a note) plus the permission list needed to see alerts.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/17439993574167",
+        "note": "Official help article: Activity Alerts + Security Actions, settings under Safety Setup > Raid Protection and CAPTCHA"
+      },
+      {
+        "source": "discord-blog",
+        "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+        "note": "Dec 14 2026 patch notes touched the Activity Alerts toggle and alert message"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-23T12:49:37.520Z",
+    "status": "new",
+    "score": 61
+  },
+  {
+    "id": "i-20261223-4",
+    "key": "application-member",
+    "title": "Discord member applications: how to set up Apply to Join and review applicants",
+    "topic": "moderation",
+    "keyword": "discord member applications",
+    "kind": "how-to",
+    "angle": "How to switch a server to Apply to Join, write questions that filter bad actors, and review applications (approve, reject, interview) without the common gaps.",
+    "original": "Clear setup steps plus a question template and a review checklist, and the caveats the top results skip: invite links from members with Kick Members bypass applications, rejected users can reapply unless banned, interviews happen outside AutoMod.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/articles/29729107418519",
+        "note": "Official help article: Apply to Join setup under Server Settings > Access, review in Members tab"
+      },
+      {
+        "source": "discord-blog",
+        "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+        "note": "Dec 14 2026 patch notes fixed Pending/Rejected/Approved application tabs showing empty"
+      },
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/da/community/posts/30611794897815-Server-Member-Applications-Tweaks",
+        "note": "Owners ask for logs/transcripts and say interviews in group DMs skip AutoMod"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 2,
+      "fit": 5,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-23T12:49:43.224Z",
+    "status": "new",
+    "score": 68
   }
 ]

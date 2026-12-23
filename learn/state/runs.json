@@ -20,5 +20,14 @@
     "errors": [
       "drafts folder not connected on device microwave"
     ]
+  },
+  {
+    "at": "2026-12-23T12:49:48.802Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "Scout only (brief mode scout). 2 ideas: discord member applications (68), discord activity alerts (61). No drafts, no trends.",
+    "ideas": 2,
+    "drafts": [],
+    "errors": []
   }
 ]
