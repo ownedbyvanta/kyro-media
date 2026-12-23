@@ -42,5 +42,16 @@
     "errors": [
       "live check skipped: WebFetch of kyrohosting.xyz/learn/feed.xml not permitted unattended"
     ]
+  },
+  {
+    "at": "2026-12-23T23:20:07.188Z",
+    "kind": "sync",
+    "ok": false,
+    "summary": "PC reachable (microwave) but the drafts folder is not connected to this session (connectedFolders empty); nothing copied, snapshot not refreshed",
+    "written": [],
+    "edited": [],
+    "errors": [
+      "drafts folder not connected to session"
+    ]
   }
 ]
