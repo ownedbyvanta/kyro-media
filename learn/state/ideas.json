@@ -125,7 +125,40 @@
     },
     "urgent": false,
     "at": "2026-12-23T12:49:43.224Z",
+    "status": "drafted",
+    "score": 68,
+    "slug": "discord-member-applications"
+  },
+  {
+    "id": "i-20261223-5",
+    "key": "rule-screening",
+    "title": "Discord Rules Screening: make new members accept your rules before they can talk",
+    "topic": "moderation",
+    "keyword": "discord rules screening",
+    "kind": "how-to",
+    "angle": "How to turn on Rules Screening in Safety Setup, what pending members can and cannot do, and why it beats a bot role gate for blocking DMs.",
+    "original": "Clear current menu path (Safety Setup > DM and Spam Protection), a decision table Rules Screening vs Apply to Join vs bot verification, and the caveats: Community required, manual verify bypasses it, old role-gate permissions must be reset.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/1500000466882",
+        "note": "Official FAQ: setup moved under Safety Setup, max 16 rules, Discord recommends replacing bot role gates"
+      },
+      {
+        "source": "discord-blog",
+        "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+        "note": "Dec 14 2026 patch notes fixed nickname not applying when joining a server with membership screening"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-23T18:55:04.806Z",
     "status": "new",
-    "score": 68
+    "score": 61
   }
 ]

@@ -29,5 +29,18 @@
     "ideas": 2,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-23T18:55:08.747Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "scout+write. Draft saved: discord-member-applications. 1 idea: discord rules screening (61). Live check skipped: feed.xml fetch needed approval and was withdrawn.",
+    "ideas": 1,
+    "drafts": [
+      "discord-member-applications"
+    ],
+    "errors": [
+      "live check skipped: WebFetch of kyrohosting.xyz/learn/feed.xml not permitted unattended"
+    ]
   }
 ]
