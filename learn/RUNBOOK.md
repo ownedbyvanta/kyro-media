@@ -90,11 +90,11 @@ Read `learn/WRITING.md` and two articles from `learn/state/examples.json` first.
    lane). It writes `learn/drafts/<slug>.json`, the exact file Kyro imports.
 
 ### 5. Weekly refresh (when `weeklyRefresh` is true)
-Pick up to 3 live articles (`site.json` → `articles` and `live`) that weren't checked in the last 4 weeks (see
-`learn/state/refresh.json`, a list of `{slug, checkedAt, finding}`). Open their main sources again. If Discord changed
-something the article says (a menu, a limit, a feature), note exactly what and where in `refresh.json` and in the run
-summary as "Update suggested". The owner edits live articles in the Owner portal; the engine never writes a new draft for
-an existing address (Kyro would skip it anyway).
+`brief` lists up to 3 live articles in `refreshDue` (not checked for 4 weeks). For each, open its main sources again
+(search for them first). Record the result: `node learn/engine/learn.mjs refresh <slug> up to date`, or
+`... refresh <slug> <exactly what changed and which section it affects>`. Put every "update suggested" in the run summary.
+The owner edits live articles in the Owner portal; the engine never writes a new draft for an existing address (Kyro
+would skip it anyway).
 
 ### 6. Summary
 End the run with a short message for the owner: ideas added (with scores), drafts saved (title, slug, why it's worth

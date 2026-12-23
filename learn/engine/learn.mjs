@@ -6,6 +6,7 @@
  *   node learn/engine/learn.mjs brief [--now ISO] [--write]   what this run should do
  *   ... idea add '<json>' | idea set <id> <status> [note] | idea list
  *   ... trend add '<json>'                                     one-way feed for the kyro-media ad engine
+ *   ... refresh <slug> <finding>                               record a weekly re-check ("up to date" or what changed)
  *   ... build <work.md>                                        markdown draft → draft JSON (printed)
  *   ... check <work.md|draft.json>                             every rule; exit 1 with the problems
  *   ... save <work.md|draft.json>                              check, then write learn/drafts/<slug>.json
@@ -169,6 +170,10 @@ export function brief(now = new Date(), forceWrite = false) {
   const last7 = ledger.filter((d) => t - Date.parse(d.at) < 7 * DAY);
   // waiting for the owner: saved in the last 30 days and not seen live yet
   const backlog = ledger.filter((d) => !d.liveAt && t - Date.parse(d.at) < 30 * DAY).length;
+  // news goes stale: an unwritten Discord-update idea older than three weeks is dropped
+  let staled = 0;
+  for (const i of ideas) if (i.status === 'new' && i.kind === 'discord-update' && t - Date.parse(i.at) > 21 * DAY) { i.status = 'stale'; staled++; }
+  if (staled) save('ideas.json', ideas);
   const open = ideas.filter((i) => i.status === 'new').sort((a, b) => b.score - a.score);
   const writeRun = forceWrite || s.writeHours.includes(localHour(now, s.timezone));
   const fastToday = ledger.some((d) => d.fast && t - Date.parse(d.at) < DAY);
@@ -181,15 +186,37 @@ export function brief(now = new Date(), forceWrite = false) {
   if (!site.generatedAt) warnings.push('No site snapshot: run `snapshot` before writing.');
   else if (t - Date.parse(site.generatedAt) > 14 * DAY) warnings.push(`The site snapshot is ${Math.round((t - Date.parse(site.generatedAt)) / DAY)} days old; the PC sync run refreshes it when the laptop is online.`);
   if (backlog >= s.backlogCap) warnings.push(`${backlog} drafts are waiting for review or a deploy, so no new drafts until some go live.`);
+  const weeklyRefresh = writeRun && new Intl.DateTimeFormat('en-CA', { timeZone: s.timezone, weekday: 'short' }).format(now) === 'Mon';
   return {
     now: now.toISOString(), localHour: localHour(now, s.timezone), paused: s.paused,
     mode: writeRun ? 'scout+write' : 'scout',
     write, writeIdeas: ready.slice(0, write).map((i) => i.id), fastLane,
     backlog, savedLast7: last7.length, weeklyDrafts: s.weeklyDrafts,
     topIdeas: open.slice(0, 6).map((i) => ({ id: i.id, score: i.score, title: i.title, kind: i.kind, urgent: i.urgent })),
-    weeklyRefresh: writeRun && new Intl.DateTimeFormat('en-CA', { timeZone: s.timezone, weekday: 'short' }).format(now) === 'Mon',
+    weeklyRefresh, refreshDue: weeklyRefresh ? refreshDue(now) : [],
     warnings,
   };
+}
+
+// ---------------------------------------------------------------- weekly refresh of live articles
+/** live articles not checked against their sources in the last 28 days, oldest first (at most 3) */
+export function refreshDue(now = new Date()) {
+  const site = load('site.json', { articles: [], live: [] });
+  const log = load('refresh.json', []);
+  const last = (slug) => Math.max(0, ...log.filter((r) => r.slug === slug).map((r) => Date.parse(r.checkedAt)));
+  return [...site.articles.map((a) => a.slug), ...(site.live ?? [])]
+    .map((slug) => ({ slug, at: last(slug) }))
+    .filter((x) => now.getTime() - x.at > 28 * DAY)
+    .sort((a, b) => a.at - b.at)
+    .slice(0, 3)
+    .map((x) => x.slug);
+}
+export function recordRefresh(slug, finding, now = new Date()) {
+  if (!/^[a-z0-9-]+$/.test(slug ?? '') || !String(finding ?? '').trim()) return { ok: false, errors: ['slug and a finding ("up to date" or what changed) are required'] };
+  const log = load('refresh.json', []);
+  log.push({ slug, checkedAt: now.toISOString(), finding: String(finding).trim(), update: !/^up to date\b/i.test(String(finding).trim()) });
+  save('refresh.json', log.slice(-500));
+  return { ok: true };
 }
 
 // ---------------------------------------------------------------- drafts: build, check, save
@@ -447,6 +474,7 @@ async function main(argv) {
       if (sub === 'list') return print(load('ideas.json', []).filter((i) => argv.includes('--all') || i.status === 'new').sort((a, b) => b.score - a.score));
       break;
     case 'trend': if (sub === 'add') return print(addTrend(json(rest[0]), now)); break;
+    case 'refresh': return print(recordRefresh(sub, rest.join(' '), now));
     case 'build': return print(await build(readFileSync(sub, 'utf8')));
     case 'check': { const p = await check(await readDraft(sub)); print({ ok: !p.length, problems: p }); process.exitCode = p.length ? 1 : 0; return; }
     case 'save': { const r = await saveDraft(await readDraft(sub), now, { fast: argv.includes('--fast') }); print(r); process.exitCode = r.ok ? 0 : 1; return; }

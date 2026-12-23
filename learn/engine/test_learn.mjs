@@ -185,3 +185,30 @@ test('trends: one-way feed, sourced, deduplicated, 30 days', () => {
   assert.equal(t.items.length, 1);
   assert.equal(t.items[0].source, 'https://www.reddit.com/r/discordapp/y');
 });
+
+test('weekly refresh: oldest unchecked live articles, at most 3, recorded once checked', () => {
+  reset();
+  E.save('refresh.json', []);
+  E.save('site.json', { ...E.load('site.json', {}), live: [] }); // earlier tests marked some slugs live
+  const mon = new Date('2026-12-28T18:00:00Z'); // Monday 13:00 Toronto
+  const b = E.brief(mon);
+  assert.equal(b.weeklyRefresh, true);
+  assert.equal(b.refreshDue.length, 3);
+  assert.equal(E.recordRefresh('Bad Slug', 'x').ok, false);
+  for (const s of b.refreshDue) E.recordRefresh(s, 'up to date', mon);
+  const next = E.brief(mon).refreshDue;
+  assert.equal(next.length, 2, 'five built-in articles: two left');
+  assert.ok(next.every((s) => !b.refreshDue.includes(s)));
+  E.recordRefresh(next[0], 'Discord renamed Safety Setup; step 1 needs the new menu name', mon);
+  assert.equal(E.load('refresh.json', []).at(-1).update, true);
+  assert.equal(E.brief(new Date('2026-12-23T18:00:00Z')).refreshDue.length, 0, 'only on Mondays');
+});
+
+test('brief: unwritten Discord-update ideas go stale after three weeks', async () => {
+  reset();
+  await E.addIdea(idea({ title: 'Old Discord change', keyword: 'discord old change', kind: 'discord-update' }), new Date('2026-11-01T00:00:00Z'));
+  await E.addIdea(idea(), new Date('2026-11-01T00:00:00Z'));
+  const b = E.brief(new Date('2026-12-23T18:00:00Z'));
+  assert.deepEqual(b.topIdeas.map((i) => i.kind), ['how-to'], 'evergreen ideas stay');
+  assert.equal(E.load('ideas.json', []).find((i) => i.kind === 'discord-update').status, 'stale');
+});
