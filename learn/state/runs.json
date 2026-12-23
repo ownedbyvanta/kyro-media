@@ -9,5 +9,16 @@
       "discord-web-presence-settings"
     ],
     "errors": []
+  },
+  {
+    "at": "2026-12-23T11:18:25.169Z",
+    "kind": "sync",
+    "ok": false,
+    "summary": "PC drafts folder not connected to this session (get_device_info connectedFolders empty; device_list_dir returns names-only skeleton). Nothing copied; next run retries.",
+    "written": [],
+    "edited": [],
+    "errors": [
+      "drafts folder not connected on device microwave"
+    ]
   }
 ]
