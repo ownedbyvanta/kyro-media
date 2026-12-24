@@ -62,5 +62,16 @@
     "ideas": 3,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-24T02:18:15.186Z",
+    "kind": "sync",
+    "ok": false,
+    "summary": "PC reachable (microwave) but the drafts folder is still not connected to this session (connectedFolders empty, names-only skeleton); nothing copied, snapshot not refreshed",
+    "written": [],
+    "edited": [],
+    "errors": [
+      "drafts folder not connected to session"
+    ]
   }
 ]
