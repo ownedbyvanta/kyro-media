@@ -303,6 +303,11 @@
         "source": "discord-support-community",
         "url": "https://support.discord.com/hc/en-us/community/posts/360029502492?page=8",
         "note": "long-running Extended Audit Logs request asking to log who added what bot"
+      },
+      {
+        "source": "discord-dev-changelog",
+        "url": "https://docs.discord.com/developers/change-log",
+        "note": "Nov 30 2026: USER_JOIN system message gets an actor field identifying who added the bot"
       }
     ],
     "scores": {
@@ -314,7 +319,8 @@
     "urgent": false,
     "at": "2026-12-24T06:54:26.002Z",
     "status": "new",
-    "score": 72
+    "score": 72,
+    "seen": "2026-12-24T12:49:11.787Z"
   },
   {
     "id": "i-20261224-11",
@@ -330,6 +336,11 @@
         "source": "discord-blog",
         "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
         "note": "Channel Permission Overrides gained a search bar"
+      },
+      {
+        "source": "discord-blog",
+        "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+        "note": "Dec 14 2026 patch notes: Channel Permission Overrides now has a search bar"
       }
     ],
     "scores": {
@@ -341,6 +352,71 @@
     "urgent": false,
     "at": "2026-12-24T06:54:30.887Z",
     "status": "new",
-    "score": 72
+    "score": 72,
+    "seen": "2026-12-24T12:49:20.781Z"
+  },
+  {
+    "id": "i-20261224-12",
+    "key": "age-bot-command-restricted",
+    "title": "Age-restricted Discord bots: why a bot only works in age-restricted channels",
+    "topic": "discord-updates",
+    "keyword": "discord age restricted bot commands",
+    "kind": "discord-update",
+    "angle": "Explains what an age-restricted app label means for a server: only 18+ users can use it, its commands run only in age-restricted channels, and it disappears from the App Directory, and what admins should set up if they rely on such a bot.",
+    "original": "A server-admin view of a developer-docs change: a checklist for which channels to mark age-restricted and how to tell an app-level restriction from a single age-restricted command.",
+    "signals": [
+      {
+        "source": "discord-dev-changelog",
+        "url": "https://docs.discord.com/developers/change-log",
+        "note": "Age-Restricted Labels for Apps, December 10, 2026"
+      },
+      {
+        "source": "discord-docs",
+        "url": "https://docs.discord.com/developers/platform/age-restricted-labels-for-apps",
+        "note": "restricted apps: 18+ only, commands only in age-restricted channels, removed from App Directory; Discord can restrict apps itself"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 4,
+      "fit": 4,
+      "competition": 1
+    },
+    "urgent": false,
+    "at": "2026-12-24T12:49:20.631Z",
+    "status": "new",
+    "score": 73
+  },
+  {
+    "id": "i-20261224-13",
+    "key": "inactive-owner-ownership-request-transfer",
+    "title": "Discord server owner inactive? How to request a server ownership transfer",
+    "topic": "moderation",
+    "keyword": "discord request server ownership transfer inactive owner",
+    "kind": "how-to",
+    "angle": "Walks admins through when Discord will move ownership from an inactive owner, what the eligibility rules are, and how an active owner should hand off the server instead.",
+    "original": "A decision table (owner reachable / inactive / server monetized / partnered) and a hand-off checklist so a server never gets stuck without an owner.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/26286635870359",
+        "note": "Requesting a Transfer of Server Ownership: inactivity, member and monetization criteria, 7-day owner response window"
+      },
+      {
+        "source": "discord-support-community",
+        "url": "https://support.discord.com/hc/it/community/posts/1500001245341-Owner-of-Community-server-wont-transfer-ownership-whilst-not-being-affliated",
+        "note": "recurring community posts about stuck ownership"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 3,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-24T12:49:20.704Z",
+    "status": "new",
+    "score": 56
   }
 ]

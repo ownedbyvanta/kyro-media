@@ -2,6 +2,13 @@
   "note": "Written by the Learn scout. Read-only for kyro-media: timely Discord topics, each with the page it came from.",
   "items": [
     {
+      "at": "2026-12-24T12:49:24.257Z",
+      "title": "Age-restricted bots now only run in age-restricted channels",
+      "note": "Apps labeled (or restricted by Discord) as age-restricted are 18+ only, run commands only in age-restricted channels and drop out of the App Directory, so some server bots may stop working in normal channels.",
+      "topic": "discord-updates",
+      "source": "https://docs.discord.com/developers/platform/age-restricted-labels-for-apps"
+    },
+    {
       "at": "2026-12-24T00:49:19.934Z",
       "title": "Bots can no longer see channels they lack View Channel on",
       "note": "Since Nov 16 2026 Discord hides channel data from bots without access; logging, audit and mirror bots may suddenly miss channels.",

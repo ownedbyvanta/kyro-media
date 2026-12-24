@@ -115,5 +115,14 @@
     "errors": [
       "PC drafts folder not connected"
     ]
+  },
+  {
+    "at": "2026-12-24T12:49:27.328Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "Scout only (mode scout). 2 new ideas: age-restricted bots (73), inactive-owner ownership transfer (56); new signals merged into permission overrides (override search bar, Dec 14 patch notes) and who-added-this-bot. 1 trend added (age-restricted apps). Live check skipped (not scout+write).",
+    "ideas": 2,
+    "drafts": [],
+    "errors": []
   }
 ]
