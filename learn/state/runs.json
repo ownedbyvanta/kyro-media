@@ -73,5 +73,16 @@
     "errors": [
       "drafts folder not connected to session"
     ]
+  },
+  {
+    "at": "2026-12-24T05:18:06.458Z",
+    "kind": "sync",
+    "ok": false,
+    "summary": "PC drafts folder not connected to this session (device reachable, connectedFolders empty); nothing synced",
+    "written": [],
+    "edited": [],
+    "errors": [
+      "drafts folder not connected"
+    ]
   }
 ]
