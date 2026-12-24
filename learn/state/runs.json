@@ -124,5 +124,16 @@
     "ideas": 2,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-24T14:18:13.164Z",
+    "kind": "sync",
+    "ok": false,
+    "summary": "PC drafts folder not connected to this session (device reachable, connectedFolders empty); nothing copied, snapshot not refreshed",
+    "written": [],
+    "edited": [],
+    "errors": [
+      "drafts folder not connected"
+    ]
   }
 ]
