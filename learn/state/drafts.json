@@ -18,5 +18,15 @@
     "at": "2026-12-23T18:54:51.658Z",
     "sha": "22d2698a8230bf83d6fe0334b534b7e9051ed88e16243976288d877e520c19c8",
     "fast": false
+  },
+  {
+    "slug": "discord-bot-hidden-channels",
+    "keyword": "discord bot hidden channels obfuscation",
+    "title": "Why your Discord bot sees ___hidden___ channels",
+    "topic": "building-bots",
+    "ideaId": "i-20261224-7",
+    "at": "2026-12-24T19:00:06.513Z",
+    "sha": "c964565a5a705642ed5f8a22561557af37666b97243e58bcd3ce0d3dc6fd3fbc",
+    "fast": false
   }
 ]

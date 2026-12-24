@@ -222,8 +222,9 @@
     },
     "urgent": false,
     "at": "2026-12-24T00:49:27.007Z",
-    "status": "new",
-    "score": 79
+    "status": "drafted",
+    "score": 79,
+    "slug": "discord-bot-hidden-channels"
   },
   {
     "id": "i-20261224-8",
@@ -418,5 +419,32 @@
     "at": "2026-12-24T12:49:20.704Z",
     "status": "new",
     "score": 56
+  },
+  {
+    "id": "i-20261224-14",
+    "key": "bot-mobile-remove",
+    "title": "How to manage, find and remove bots on Discord mobile",
+    "topic": "moderation",
+    "keyword": "remove bot from discord server mobile",
+    "kind": "how-to",
+    "angle": "Discord mobile now has full Server Settings > Integrations, including Apps and Bots, so owners can review and remove bots from a phone.",
+    "original": "Current mobile steps plus a short checklist for auditing every bot in a server.",
+    "signals": [
+      {
+        "source": "discord-blog",
+        "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+        "note": "Dec 14 patch notes: full Integrations settings incl. Apps and Bots added on mobile"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 3,
+      "fit": 4,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-24T19:00:06.587Z",
+    "status": "new",
+    "score": 66
   }
 ]

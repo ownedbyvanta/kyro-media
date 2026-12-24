@@ -135,5 +135,18 @@
     "errors": [
       "drafts folder not connected"
     ]
+  },
+  {
+    "at": "2026-12-24T19:00:10.061Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "scout+write. Draft saved: discord-bot-hidden-channels (channel obfuscation). 1 new idea: bots on Discord mobile (66). Live check skipped: feed.xml fetch was refused (permission prompt unanswered in unattended run).",
+    "ideas": 1,
+    "drafts": [
+      "discord-bot-hidden-channels"
+    ],
+    "errors": [
+      "live check: feed.xml fetch refused (permission not granted)"
+    ]
   }
 ]
