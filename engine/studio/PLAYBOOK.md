@@ -31,6 +31,7 @@ search for what's out this week) and `ELEVENLABS.md` (voiceovers and sound effec
 | zodiac horoscope | s_horoscope.py | horoscope / prediction, one tarot card per sign (Bot News Network) | af_nova | celestial harp arps + sleigh bells 120 BPM, drop before the lucky item |
 | helicopter traffic report | s_traffic.py | live news parody, chopper-cam over a map where roads are channels (Bot News Network) | am_michael | news funk 128 BPM + helicopter chop under the open |
 | overhead Christmas dinner table | s_dinner.py | curiosity gap: everyone's away, phones flip over to show what the bot handled | af_heart | fireside celesta + sleigh bells 116 BPM, drops out during the nuke |
+| New Year's Eve countdown | s_countdown.py | live countdown, top 5 list with slam-in numbers and a ball drop (Bot News Network) | af_nova | party synth-pop 128 BPM, drops out before midnight, crowd cheer |
 Copy a style file to make a new video in that style (change the script, scenes and topic).
 
 ## Rules from the research
