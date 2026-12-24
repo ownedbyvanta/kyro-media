@@ -84,5 +84,14 @@
     "errors": [
       "drafts folder not connected"
     ]
+  },
+  {
+    "at": "2026-12-24T06:54:38.427Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "Scout only: 3 ideas (nuked-server recovery 71, who added this bot 72, channel permission overrides 72); no trends; live check skipped (scout mode)",
+    "ideas": 3,
+    "drafts": [],
+    "errors": []
   }
 ]

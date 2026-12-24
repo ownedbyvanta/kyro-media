@@ -251,5 +251,96 @@
     "at": "2026-12-24T00:49:27.070Z",
     "status": "new",
     "score": 67
+  },
+  {
+    "id": "i-20261224-9",
+    "key": "nuked-recover",
+    "title": "Discord server nuked: what you can get back and how to stop it happening again",
+    "topic": "security",
+    "keyword": "discord server nuked recover",
+    "kind": "how-to",
+    "angle": "Discord cannot roll a server back, so owners need to know what is lost, what to do in the first hour, and which permission and bot habits prevent a nuke.",
+    "original": "A first-hour checklist plus a prevention table (who holds Administrator, Manage Server, Manage Roles, which bots) instead of a pitch for one backup bot.",
+    "signals": [
+      {
+        "source": "discord-support-community",
+        "url": "https://support.discord.com/hc/da/community/posts/4416031206167-Is-there-any-possible-way-to-rollback-a-discord-server",
+        "note": "owner asks to roll back a server after a nuke bot invited by a mod deleted every channel and banned everyone; no answer"
+      },
+      {
+        "source": "discord-support-community",
+        "url": "https://support.discord.com/hc/en-us/community/posts/1500000949321-What-to-do-if-your-server-is-hacked",
+        "note": "hacked-server post offers only report-it advice, no recovery steps"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-24T06:54:25.936Z",
+    "status": "new",
+    "score": 71
+  },
+  {
+    "id": "i-20261224-10",
+    "key": "added-bot-who",
+    "title": "Who added this bot? How to find out in your Discord server",
+    "topic": "security",
+    "keyword": "discord who added bot to server",
+    "kind": "how-to",
+    "angle": "Shows server owners where to see which member added a bot (audit log and the bot join message) and how to limit who can add bots at all.",
+    "original": "Covers the newer join-message actor field Discord added for bots on 30 Nov 2026 alongside the audit log, plus a short permission fix.",
+    "signals": [
+      {
+        "source": "discord-developers",
+        "url": "https://docs.discord.com/developers/change-log",
+        "note": "Nov 30 2026: USER_JOIN system message gets an actor field naming who added the bot"
+      },
+      {
+        "source": "discord-support-community",
+        "url": "https://support.discord.com/hc/en-us/community/posts/360029502492?page=8",
+        "note": "long-running Extended Audit Logs request asking to log who added what bot"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 3,
+      "fit": 5,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-24T06:54:26.002Z",
+    "status": "new",
+    "score": 72
+  },
+  {
+    "id": "i-20261224-11",
+    "key": "channel-override-permission",
+    "title": "Discord channel permission overrides explained (and how to find the one breaking a channel)",
+    "topic": "moderation",
+    "keyword": "discord channel permission overrides",
+    "kind": "how-to",
+    "angle": "Explains how role and member overrides stack on a channel and how to track down the override that hides a channel or blocks a bot.",
+    "original": "A decision table for override order plus a troubleshooting path using the new override search bar from the Dec 14 2026 patch notes.",
+    "signals": [
+      {
+        "source": "discord-blog",
+        "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+        "note": "Channel Permission Overrides gained a search bar"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 2,
+      "fit": 5,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-24T06:54:30.887Z",
+    "status": "new",
+    "score": 72
   }
 ]
