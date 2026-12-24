@@ -93,5 +93,16 @@
     "ideas": 3,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-24T08:18:02.435Z",
+    "kind": "sync",
+    "ok": false,
+    "summary": "PC drafts folder not connected to this session (connectedFolders empty); nothing synced, next run retries",
+    "written": [],
+    "edited": [],
+    "errors": [
+      "PC folder not connected"
+    ]
   }
 ]
