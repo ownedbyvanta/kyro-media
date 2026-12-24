@@ -2,6 +2,13 @@
   "note": "Written by the Learn scout. Read-only for kyro-media: timely Discord topics, each with the page it came from.",
   "items": [
     {
+      "at": "2026-12-24T00:49:19.934Z",
+      "title": "Bots can no longer see channels they lack View Channel on",
+      "note": "Since Nov 16 2026 Discord hides channel data from bots without access; logging, audit and mirror bots may suddenly miss channels.",
+      "topic": "building-bots",
+      "source": "https://docs.discord.com/developers/change-log"
+    },
+    {
       "at": "2026-12-23T09:35:31.319Z",
       "title": "Public Discord messages are starting to appear in web search",
       "note": "Since mid-December 2026, messages from public channels in Discoverable Servers can show on Server Web Pages and in search; admins choose channels in Web Presence, members can opt out in Data and Privacy.",

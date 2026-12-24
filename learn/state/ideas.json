@@ -160,5 +160,96 @@
     "at": "2026-12-23T18:55:04.806Z",
     "status": "new",
     "score": 61
+  },
+  {
+    "id": "i-20261224-6",
+    "key": "accidentally-reported-scam",
+    "title": "The Discord \"I accidentally reported you\" scam: how to protect your members and staff",
+    "topic": "security",
+    "keyword": "discord accidentally reported you scam",
+    "kind": "how-to",
+    "angle": "How the fake-report account takeover works and what a server owner can do: a ready-to-post warning, staff rules, and 2FA for moderators.",
+    "original": "A copy-paste announcement template for members plus a staff checklist, instead of only personal advice.",
+    "signals": [
+      {
+        "source": "bitdefender",
+        "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/discord-scam-accidentally-reported",
+        "note": "scam often starts from a shared server; creators targeted (Feb 2026)"
+      },
+      {
+        "source": "malwarebytes",
+        "url": "https://www.malwarebytes.com/blog/threat-intel/2026/07/how-the-reddit-and-discord-false-report-scam-steals-accounts",
+        "note": "same scam spreading across Reddit and Discord (Jul 2026)"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 4,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-24T00:49:19.780Z",
+    "status": "new",
+    "score": 62
+  },
+  {
+    "id": "i-20261224-7",
+    "key": "bot-channel-hidden-obfuscation",
+    "title": "Why your Discord bot sees ___hidden___ channels: channel obfuscation explained",
+    "topic": "building-bots",
+    "keyword": "discord bot hidden channels obfuscation",
+    "kind": "discord-update",
+    "angle": "Since November 16, 2026 bots only get full data for channels they can view; here is what breaks, how to tell, and how to give your bot the access it needs.",
+    "original": "Plain-language explanation for server owners (not just developers) with a checklist of which bot features need View Channel and how to grant it per channel.",
+    "signals": [
+      {
+        "source": "discord-dev-changelog",
+        "url": "https://docs.discord.com/developers/change-log",
+        "note": "Channel Obfuscation is Now Live for All Bots, Nov 16 2026"
+      },
+      {
+        "source": "discord-dev-changelog",
+        "url": "https://docs.discord.com/developers/change-log?topic=HTTP+API",
+        "note": "bots get name ___hidden___ and CHANNEL_OBFUSCATED flag; channel list omits hidden channels"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 4,
+      "fit": 5,
+      "competition": 1
+    },
+    "urgent": false,
+    "at": "2026-12-24T00:49:27.007Z",
+    "status": "new",
+    "score": 79
+  },
+  {
+    "id": "i-20261224-8",
+    "key": "message-schedule",
+    "title": "Discord scheduled messages: how to schedule server announcements",
+    "topic": "growth",
+    "keyword": "discord schedule message",
+    "kind": "how-to",
+    "angle": "Discord now lets anyone schedule a message from the attachment button; how to use it for announcements and when a bot is still the better choice.",
+    "original": "Decision table: built-in scheduled messages vs. a bot for recurring announcements.",
+    "signals": [
+      {
+        "source": "discord-blog",
+        "url": "https://discord.com/blog/discord-update-november-19-2026",
+        "note": "Scheduled messages added, Great for announcements (Nov 19 2026)"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 3,
+      "fit": 3,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-24T00:49:27.070Z",
+    "status": "new",
+    "score": 67
   }
 ]
