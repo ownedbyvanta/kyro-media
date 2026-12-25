@@ -251,5 +251,14 @@
     "errors": [
       "live check: WebFetch of https://kyrohosting.xyz/learn/feed.xml withdrawn (permission not answered in time)"
     ]
+  },
+  {
+    "at": "2026-12-25T19:01:09.243Z",
+    "kind": "sync",
+    "ok": true,
+    "summary": "Nothing new: 3 drafts already on the PC; snapshot fresh (13:56 UTC)",
+    "written": [],
+    "edited": [],
+    "errors": []
   }
 ]
