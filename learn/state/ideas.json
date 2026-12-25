@@ -483,5 +483,42 @@
     "at": "2026-12-25T00:49:15.929Z",
     "status": "new",
     "score": 75
+  },
+  {
+    "id": "i-20261225-16",
+    "key": "automod-regex",
+    "title": "Discord AutoMod keyword filters: wildcards, regex and allow lists that stop false positives",
+    "topic": "moderation",
+    "keyword": "discord automod regex",
+    "kind": "how-to",
+    "angle": "How to write AutoMod custom keyword rules that catch evasions without blocking normal words: wildcard styles, Rust regex patterns, and the allow list.",
+    "original": "Pattern table showing the false positive each wildcard style can cause, a starter allow list, and the official limits (keywords, regex patterns, allow list) in one place; top result skips allow lists and is a sales pitch.",
+    "signals": [
+      {
+        "source": "discord-docs",
+        "url": "https://docs.discord.com/developers/resources/auto-moderation",
+        "note": "keyword_filter, regex_patterns (Rust flavor) and allow_list documented with limits"
+      },
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/articles/4421269296535",
+        "note": "AutoMod FAQ covers wildcards but never mentions regex or a keyword allow list"
+      },
+      {
+        "source": "competitor",
+        "url": "https://blog.communityone.io/discord-automod-guide-regex-banned-words/",
+        "note": "top guide has regex examples but no allow list, untested patterns, heavy promotion"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-25T06:49:17.029Z",
+    "status": "new",
+    "score": 71
   }
 ]

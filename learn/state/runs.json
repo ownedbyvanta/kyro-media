@@ -179,5 +179,14 @@
     "errors": [
       "PC drafts folder not connected"
     ]
+  },
+  {
+    "at": "2026-12-25T06:49:23.602Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "Scout only: 1 new idea (AutoMod regex/allow lists, 71); Dec 14 patch notes and dev change log already reflected in existing ideas; no new trends.",
+    "ideas": 1,
+    "drafts": [],
+    "errors": []
   }
 ]
