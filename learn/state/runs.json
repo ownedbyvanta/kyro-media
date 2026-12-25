@@ -240,5 +240,16 @@
     "written": [],
     "edited": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-25T18:55:12.065Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "Scout only (write 0): 1 new idea (invite link hijacking, 64). Dec 14 patch notes already mined; no new trends. Live check skipped: feed.xml fetch permission timed out and the feed was not findable via search.",
+    "ideas": 1,
+    "drafts": [],
+    "errors": [
+      "live check: WebFetch of https://kyrohosting.xyz/learn/feed.xml withdrawn (permission not answered in time)"
+    ]
   }
 ]

@@ -557,5 +557,37 @@
     "at": "2026-12-25T12:49:05.707Z",
     "status": "new",
     "score": 58
+  },
+  {
+    "id": "i-20261225-18",
+    "key": "hijacked-invite-link",
+    "title": "Discord invite link hijacking: why old invite links can lead to scam servers and how to prevent it",
+    "topic": "security",
+    "keyword": "discord invite link hijacked",
+    "kind": "how-to",
+    "angle": "Expired temporary invites and lapsed vanity URLs can be re-claimed by other servers, so owners should use permanent invites, audit where old links are posted and know what to do if a link was taken.",
+    "original": "A checklist of every place an old invite might live plus a decision table (temporary vs permanent vs vanity invite) for which link to post publicly.",
+    "signals": [
+      {
+        "source": "news",
+        "url": "https://cybersecuritynews.com/hackers-hijacked-discord-invite-to-inject-malicious-links/",
+        "note": "Campaign claimed expired invites and lapsed vanity codes, sent users to fake #verify servers with malware"
+      },
+      {
+        "source": "discord-support-community",
+        "url": "https://support.discord.com/hc/fr/community/posts/360055651351-Level-3-Vanity-URL-Stability",
+        "note": "Owners complain vanity URL stops working on dropping below Level 3; commenters warn lapsed URLs get claimed for phishing"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-25T18:55:05.273Z",
+    "status": "new",
+    "score": 64
   }
 ]
