@@ -148,5 +148,14 @@
     "errors": [
       "live check: feed.xml fetch refused (permission not granted)"
     ]
+  },
+  {
+    "at": "2026-12-25T00:49:18.677Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "Scout only: 1 new idea (hacked account spamming server, 75), 1 merged into existing permission-overrides idea; no new trends; live check not needed (scout mode).",
+    "ideas": 1,
+    "drafts": [],
+    "errors": []
   }
 ]

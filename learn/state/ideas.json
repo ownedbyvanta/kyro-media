@@ -342,6 +342,11 @@
         "source": "discord-blog",
         "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
         "note": "Dec 14 2026 patch notes: Channel Permission Overrides now has a search bar"
+      },
+      {
+        "source": "discord-blog",
+        "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+        "note": "Dec 14 patch notes: Channel Permission Overrides now has a search bar"
       }
     ],
     "scores": {
@@ -354,7 +359,7 @@
     "at": "2026-12-24T06:54:30.887Z",
     "status": "new",
     "score": 72,
-    "seen": "2026-12-24T12:49:20.781Z"
+    "seen": "2026-12-25T00:49:16.003Z"
   },
   {
     "id": "i-20261224-12",
@@ -446,5 +451,37 @@
     "at": "2026-12-24T19:00:06.587Z",
     "status": "new",
     "score": 66
+  },
+  {
+    "id": "i-20261225-15",
+    "key": "account-hacked-spamming",
+    "title": "A member account got hacked and is spamming scam links in your server: what to do",
+    "topic": "security",
+    "keyword": "discord hacked account spamming server",
+    "kind": "how-to",
+    "angle": "A moderator playbook for the first ten minutes after a compromised member or mod account posts scam links: contain, clean up, tell members, help the owner of the account recover.",
+    "original": "A step-by-step response checklist plus a copyable announcement template for members, built on Discord help and safety pages rather than generic account-recovery advice.",
+    "signals": [
+      {
+        "source": "discord-safety",
+        "url": "https://discord.com/safety/common-scams-what-to-look-out-for",
+        "note": "Discord says hackers use moderator accounts as a stepping stone and to impersonate them to members"
+      },
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/24160905919511",
+        "note": "Official recovery steps for the hacked account (email link, password reset, MFA, authorized apps, dis.gd/hackedaccount)"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 2,
+      "fit": 5,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-25T00:49:15.929Z",
+    "status": "new",
+    "score": 75
   }
 ]
