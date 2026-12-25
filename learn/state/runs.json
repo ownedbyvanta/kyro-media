@@ -188,5 +188,16 @@
     "ideas": 1,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-25T08:18:04.333Z",
+    "kind": "sync",
+    "ok": false,
+    "summary": "PC reachable but the drafts folder is not connected to this session (connectedFolders empty); nothing synced, site snapshot not refreshed",
+    "written": [],
+    "edited": [],
+    "errors": [
+      "drafts folder not connected on device microwave"
+    ]
   }
 ]
