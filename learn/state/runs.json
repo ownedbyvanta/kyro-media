@@ -210,5 +210,14 @@
     "errors": [
       "PC drafts folder not connected"
     ]
+  },
+  {
+    "at": "2026-12-25T12:49:08.438Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "Scout only: 1 new idea (new channels not showing for existing members with Onboarding, 58); dev change log Dec 17-23 entries are developer-only, Dec 10 age-restricted apps already an idea; no new trends.",
+    "ideas": 1,
+    "drafts": [],
+    "errors": []
   }
 ]

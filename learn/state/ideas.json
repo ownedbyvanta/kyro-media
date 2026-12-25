@@ -520,5 +520,42 @@
     "at": "2026-12-25T06:49:17.029Z",
     "status": "new",
     "score": 71
+  },
+  {
+    "id": "i-20261225-17",
+    "key": "channel-member-new-not-showing",
+    "title": "New Discord channel not showing for members? How Onboarding default channels and Browse Channels work",
+    "topic": "growth",
+    "keyword": "discord new channel not showing for members",
+    "kind": "how-to",
+    "angle": "With Community Onboarding on, a new channel does not appear in existing members lists on its own; the article explains why and the ways to make sure members actually see it.",
+    "original": "A decision table for each kind of new channel (announcement, opt-in topic, staff) and where to put it in Onboarding (default channel, customization question, or leave for Browse Channels), plus a checklist to run before launching a channel.",
+    "signals": [
+      {
+        "source": "discord-support-community",
+        "url": "https://support.discord.com/hc/nl/community/posts/17996714754711-New-default-channels-not-visible",
+        "note": "admins report new default channels stay invisible to existing members; reported many times since onboarding launched"
+      },
+      {
+        "source": "discord-support-community",
+        "url": "https://support.discord.com/hc/it/community/posts/17767699133207-New-channels-need-to-be-added-to-existing-members-channel-list",
+        "note": "members must opt in via Browse Channels; casual users never see new channels"
+      },
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/11074987197975",
+        "note": "Community Onboarding FAQ: default channels are what new members see; unassigned channels only reachable via Channels & Roles > Browse Channels"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 4,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-25T12:49:05.707Z",
+    "status": "new",
+    "score": 58
   }
 ]
