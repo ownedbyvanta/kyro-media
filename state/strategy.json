@@ -7,11 +7,10 @@
   },
   "museum-of-dead-servers": {
    "status": "active",
-   "episodes": 1,
+   "episodes": 3,
    "premise": "A deadpan audio guide walks through exhibits from servers that died",
-   "note": "ep.1 2026-12-19-museum-dead-servers: Instagram Dec 19 18:00, TikTok held as a draft",
+   "note": "ep.1 2026-12-19-museum-dead-servers: Instagram Dec 19 18:00, TikTok held as a draft; ep.2 2026-12-22-museum-wing-two; ep.3 2026-12-25-museum-unused-roles (drafts)",
    "nextIdeas": [
-    "the hall of unused roles",
     "the lost ticket office",
     "the raid room"
    ]

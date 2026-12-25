@@ -185,5 +185,19 @@
    "Countdown render 1 had an overlapping ticker (bullet glyph width mismatch); fixed by drawing the ticker as one string and re-rendered before upload",
    "Note: older non-engine Instagram drafts still say '450+ commands' while facts.json says 570+ (kyro_commands, checked Dec 22); not edited"
   ]
+ },
+ {
+  "at": "2026-12-25T10:40:00Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "Made 2 videos: B Museum of Dead Servers ep. 3 'the hall of unused roles' (Trial Mod: applications sent to DMs, never opened; Millionaire: the economy was a spreadsheet; 7-Day Streak: nobody was counting; payoff applications, economy, streaks in one bot with your name; Kokoro bm_george, 42.5 s, -15.0 LUFS) and A 'confession: I've never remembered a single member's birthday' (clay stop-motion, builds on the 'nobody knows my bot isn't mine' confession reel: type it once, announced on the day, birthday role, private option; Kokoro af_bella, 26.7 s, -15.7 LUFS). 4 Buffer drafts. Scheduled 2 Instagram drafts (TV infomercial Tue Dec 29 12:00, who-made-the-bot Tue Dec 29 18:00 Toronto); 10/10 slots used. TikTok still on hold. Trend: none (Christmas Day; Dec 25 releases Jumanji 3 and an untitled Paramount film noted, not used since these drafts post after Dec 29). Metrics updated for 49 posts. Dashboard updated. No dashboard requests; settings unchanged.",
+  "made": 2,
+  "uploaded": 4,
+  "scheduled": 2,
+  "errors": [
+   "kyrohosting.xyz/changelog could not be fetched again (permission request unanswered; not findable by search), so kyro_minigames, kyro_activity_checks and kyro_raid_shield (liveAfter) stay unused, and the raid shield/activity checks/mini-games parts of kyro_modules too",
+   "ElevenLabs not used: about 355 credits left until Jan 17 (Kokoro for both videos)",
+   "Museum render came out at -13.8 LUFS; loudness re-normalised to -15.0 with ffmpeg before upload"
+  ]
  }
 ]
