@@ -168,5 +168,16 @@
     "errors": [
       "PC drafts folder not connected"
     ]
+  },
+  {
+    "at": "2026-12-25T05:18:28.570Z",
+    "kind": "sync",
+    "ok": false,
+    "summary": "PC reachable (microwave) but connectedFolders is empty: drafts folder not attached to this session; nothing copied (2 drafts waiting: discord-bot-hidden-channels, discord-member-applications), snapshot not refreshed",
+    "written": [],
+    "edited": [],
+    "errors": [
+      "PC drafts folder not connected"
+    ]
   }
 ]
