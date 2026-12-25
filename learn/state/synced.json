@@ -2,5 +2,13 @@
   "discord-web-presence-settings.json": {
     "sha": "e5b378a3af41b4aa432bddb4adf2c7e9ca10003261f0244012724f162d3dce81",
     "at": "2026-12-23T09:39:08.778Z"
+  },
+  "discord-bot-hidden-channels.json": {
+    "sha": "c964565a5a705642ed5f8a22561557af37666b97243e58bcd3ce0d3dc6fd3fbc",
+    "at": "2026-12-25T13:56:13.662Z"
+  },
+  "discord-member-applications.json": {
+    "sha": "22d2698a8230bf83d6fe0334b534b7e9051ed88e16243976288d877e520c19c8",
+    "at": "2026-12-25T13:56:13.662Z"
   }
 }

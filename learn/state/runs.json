@@ -219,5 +219,17 @@
     "ideas": 1,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-25T13:56:18.623Z",
+    "kind": "sync",
+    "ok": true,
+    "summary": "Owner granted folder access live; copied 2 drafts to PC, site snapshot refreshed (5 articles, 49 docs, 120 routes)",
+    "written": [
+      "discord-bot-hidden-channels.json",
+      "discord-member-applications.json"
+    ],
+    "edited": [],
+    "errors": []
   }
 ]
