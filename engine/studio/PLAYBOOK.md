@@ -32,6 +32,7 @@ search for what's out this week) and `ELEVENLABS.md` (voiceovers and sound effec
 | helicopter traffic report | s_traffic.py | live news parody, chopper-cam over a map where roads are channels (Bot News Network) | am_michael | news funk 128 BPM + helicopter chop under the open |
 | overhead Christmas dinner table | s_dinner.py | curiosity gap: everyone's away, phones flip over to show what the bot handled | af_heart | fireside celesta + sleigh bells 116 BPM, drops out during the nuke |
 | New Year's Eve countdown | s_countdown.py | live countdown, top 5 list with slam-in numbers and a ball drop (Bot News Network) | af_nova | party synth-pop 128 BPM, drops out before midnight, crowd cheer |
+| TV game show stage | s_gameshow.py | game-show parody: the server is the contestant, tiles flip in round by round (Bot News Network) | am_puck | game-show swing 140 BPM, stops dead before the winner, crowd cheer |
 Copy a style file to make a new video in that style (change the script, scenes and topic).
 
 ## Rules from the research

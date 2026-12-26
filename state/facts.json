@@ -133,24 +133,21 @@
   "value": "18 games",
   "source": "Kyro /play module (apps/runtime/src/modules/play); kyrohosting.xyz/changelog Dec 22",
   "checked": "2026-12-22",
-  "kind": "kyro",
-  "liveAfter": "the Dec 22 deploy: use only once kyrohosting.xyz/changelog lists 'Multiplayer games'"
+  "kind": "kyro"
  },
  "kyro_activity_checks": {
   "claim": "Activity checks: staff post a check that members answer with a button, and optional tracking shows who has gone quiet; nothing happens to anyone until the server owner chooses",
   "value": "activity checks",
   "source": "Kyro activity module (apps/runtime/src/modules/activity.ts); kyrohosting.xyz/changelog Dec 22",
   "checked": "2026-12-22",
-  "kind": "kyro",
-  "liveAfter": "the Dec 22 deploy: use only once kyrohosting.xyz/changelog lists 'Activity checks'"
+  "kind": "kyro"
  },
  "kyro_raid_shield": {
   "claim": "Kyro's raid shield catches slow and disguised raids, like spaced-out invite spam and @everyone spam through external apps, has a raid mode, and anti-nuke contains hacked admin accounts and undoes what they did",
   "value": "raid shield",
   "source": "Kyro anti-raid and anti-nuke (apps/runtime/src/modules/raidShield.ts, antinukeCore.ts); kyrohosting.xyz/changelog",
   "checked": "2026-12-22",
-  "kind": "kyro",
-  "liveAfter": "the Dec 22 deploy: use only once kyrohosting.xyz/changelog lists 'Anti-raid: fewer false alarms'"
+  "kind": "kyro"
  },
  "kyro_any_servers": {
   "claim": "Kyro plans are per bot: one bot can join any number of servers, with no per-server fee",
@@ -182,5 +179,19 @@
   "checked": "2026-12-22",
   "kind": "competitor",
   "competitor": "SCNX"
+ },
+ "kyro_raid_mode": {
+  "claim": "Kyro's raid shield catches slow spam, copied messages and disguised invites; raid mode turns on by itself during a raid, pauses invites and DMs, slows the targeted channels and holds new joiners until the raid ends",
+  "value": "raid mode",
+  "source": "https://kyrohosting.xyz/changelog (Raid shield and raid mode, Dec 21 2026; Anti-raid: fewer false alarms, Dec 22 2026)",
+  "checked": "2026-12-26",
+  "kind": "kyro"
+ },
+ "kyro_play_games": {
+  "claim": "Mini-games include reversi, checkers and battleship against a friend (they accept the challenge first), lobby games like crazy eights, bingo and werewolf, party prompts and word chain; each game can be switched on or off under Modules",
+  "value": "reversi, checkers, battleship, crazy eights, bingo, werewolf",
+  "source": "https://kyrohosting.xyz/changelog (Multiplayer games, Dec 22 2026)",
+  "checked": "2026-12-26",
+  "kind": "kyro"
  }
 }

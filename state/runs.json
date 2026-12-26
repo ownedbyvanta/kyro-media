@@ -199,5 +199,38 @@
    "ElevenLabs not used: about 355 credits left until Jan 17 (Kokoro for both videos)",
    "Museum render came out at -13.8 LUFS; loudness re-normalised to -15.0 with ffmpeg before upload"
   ]
+ },
+ {
+  "at": "2026-12-26T10:37:00Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "Made 2 videos: A 'POV: 11:58 PM on New Year's Eve, every mod is at a party' (phone POV, builds on the 2 AM raid reel: slow spam and a disguised invite caught, raid mode turns on by itself at midnight, mods come back to 'Nope.'; Kokoro af_heart, 36.9 s, -15.0 LUFS) and B Bot News Network ep. 7 'Game Night' (brand-new TV game show style: a bored server on winter break is the contestant, rounds flip in reversi/checkers/battleship, werewolf/bingo/crazy eights, Wordle/trivia/word chain, then 18 mini-games under /play; Kokoro am_puck, 29.9 s, -15.2 LUFS). 4 Buffer drafts. Scheduled 2 Instagram drafts for Wed Dec 30 12:00 and 18:00 Toronto (just-code-it, bnn-horoscope); 10/10 slots used. TikTok still on hold. Changelog now lists Multiplayer games, Activity checks and Anti-raid: removed liveAfter from kyro_minigames, kyro_activity_checks, kyro_raid_shield; added kyro_raid_mode and kyro_play_games. Trend: New Year's Eve (raid video), winter break (game night). No dashboard requests. ElevenLabs not used (about 355 credits left until Jan 17, under one take).",
+  "made": [
+   "2026-12-26-nye-raid",
+   "2026-12-26-bnn-game-night"
+  ],
+  "uploaded": {
+   "2026-12-26-nye-raid": {
+    "tiktok": "6b2f984d6a8dfd2bf72be090",
+    "instagram": "6b2f984d20526577bbbd5de9"
+   },
+   "2026-12-26-bnn-game-night": {
+    "tiktok": "6b2f984e6a8dfd2bf72be092",
+    "instagram": "6b2f984e73b72b98a4112444"
+   }
+  },
+  "scheduled": [
+   {
+    "postId": "6b290074e68c80fa912d8daa",
+    "video": "2026-12-21-just-code-it",
+    "dueAt": "2026-12-30T12:00:00-05:00"
+   },
+   {
+    "postId": "6b290075e68c80fa912d8e36",
+    "video": "2026-12-21-bnn-horoscope",
+    "dueAt": "2026-12-30T18:00:00-05:00"
+   }
+  ],
+  "errors": []
  }
 ]
