@@ -680,5 +680,69 @@
     "at": "2026-12-26T06:49:29.335Z",
     "status": "new",
     "score": 68
+  },
+  {
+    "id": "i-20261226-22",
+    "key": "member-prune",
+    "title": "Discord member prune: how to remove inactive members safely (and what roles change)",
+    "topic": "moderation",
+    "keyword": "discord prune members",
+    "kind": "how-to",
+    "angle": "Explains who can prune, the inactivity options and how the role field changes who gets kicked, so owners can clean up without kicking active members by accident.",
+    "original": "A pre-prune checklist and a plain table of which members a prune does and does not touch, plus why the Kick Members permission should be limited.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/213507137",
+        "note": "official article only gives 7 or 30 day options and leaves the role behaviour unexplained"
+      },
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/es/community/posts/360055189651-Pruning-People-With-Roles",
+        "note": "recurring community threads asking how prune treats members with roles"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 4,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-26T12:49:15.166Z",
+    "status": "new",
+    "score": 58
+  },
+  {
+    "id": "i-20261226-23",
+    "key": "message-setup-welcome",
+    "title": "Discord welcome messages: set up the system messages channel (or turn join messages off)",
+    "topic": "growth",
+    "keyword": "discord welcome message setup",
+    "kind": "how-to",
+    "angle": "Shows how to pick the system messages channel in Server Settings > Overview, when to keep or switch off built-in join messages, and when a custom welcome needs a bot.",
+    "original": "A decision table: built-in system messages vs Onboarding vs a custom welcome bot message, with copy-ready welcome text templates.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/da/articles/115001156852-New-Member-Messages",
+        "note": "official setup is a short dropdown page with no guidance on what to send"
+      },
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/en-us/community/posts/360052846933-Bots-Making-Messages-when-Someone-Joins",
+        "note": "owners asking how to make a bot post when someone joins"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-26T12:49:20.543Z",
+    "status": "new",
+    "score": 68
   }
 ]
