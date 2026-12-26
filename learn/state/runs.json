@@ -305,5 +305,14 @@
     "ideas": 1,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-26T08:18:13.653Z",
+    "kind": "sync",
+    "ok": true,
+    "summary": "PC up to date (3 drafts), nothing to copy; snapshot fresh",
+    "written": [],
+    "edited": [],
+    "errors": []
   }
 ]
