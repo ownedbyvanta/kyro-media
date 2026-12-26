@@ -296,5 +296,14 @@
     "written": [],
     "edited": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-26T06:49:34.498Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "Scout only (write 0): 1 new idea (Discord timeout, 68). Welcome Screen article now recommends Onboarding instead (overlaps existing onboarding idea, not added). Invite-hijack coverage found is from June 2025, so no new trend; existing idea i-20261225-18 covers it. Live check skipped (mode scout).",
+    "ideas": 1,
+    "drafts": [],
+    "errors": []
   }
 ]

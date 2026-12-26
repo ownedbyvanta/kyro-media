@@ -653,5 +653,32 @@
     "at": "2026-12-26T00:49:25.304Z",
     "status": "new",
     "score": 61
+  },
+  {
+    "id": "i-20261226-21",
+    "key": "timeout",
+    "title": "Discord timeout: every duration, what a timed-out member can still do, and when to use it instead of a kick",
+    "topic": "moderation",
+    "keyword": "discord timeout",
+    "kind": "how-to",
+    "angle": "Timeout is the right first step for most rule breaks; here is exactly what it blocks, the preset durations, and a simple ladder from timeout to kick to ban.",
+    "original": "A decision table (offence to action and duration) plus the details top results skip: timed-out members can still read channels, AutoMod and bots can apply timeouts, and the timeout reason lands in the audit log.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/4413305239191",
+        "note": "official Timeout FAQ: preset durations from 60 seconds to 1 week, Time Out Members permission, AutoMod can time out"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-26T06:49:29.335Z",
+    "status": "new",
+    "score": 68
   }
 ]
