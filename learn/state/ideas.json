@@ -744,5 +744,47 @@
     "at": "2026-12-26T12:49:20.543Z",
     "status": "new",
     "score": 68
+  },
+  {
+    "id": "i-20261226-24",
+    "key": "dm-getting-member-scam",
+    "title": "Scam DMs to your members after they join your Discord server: what owners can actually do",
+    "topic": "security",
+    "keyword": "discord server members getting scam dms",
+    "kind": "how-to",
+    "angle": "Discord has no server-wide DM switch, so owners combine Pause DMs, verification level, member-list hygiene, AutoMod and a pinned scam warning to cut DM spam that starts in their server.",
+    "original": "A layered checklist that separates what the server can control (Pause DMs between non-friends, verification, raid alerts) from what only members can change (their own DM settings), with a ready-to-paste scam warning for #rules.",
+    "signals": [
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/es/community/posts/22413414340375-Add-in-an-option-to-forbid-new-joining-users-from-Friending-DM-ing-users-already-on-a-server",
+        "note": "feature request: bots join, wait for new members, DM them scam links"
+      },
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/ru/community/posts/23249412525463--Pause-DMs-just-as-a-setting-for-individual-servers",
+        "note": "owners asking for Pause DMs as a permanent server setting"
+      },
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/17439993574167",
+        "note": "Pause DMs security action pauses DMs between non-friend members, for a set time"
+      },
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/10989121220631",
+        "note": "Raids 101: verification level, raid alerts, AutoMod"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-26T18:54:10.520Z",
+    "status": "new",
+    "score": 71
   }
 ]
