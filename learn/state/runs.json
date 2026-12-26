@@ -287,5 +287,14 @@
     "ideas": 2,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-26T05:18:21.294Z",
+    "kind": "sync",
+    "ok": true,
+    "summary": "nothing to copy (3 up to date); snapshot 15h old, not refreshed",
+    "written": [],
+    "edited": [],
+    "errors": []
   }
 ]
