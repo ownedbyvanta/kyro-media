@@ -278,5 +278,14 @@
     "written": [],
     "edited": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-26T00:49:29.913Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "Scout only (write 0): 2 new ideas (verification levels 68, 2FA requirement for moderation). Dev change log Dec 17-23 entries are developer-only; Dec 14 patch notes already mined; no new trends. Live check skipped (mode scout).",
+    "ideas": 2,
+    "drafts": [],
+    "errors": []
   }
 ]

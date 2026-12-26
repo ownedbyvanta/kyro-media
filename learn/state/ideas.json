@@ -589,5 +589,69 @@
     "at": "2026-12-25T18:55:05.273Z",
     "status": "new",
     "score": 64
+  },
+  {
+    "id": "i-20261226-19",
+    "key": "level-verification",
+    "title": "Discord verification levels: which one to pick for your server (and when to raise it)",
+    "topic": "security",
+    "keyword": "discord verification level",
+    "kind": "how-to",
+    "angle": "Pick Low for a publicly posted invite and raise to High during a raid; each level explained by who it actually stops.",
+    "original": "A decision table mapping server type and situation (public invite, raid in progress, small friends server) to a level, plus what each level makes new members wait for, which the help article only lists.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/216679607",
+        "note": "official Verification Levels article lists five levels and their requirements"
+      },
+      {
+        "source": "discord-safety",
+        "url": "https://discord.com/safety/360043653152-four-steps-to-a-super-safe-server",
+        "note": "Discord recommends Low for public invites and High to slow raids"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-26T00:49:11.458Z",
+    "status": "new",
+    "score": 68
+  },
+  {
+    "id": "i-20261226-20",
+    "key": "2fa-moderation-requirement",
+    "title": "Discord 2FA requirement for moderation: what it blocks and why a new mod cannot use their permissions",
+    "topic": "security",
+    "keyword": "discord 2fa requirement for moderation",
+    "kind": "how-to",
+    "angle": "Turn on the server-wide 2FA requirement so a stolen mod account cannot delete or ban, and know why a new mod without 2FA suddenly cannot moderate.",
+    "original": "Explains the owner-must-have-2FA-first order and a checklist for onboarding new moderators, since admins cannot see which mods lack 2FA.",
+    "signals": [
+      {
+        "source": "discord-safety",
+        "url": "https://discord.com/safety/360043653152-four-steps-to-a-super-safe-server",
+        "note": "server-wide 2FA is one of Discord safety page four steps; owner needs 2FA first"
+      },
+      {
+        "source": "discord-support-community",
+        "url": "https://support.discord.com/hc/en-us/community/posts/7453033050391-Notify-Server-Admin-of-Moderation-Users-Without-2FA",
+        "note": "admins cannot tell which moderators lack 2FA, new mods hit blocked permissions"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-26T00:49:25.304Z",
+    "status": "new",
+    "score": 61
   }
 ]
