@@ -444,5 +444,14 @@
     "errors": [
       "live check: feed.xml could not be fetched (permission not answered) and search did not return it"
     ]
+  },
+  {
+    "at": "2026-12-27T22:25:51.845Z",
+    "kind": "sync",
+    "ok": true,
+    "summary": "PC up to date (3 drafts), nothing copied; snapshot 14h old, not refreshed",
+    "written": [],
+    "edited": [],
+    "errors": []
   }
 ]
