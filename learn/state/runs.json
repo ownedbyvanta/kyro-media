@@ -433,5 +433,16 @@
     "written": [],
     "edited": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-27T18:54:17.118Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "scout: 1 idea added (who deleted a message / audit log, 74); dev change log checked through Dec 23 (nothing new for server owners); Dec 22 client update reviewed (permission search bar already covered by overrides idea); no new trend; write 0 (weekly quota met); live check skipped: feed.xml fetch not permitted and not found by search",
+    "ideas": 1,
+    "drafts": [],
+    "errors": [
+      "live check: feed.xml could not be fetched (permission not answered) and search did not return it"
+    ]
   }
 ]

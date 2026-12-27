@@ -893,5 +893,42 @@
     "at": "2026-12-27T12:49:09.658Z",
     "status": "new",
     "score": 68
+  },
+  {
+    "id": "i-20261227-28",
+    "key": "deleted-message-see-who",
+    "title": "Who deleted a message on Discord? What the audit log shows (and what it never will)",
+    "topic": "moderation",
+    "keyword": "discord see who deleted message",
+    "kind": "how-to",
+    "angle": "The audit log can show that a moderator deleted someone else's message, kept for 45 days, but never the deleted text or self-deletions; a logging bot set up beforehand is the only reliable record, and client mods break the rules.",
+    "original": "A clear table of what the audit log records for single and bulk deletes vs what it cannot, plus safe setup steps for a message-log channel; the top result is from 2022 and recommends client mods.",
+    "signals": [
+      {
+        "source": "discord-support-community",
+        "url": "https://support.discord.com/hc/it/community/posts/360048113772-Let-Server-managers-see-deleted-messages-in-audit-log",
+        "note": "long-running feature request thread from server managers"
+      },
+      {
+        "source": "search",
+        "url": "https://www.alphr.com/check-who-deleted-messages-discord/",
+        "note": "top result dated 2022, recommends BetterDiscord/BlueCord client mods"
+      },
+      {
+        "source": "discord-dev-docs",
+        "url": "https://docs.discord.com/developers/resources/audit-log",
+        "note": "MESSAGE_DELETE/BULK_DELETE events, entries merge, stored 45 days"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 1
+    },
+    "urgent": false,
+    "at": "2026-12-27T18:54:11.221Z",
+    "status": "new",
+    "score": 74
   }
 ]
