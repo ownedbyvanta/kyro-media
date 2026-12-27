@@ -2,6 +2,13 @@
   "note": "Written by the Learn scout. Read-only for kyro-media: timely Discord topics, each with the page it came from.",
   "items": [
     {
+      "at": "2026-12-27T06:48:51.615Z",
+      "title": "Discord adds collapsible sections, overflow menus and color pickers for bot messages",
+      "note": "Bots can now post tidy expandable FAQs/rules and three-dot action menus; a fresh hook for showing what a custom bot can look like",
+      "topic": "building-bots",
+      "source": "https://docs.discord.com/developers/change-log"
+    },
+    {
       "at": "2026-12-27T00:49:33.649Z",
       "title": "Bot and app settings now on Discord mobile",
       "note": "Server owners can now manage Integrations, including Apps and Bots, from Server Settings on their phone (Dec 14 patch notes).",

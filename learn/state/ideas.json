@@ -829,5 +829,37 @@
     "at": "2026-12-27T00:49:33.358Z",
     "status": "new",
     "score": 71
+  },
+  {
+    "id": "i-20261227-26",
+    "key": "collapsible-component-menu-overflow",
+    "title": "Discord collapsibles, overflow menus and color pickers: the new bot message components explained",
+    "topic": "building-bots",
+    "keyword": "discord collapsible overflow menu components",
+    "kind": "discord-update",
+    "angle": "What the December 2026 components (Collapsible, Overflow Menu, Color Picker, thumbnail sizes) let a server bot do, where each works, and when to use them instead of buttons or select menus.",
+    "original": "A plain-language decision table of every Components V2 piece (messages vs modals, interactive vs layout) with server use cases like rules, FAQs and role menus; current results are raw API reference or library docs.",
+    "signals": [
+      {
+        "source": "discord-dev-changelog",
+        "url": "https://docs.discord.com/developers/change-log",
+        "note": "Dec 17 2026 added Overflow Menus, Collapsibles, Color Pickers and Thumbnail sizes; Dec 23 2026 allowed Collapsibles and Overflow Menus in component embeds"
+      },
+      {
+        "source": "discord-docs",
+        "url": "https://docs.discord.com/developers/components/reference",
+        "note": "Collapsible and Overflow Menu are message-only, Color Picker is modal-only; Collapsible expands client-side with no interaction"
+      }
+    ],
+    "scores": {
+      "demand": 2,
+      "fresh": 4,
+      "fit": 3,
+      "competition": 1
+    },
+    "urgent": false,
+    "at": "2026-12-27T06:48:51.554Z",
+    "status": "new",
+    "score": 60
   }
 ]
