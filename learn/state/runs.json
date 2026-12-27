@@ -361,5 +361,14 @@
     "written": [],
     "edited": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-27T00:49:39.748Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "scout: 1 idea added (ban evasion, 71), 2 ideas got new signals from Dec 14 patch notes, 1 trend added; live check skipped (scout mode)",
+    "ideas": 1,
+    "drafts": [],
+    "errors": []
   }
 ]

@@ -2,6 +2,13 @@
   "note": "Written by the Learn scout. Read-only for kyro-media: timely Discord topics, each with the page it came from.",
   "items": [
     {
+      "at": "2026-12-27T00:49:33.649Z",
+      "title": "Bot and app settings now on Discord mobile",
+      "note": "Server owners can now manage Integrations, including Apps and Bots, from Server Settings on their phone (Dec 14 patch notes).",
+      "topic": "discord-updates",
+      "source": "https://discord.com/blog/discord-patch-notes-december-14-2026"
+    },
+    {
       "at": "2026-12-24T12:49:24.257Z",
       "title": "Age-restricted bots now only run in age-restricted channels",
       "note": "Apps labeled (or restricted by Discord) as age-restricted are 18+ only, run commands only in age-restricted channels and drop out of the App Directory, so some server bots may stop working in normal channels.",

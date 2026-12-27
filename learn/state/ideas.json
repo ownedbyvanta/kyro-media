@@ -347,6 +347,11 @@
         "source": "discord-blog",
         "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
         "note": "Dec 14 patch notes: Channel Permission Overrides now has a search bar"
+      },
+      {
+        "source": "discord",
+        "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+        "note": "Dec 14 2026 patch notes: Channel Permission Overrides now has a search bar"
       }
     ],
     "scores": {
@@ -359,7 +364,7 @@
     "at": "2026-12-24T06:54:30.887Z",
     "status": "new",
     "score": 72,
-    "seen": "2026-12-25T00:49:16.003Z"
+    "seen": "2026-12-27T00:49:33.440Z"
   },
   {
     "id": "i-20261224-12",
@@ -439,6 +444,11 @@
         "source": "discord-blog",
         "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
         "note": "Dec 14 patch notes: full Integrations settings incl. Apps and Bots added on mobile"
+      },
+      {
+        "source": "discord",
+        "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+        "note": "Dec 14 2026 patch notes: full Integrations settings, including Apps and Bots, added to Server Settings on mobile"
       }
     ],
     "scores": {
@@ -450,7 +460,8 @@
     "urgent": false,
     "at": "2026-12-24T19:00:06.587Z",
     "status": "new",
-    "score": 66
+    "score": 66,
+    "seen": "2026-12-27T00:49:33.551Z"
   },
   {
     "id": "i-20261225-15",
@@ -784,6 +795,38 @@
     },
     "urgent": false,
     "at": "2026-12-26T18:54:10.520Z",
+    "status": "new",
+    "score": 71
+  },
+  {
+    "id": "i-20261227-25",
+    "key": "account-alt-ban-evasion",
+    "title": "Discord ban evasion: how to keep a banned member and their alt accounts out",
+    "topic": "moderation",
+    "keyword": "discord ban evasion alt accounts",
+    "kind": "how-to",
+    "angle": "Bans alone cannot stop a determined alt-account user, so owners need layered server settings plus a clear report path; here is the stack and the order to apply it.",
+    "original": "A decision table of server-side layers (verification level, Rules Screening, AutoMod, member applications, join logging) matched to how serious the evasion is, which Discord's own page (about talking to harassers) does not cover.",
+    "signals": [
+      {
+        "source": "discord",
+        "url": "https://discord.com/safety/ban-evasion-and-advanced-harassment",
+        "note": "Discord says IP bans can be bypassed with VPNs; its guide covers de-escalation, not server settings"
+      },
+      {
+        "source": "discord-community",
+        "url": "https://support.discord.com/hc/da/community/posts/1500000866622-Revoking-Alt-Joins",
+        "note": "owners asking for a way to stop banned users rejoining on alts; 13 votes"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-27T00:49:33.358Z",
     "status": "new",
     "score": 71
   }
