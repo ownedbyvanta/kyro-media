@@ -415,5 +415,14 @@
     "written": [],
     "edited": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-27T12:49:13.245Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "scout: 1 idea added (Discord role hierarchy, 68); dev change log checked through Dec 23 (nothing new); Dec 14 patch notes reviewed (override search bar supports existing overrides idea); no new trend; live check skipped (scout mode)",
+    "ideas": 1,
+    "drafts": [],
+    "errors": []
   }
 ]

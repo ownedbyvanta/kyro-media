@@ -861,5 +861,37 @@
     "at": "2026-12-27T06:48:51.554Z",
     "status": "new",
     "score": 60
+  },
+  {
+    "id": "i-20261227-27",
+    "key": "hierarchy-role",
+    "title": "Discord role hierarchy: why an admin or bot cannot manage a role or member (and how to fix it)",
+    "topic": "moderation",
+    "keyword": "discord role hierarchy",
+    "kind": "how-to",
+    "angle": "Role order, not permissions, decides who can edit, kick, ban or assign roles to whom; drag the admin or bot role above the roles it must manage.",
+    "original": "One decision table of who can act on whom (owner, same role, higher role, bot role), plus the fix for the common bot error and for admins blocked on members with equal roles, on desktop and mobile.",
+    "signals": [
+      {
+        "source": "discord-support-community",
+        "url": "https://support.discord.com/hc/sv/community/posts/360061724351-Cannot-assign-roles-or-change-nicknames-being-an-administrator",
+        "note": "admin role with every permission cannot assign roles or change some nicknames; answers point to role order"
+      },
+      {
+        "source": "bot-docs",
+        "url": "https://help.mee6.xyz/en/articles/605744-role-too-low-in-hierarchy",
+        "note": "major bot keeps a help article for the role too low in hierarchy error, so owners hit it often"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-27T12:49:09.658Z",
+    "status": "new",
+    "score": 68
   }
 ]
