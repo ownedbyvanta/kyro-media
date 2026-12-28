@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "how-to-stop-discord-raids",
+    "checkedAt": "2026-12-28T18:54:27.839Z",
+    "finding": "Update suggested in 3 places. (1) 'Before a raid' step 4 Set up raid alerts: Discord's raid guide (support.discord.com/hc/en-us/articles/10989121220631) now says a detected raid also turns on a CAPTCHA for new joiners for the next hour (can be turned off), and that Raid Protection is still rolling out gradually to Community servers with limited availability; add both. (2) 'Before a raid' step 1: on Community servers the verification level is under Server Settings > Safety Setup > DM and Spam Protection > Edit (support article 216679607, updated 2025-09-19); a verified phone number satisfies every level. Discord's raid guide recommends Low for public servers, while our step and FAQ say Medium; consider wording it as our advice. (3) 'During a raid' step 4 Report Raid: needs Ban Members or Kick Members, desktop app only, Community servers only. Also: the claim that paused invites keep working afterwards was not confirmed on the pages reopened this run (Activity Alerts page only says the pauses end on schedule or can be ended early).",
+    "update": true
+  },
+  {
+    "slug": "discord-automod-vs-moderation-bot",
+    "checkedAt": "2026-12-28T18:54:27.871Z",
+    "finding": "up to date",
+    "update": false
+  },
+  {
+    "slug": "discord-server-rules-template",
+    "checkedAt": "2026-12-28T18:54:27.897Z",
+    "finding": "up to date",
+    "update": false
+  }
+]

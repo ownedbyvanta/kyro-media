@@ -516,5 +516,16 @@
     "ideas": 1,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-28T18:55:08.125Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "weekly refresh: how-to-stop-discord-raids update suggested (raid CAPTCHA, verification path, Report Raid requirements); automod-vs-bot and rules template up to date. Scout: 1 idea (moderator permissions, 61); Dec 14 patch notes and dev change log to Dec 23 checked, nothing new. Write 0 (weekly quota met). Live check skipped: feed fetch permission withdrawn.",
+    "ideas": 1,
+    "drafts": [],
+    "errors": [
+      "live check: WebFetch of feed.xml needed approval and was withdrawn"
+    ]
   }
 ]

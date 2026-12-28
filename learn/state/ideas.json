@@ -1041,5 +1041,37 @@
     "at": "2026-12-28T12:49:29.118Z",
     "status": "new",
     "score": 64
+  },
+  {
+    "id": "i-20261228-32",
+    "key": "moderator-permission",
+    "title": "Discord moderator permissions: what to give each staff level (and what to keep for admins only)",
+    "topic": "moderation",
+    "keyword": "discord moderator permissions",
+    "kind": "template",
+    "angle": "A trial mod, a mod and an admin need different permission sets; giving every mod Administrator or Ban Members on day one is how one rogue or hacked staff account wrecks a server.",
+    "original": "A copyable three-level staff permission table (trial mod, mod, senior/admin) with why each risky permission is held back, plus how to remove a staff member cleanly.",
+    "signals": [
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/ja/community/posts/4408917302807-Anti-Rogue-Mod-Admin-measures",
+        "note": "owners asking Discord for protection against trusted staff mass-kicking/banning members"
+      },
+      {
+        "source": "discord",
+        "url": "https://discord.com/safety/managing-moderation-teams",
+        "note": "Discord guide covers staff levels but gives no concrete permission sets"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-28T18:55:00.270Z",
+    "status": "new",
+    "score": 61
   }
 ]
