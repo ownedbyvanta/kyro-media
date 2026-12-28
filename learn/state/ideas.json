@@ -930,5 +930,37 @@
     "at": "2026-12-27T18:54:11.221Z",
     "status": "new",
     "score": 74
+  },
+  {
+    "id": "i-20261228-29",
+    "key": "tag",
+    "title": "Discord Server Tags: how to unlock one for your server (and what owners can and cannot control)",
+    "topic": "growth",
+    "keyword": "discord server tag",
+    "kind": "how-to",
+    "angle": "Explains what a server tag costs in boosts, how owners set it up, how members wear it, and the limits owners face (anyone can wear it, losing boosts removes it, other servers tags shown in your chat).",
+    "original": "A decision table for owners: is a tag worth 3 boosts for your server, plus the moderation gap (tags from other servers used to advertise in yours) and what to do about it.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/31444248479639",
+        "note": "official Server Tags article: 3 boosts to unlock, owners cannot restrict who wears it"
+      },
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/sv/community/posts/26138127685911-Moderating-Guild-Tags-Enable-Disable",
+        "note": "request to let mods disable tags used to advertise other servers"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 4,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-28T00:49:11.022Z",
+    "status": "new",
+    "score": 65
   }
 ]
