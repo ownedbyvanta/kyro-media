@@ -352,6 +352,11 @@
         "source": "discord",
         "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
         "note": "Dec 14 2026 patch notes: Channel Permission Overrides now has a search bar"
+      },
+      {
+        "source": "discord-blog",
+        "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+        "note": "Dec 14 2026 patch notes: Channel Permission Overrides now has a search bar"
       }
     ],
     "scores": {
@@ -364,7 +369,7 @@
     "at": "2026-12-24T06:54:30.887Z",
     "status": "new",
     "score": 72,
-    "seen": "2026-12-27T00:49:33.440Z"
+    "seen": "2026-12-28T06:49:18.878Z"
   },
   {
     "id": "i-20261224-12",
@@ -962,5 +967,37 @@
     "at": "2026-12-28T00:49:11.022Z",
     "status": "new",
     "score": 65
+  },
+  {
+    "id": "i-20261228-30",
+    "key": "channel-forum-setup",
+    "title": "Discord forum channels for help and support: tags, required tags and post guidelines",
+    "topic": "growth",
+    "keyword": "discord forum channel setup",
+    "kind": "how-to",
+    "angle": "How to turn a forum channel into an organised help desk: which tags to make, when to require them, what to put in post guidelines and which layout to pick.",
+    "original": "A ready-to-copy tag set and post-guidelines template for a support forum, plus a decision table for forum vs text channel vs tickets.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/6208479917079",
+        "note": "Forum Channels FAQ: tags can be required before posting; List vs Gallery default layout; needs Community enabled"
+      },
+      {
+        "source": "search",
+        "url": "https://wisechecker.com/discord-forum-channel-tags-setup/",
+        "note": "several third-party setup guides rank for forum tag setup, so steady search demand"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 4,
+      "competition": 3
+    },
+    "urgent": false,
+    "at": "2026-12-28T06:49:18.797Z",
+    "status": "new",
+    "score": 55
   }
 ]
