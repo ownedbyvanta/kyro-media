@@ -3,13 +3,13 @@
   "bot-news-network": {
    "status": "active",
    "episodes": 5,
-   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52; ep.3 2026-12-16-bnn-mod-final (stadium sports) drafted 16 Dec. Ep.1 so far: 117 views, 4.3 s average watch on Instagram, 0 views on TikTok. Ep.2 and ep.3 were deleted from Buffer outside the engine before publishing (seen Dec 19); do not recreate them. Dec 20: ep.2 and ep.3 are back in Buffer as Instagram drafts (made outside the engine); leave them to the owner's dates. Dec 21: ep.4 2026-12-21-bnn-horoscope (new zodiac horoscope style), drafted. Dec 23: ep.5 2026-12-23-bnn-christmas-traffic (new helicopter traffic report style), drafted."
+   "note": "ep.1 2026-12-13-bnn-3am-nuke published 14 Dec; ep.2 2026-12-15-bnn-forecast (weather report) drafted 15 Dec; judge in W52; ep.3 2026-12-16-bnn-mod-final (stadium sports) drafted 16 Dec. Ep.1 so far: 117 views, 4.3 s average watch on Instagram, 0 views on TikTok. Ep.2 and ep.3 were deleted from Buffer outside the engine before publishing (seen Dec 19); do not recreate them. Dec 20: ep.2 and ep.3 are back in Buffer as Instagram drafts (made outside the engine); leave them to the owner's dates. Dec 21: ep.4 2026-12-21-bnn-horoscope (new zodiac horoscope style), drafted. Dec 23: ep.5 2026-12-23-bnn-christmas-traffic (new helicopter traffic report style), drafted. Dec 28 (W53): ep.2 weather forecast published Dec 27, weak so far (31 views, 2.8 s); open future episodes on the joke, not the news frame."
   },
   "museum-of-dead-servers": {
    "status": "active",
    "episodes": 3,
    "premise": "A deadpan audio guide walks through exhibits from servers that died",
-   "note": "ep.1 2026-12-19-museum-dead-servers: Instagram Dec 19 18:00, TikTok held as a draft; ep.2 2026-12-22-museum-wing-two; ep.3 2026-12-25-museum-unused-roles (drafts)",
+   "note": "ep.1 2026-12-19-museum-dead-servers: Instagram Dec 19 18:00, TikTok held as a draft; ep.2 2026-12-22-museum-wing-two; ep.3 2026-12-25-museum-unused-roles (drafts) Dec 28: ep.2 scheduled Dec 31 12:00; judge eps. 1-2 together in W1.",
    "nextIdeas": [
     "the lost ticket office",
     "the raid room"
@@ -61,6 +61,21 @@
    "text": "New in Kyro on Dec 22 (no video covers it yet): 18 mini-games under /play (kyro_minigames), activity checks (kyro_activity_checks), a raid shield against slow and disguised raids (kyro_raid_shield), and one bot for any number of servers (kyro_any_servers). Facts with liveAfter are only usable once kyrohosting.xyz/changelog lists them. SCNX is a new competitor (scnx_* facts, re-verify after 7 days like every competitor fact). Good fits: a game-night video, werewolf or bingo in a real server, and the museum's 'raid room' exhibit.",
    "at": "2026-12-22",
    "from": "owner"
+  },
+  {
+   "text": "W53 Instagram (holiday week, 14 reposts/legacy): 928 views, avg 66 (W52 ~119). Best again: branding told as a secret or gift (neon 'wearing someone else's name' 127 views, 7.2 s, 4 likes, 2 saves; 'Christmas gift' 121 views, 7.2 s).",
+   "at": "2026-12-28",
+   "from": "weekly"
+  },
+  {
+   "text": "W53: slow parody openers (nature doc 2.0 s, BNN weather 2.8 s) and number-first hooks ('7 bots' 2.0 s) had the shortest watch: open on the joke or the secret, numbers later.",
+   "at": "2026-12-28",
+   "from": "weekly"
+  },
+  {
+   "text": "W53: the queue planner schedules oldest drafts first, so seasonal (Christmas) drafts can land after the season; flagged to the owner.",
+   "at": "2026-12-28",
+   "from": "weekly"
   }
  ],
  "retired": [],
@@ -83,6 +98,21 @@
   {
    "idea": "Museum of Dead Servers ep. 2: the hall of unused roles (when the museum style is outside the last-3 rotation)",
    "at": "2026-12-21",
+   "from": "weekly"
+  },
+  {
+   "idea": "secret/confession reveal about your own bot in a new style (best pattern W52 and W53)",
+   "at": "2026-12-28",
+   "from": "weekly"
+  },
+  {
+   "idea": "back-to-routine January (Jan 4-5): event framing, server waking up after the holidays",
+   "at": "2026-12-28",
+   "from": "weekly"
+  },
+  {
+   "idea": "compare the cooking-show and split-screen styles once both have run on Instagram",
+   "at": "2026-12-28",
    "from": "weekly"
   }
  ]

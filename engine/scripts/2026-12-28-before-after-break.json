@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-28-before-after-break",
+ "title": "Your server after winter break: before vs after one bot",
+ "foundation": "C",
+ "format": "studio:split",
+ "series": null, "episode": null, "parent": null,
+ "topic": "back from winter break: activity checks (one button, tracking who went quiet, nothing happens unless you choose), welcome journeys",
+ "concept": "Experiment: the untried before_after format in a brand-new split-screen style (grey rainy BEFORE half vs bright AFTER half, then a wipe). Tests a contrast hook on the timely back-from-break moment and the new activity checks module.",
+ "hook": "Your server after winter break: before vs after",
+ "mood": "chill",
+ "scenes": [],
+ "claims": [
+  {"text": "free", "fact": "kyro_free"},
+  {"text": "no code", "fact": "kyro_no_code"},
+  {"text": "activity check: members tap one button", "fact": "kyro_activity_checks"},
+  {"text": "tracking shows who's gone quiet; nothing happens unless you choose", "fact": "kyro_activity_checks"},
+  {"text": "welcome journeys", "fact": "kyro_modules"},
+  {"text": "one bot with your name on it", "fact": "kyro_branding"}
+ ],
+ "captions": {
+  "tiktok": "your discord server after winter break: before vs after one bot 🌧️➡️☀️\nyour own bot, free, no code → kyrohosting.xyz\n#discord #discordbot #discordserver #winterbreak #beforeandafter",
+  "instagram": "Your Discord server after winter break: before vs after one bot 🌧️➡️☀️\n\nBefore: a huge member list and no idea who's still here. After: your bot posts an activity check and members tap one button. Tracking shows who's gone quiet, and nothing happens to anyone unless you choose. New members? Welcome journeys say hi for you.\nKyro is a free, no-code Discord bot maker, and the bot carries your name.\nMake yours: kyrohosting.xyz (link in bio)\n\n#discord #discordbot #discordserver #beforeandafter #winterbreak #discordcommunity #nocode #discordmod"
+ }
+}

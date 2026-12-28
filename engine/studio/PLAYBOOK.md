@@ -33,6 +33,8 @@ search for what's out this week) and `ELEVENLABS.md` (voiceovers and sound effec
 | overhead Christmas dinner table | s_dinner.py | curiosity gap: everyone's away, phones flip over to show what the bot handled | af_heart | fireside celesta + sleigh bells 116 BPM, drops out during the nuke |
 | New Year's Eve countdown | s_countdown.py | live countdown, top 5 list with slam-in numbers and a ball drop (Bot News Network) | af_nova | party synth-pop 128 BPM, drops out before midnight, crowd cheer |
 | TV game show stage | s_gameshow.py | game-show parody: the server is the contestant, tiles flip in round by round (Bot News Network) | am_puck | game-show swing 140 BPM, stops dead before the winner, crowd cheer |
+| TV cooking show | s_cooking.py | format twist ("today we're cooking a Discord bot"): ingredients into a bowl, oven ding, cloche reveal | af_heart | kitchen swing 132 BPM, stops dead for the ding |
+| before/after split screen | s_split.py | contrast: grey rainy BEFORE half vs bright AFTER half, 3 rounds, then a wipe | am_michael | sad detuned piano, then bright house 124 BPM after the wipe |
 Copy a style file to make a new video in that style (change the script, scenes and topic).
 
 ## Rules from the research
@@ -78,7 +80,7 @@ Copy a style file to make a new video in that style (change the script, scenes a
 - `brief` lists `recentStyles`, `recentHooks`, `recentTopics` and `studioStyles`. A new video must not reuse any of the last 3 styles,
   the last 3 hook types or the last 4 topics.
 - At least one video in every 3 runs is a **brand-new style**: copy the closest `s_*.py`, change the look completely (palette, shapes,
-  motion language, type, music bed), and add it to the table above. Ideas not done yet: risograph print, blueprint/schematic, vaporwave mall, cooking-show recipe, cinema trailer (first done Dec 17 as "premiere night", built outside the studio),
-  unboxing, before/after split screen, "explain it like a 5 year old" crayon drawing.
+  motion language, type, music bed), and add it to the table above. Ideas not done yet: risograph print, blueprint/schematic, vaporwave mall, cinema trailer (first done Dec 17 as "premiere night", built outside the studio),
+  unboxing, "explain it like a 5 year old" crayon drawing.
 - Topics still unused as of Dec 20: anti-raid/join gate,
   backups, confessions, starboard, the creator shop/templates.

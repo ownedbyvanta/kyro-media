@@ -232,5 +232,50 @@
    }
   ],
   "errors": []
+ },
+ {
+  "at": "2026-12-28T10:48:00Z",
+  "kind": "weekly",
+  "ok": true,
+  "summary": "Daily + weekly (Monday). Brief asked for C, C: two experiments, both brand-new styles on Kokoro. 1) 'Today we're cooking a Discord bot' (TV cooking show, s_cooking.py, format twist: name+picture, modules, 570+ commands, blocks or code, any number of servers; af_heart, 31.6 s, -15.4 LUFS). 2) 'Your server after winter break: before vs after' (split screen, s_split.py, untried before_after format: activity checks + welcome journeys; am_michael, 38.6 s, -15.8 LUFS). 4 Buffer drafts. Scheduled 4 Instagram drafts for Dec 31 12:00/18:00 (museum-wing-two, one-bot-four-servers) and Jan 1 12:00/18:00 (christmas-dinner-mods, bnn-christmas-traffic: out of season, flagged to owner); 10/10 slots used. TikTok still on hold. Trend: winter break / back from break (split-screen video); no big game or film release found for the week. No dashboard requests; no kyroStatsKey, so no signups data. Weekly W53: 14 Instagram reposts, 928 views (avg 66, down from ~119 over Christmas), best again branding-as-secret/gift; report state/reports/2026-W53.md. Competitor facts re-verified (Bot Studio still $9.99 regular, on a 20% sale with about 1 week left). ElevenLabs not used (about 355 credits until Jan 17).",
+  "made": [
+   "2026-12-28-cooking-show",
+   "2026-12-28-before-after-break"
+  ],
+  "uploaded": {
+   "2026-12-28-cooking-show": {
+    "tiktok": "6b323d74c62895d0de669c18",
+    "instagram": "6b323d7471989f398813efbd"
+   },
+   "2026-12-28-before-after-break": {
+    "tiktok": "6b323d755e47106afe62dd62",
+    "instagram": "6b323d755e47106afe62dd63"
+   }
+  },
+  "scheduled": [
+   {
+    "postId": "6b2a53950a319e7d22876401",
+    "video": "2026-12-22-museum-wing-two",
+    "dueAt": "2026-12-31T12:00:00-05:00"
+   },
+   {
+    "postId": "6b2a5396450091ed15fe575b",
+    "video": "2026-12-22-one-bot-four-servers",
+    "dueAt": "2026-12-31T18:00:00-05:00"
+   },
+   {
+    "postId": "6b2ba521b205fc5c2e38fa87",
+    "video": "2026-12-23-christmas-dinner-mods",
+    "dueAt": "2027-01-01T12:00:00-05:00"
+   },
+   {
+    "postId": "6b2ba52297ccd0c07eebd683",
+    "video": "2026-12-23-bnn-christmas-traffic",
+    "dueAt": "2027-01-01T18:00:00-05:00"
+   }
+  ],
+  "errors": [
+   "kyrohosting.xyz/changelog and docs.discord.com fetch needed approval and timed out (no liveAfter facts pending, so nothing was blocked)"
+  ]
  }
 ]

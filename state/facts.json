@@ -87,24 +87,24 @@
   "claim": "Bot Studio for Discord costs $9.99 on Steam (Windows app)",
   "value": "$9.99",
   "source": "store.steampowered.com/app/1118380",
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "kind": "competitor",
   "competitor": "Bot Studio for Discord",
-  "note": "Regular price still $9.99 (Steam store page). On Dec 21, 2026 it is on a 20% sale at $7.99 for about two weeks (gg.deals). While the sale runs, say \"regular price $9.99\" or avoid quoting it."
+  "note": "Regular price $9.99; Steam sale $7.99 (20% off) still running on Dec 28, about 1 week left (gg.deals)"
  },
  "botghost_premium_paid": {
   "claim": "BotGhost Premium is a paid monthly or yearly subscription, per bot or for unlimited bots; prices are only shown inside its dashboard",
   "value": "paid subscription",
   "source": "botghost.com/docs/premium/premium-and-priority-hosting-plans ; botghost.freshdesk.com article 205000041146 (Single Bot / Unlimited Bots, monthly or yearly, no prices listed) ; re-checked 2026-12-21: botghost.freshdesk.com \"Comparing available subscription\" (Single Bot or Unlimited Bots, monthly or yearly, no public prices)",
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "kind": "competitor",
   "competitor": "BotGhost"
  },
  "dev_hiring_cost": {
   "claim": "Hiring a Discord bot developer on Fiverr runs about $70 to $380 per project (2026 guide)",
   "value": "$70-$380",
-  "source": "fiverr.com/resources/guides/costs/discord-bot-developer (Feb 2026)",
-  "checked": "2026-12-21",
+  "source": "fiverr.com/resources/guides/costs/discord-bot-developer (Feb 2026) (guide dated Aug 3, 2026; range unchanged, re-checked Dec 28)",
+  "checked": "2026-12-28",
   "kind": "market"
  },
  "kyro_birthdays": {
@@ -160,7 +160,7 @@
   "claim": "SCNX removes its own branding only on its Professional plan, €7.19 a month (EU price)",
   "value": "€7.19",
   "source": "scnx.xyz/plans",
-  "checked": "2026-12-22",
+  "checked": "2026-12-28",
   "kind": "competitor",
   "competitor": "SCNX"
  },
@@ -168,7 +168,7 @@
   "claim": "SCNX's free Starter plan needs a short ad video every 14 days to keep the bot online, and shows ads in the dashboard",
   "value": "ad every 14 days",
   "source": "scnx.xyz/plans",
-  "checked": "2026-12-22",
+  "checked": "2026-12-28",
   "kind": "competitor",
   "competitor": "SCNX"
  },
@@ -176,7 +176,7 @@
   "claim": "SCNX's paid plans are per server; each extra server costs €1.99 to €2.49 a month",
   "value": "€1.99-€2.49",
   "source": "scnx.xyz/plans",
-  "checked": "2026-12-22",
+  "checked": "2026-12-28",
   "kind": "competitor",
   "competitor": "SCNX"
  },

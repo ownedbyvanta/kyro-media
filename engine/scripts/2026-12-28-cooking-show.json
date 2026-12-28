@@ -1,0 +1,26 @@
+{
+ "id": "2026-12-28-cooking-show",
+ "title": "Today we're cooking a Discord bot",
+ "foundation": "C",
+ "format": "studio:cooking",
+ "series": null, "episode": null, "parent": null,
+ "topic": "make your own bot: your name and picture, modules (tickets, levels, giveaways), 570+ commands, blocks or code, any number of servers",
+ "concept": "Experiment: brand-new cooking-show style and a recipe format twist. Ingredients drop into a bowl, the oven dings and the cloche lifts on a bot with your own name. Tests whether a whole-product 'recipe' (rather than one feature) holds attention, in a holiday-cooking mood.",
+ "hook": "Today we're cooking a Discord bot",
+ "mood": "chill",
+ "scenes": [],
+ "claims": [
+  {"text": "free", "fact": "kyro_free"},
+  {"text": "no code", "fact": "kyro_no_code"},
+  {"text": "a name and a picture, yours", "fact": "kyro_branding"},
+  {"text": "modules: tickets, levels, giveaways", "fact": "kyro_modules"},
+  {"text": "570+ commands", "fact": "kyro_commands"},
+  {"text": "snap blocks together or write code", "fact": "kyro_blocks_code"},
+  {"text": "ready for any number of servers", "fact": "kyro_any_servers"},
+  {"text": "$5 credit", "fact": "kyro_signup_credit"}
+ ],
+ "captions": {
+  "tiktok": "today on the show we're cooking a discord bot 🍳\nno code, no oven mitts, free plan → kyrohosting.xyz\n#discord #discordbot #discordserver #cooking #nocode",
+  "instagram": "Today on the show: we're cooking a Discord bot 🍳\n\nStep one: your name and your picture. Step two: a scoop of modules, like tickets, levels and giveaways, seasoned with 570+ commands. Like it spicy? Snap blocks together or write code.\nKyro is a free, no-code Discord bot maker, and one bot can join any number of servers. Chef's tip: new accounts get $5 credit.\nMake yours: kyrohosting.xyz (link in bio)\n\n#discord #discordbot #discordserver #nocode #cooking #discordcommunity #botmaker #discordtips"
+ }
+}
