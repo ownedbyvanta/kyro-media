@@ -309,6 +309,11 @@
         "source": "discord-dev-changelog",
         "url": "https://docs.discord.com/developers/change-log",
         "note": "Nov 30 2026: USER_JOIN system message gets an actor field identifying who added the bot"
+      },
+      {
+        "source": "discord-dev-changelog",
+        "url": "https://docs.discord.com/developers/change-log",
+        "note": "Nov 30 2026: USER_JOIN system message for a bot now includes an actor field identifying who added it"
       }
     ],
     "scores": {
@@ -321,7 +326,7 @@
     "at": "2026-12-24T06:54:26.002Z",
     "status": "new",
     "score": 72,
-    "seen": "2026-12-24T12:49:11.787Z"
+    "seen": "2026-12-28T12:49:29.264Z"
   },
   {
     "id": "i-20261224-11",
@@ -357,6 +362,11 @@
         "source": "discord-blog",
         "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
         "note": "Dec 14 2026 patch notes: Channel Permission Overrides now has a search bar"
+      },
+      {
+        "source": "discord-blog",
+        "url": "https://discord.com/blog/discord-patch-notes-december-14-2026",
+        "note": "Dec 14 patch notes: Channel Permission Overrides now has a search bar"
       }
     ],
     "scores": {
@@ -369,7 +379,7 @@
     "at": "2026-12-24T06:54:30.887Z",
     "status": "new",
     "score": 72,
-    "seen": "2026-12-28T06:49:18.878Z"
+    "seen": "2026-12-28T12:49:35.742Z"
   },
   {
     "id": "i-20261224-12",
@@ -999,5 +1009,37 @@
     "at": "2026-12-28T06:49:18.797Z",
     "status": "new",
     "score": 55
+  },
+  {
+    "id": "i-20261228-31",
+    "key": "automod-mention-spam",
+    "title": "Discord AutoMod mention spam filter: what limit to set and which action to pick",
+    "topic": "moderation",
+    "keyword": "discord automod mention spam",
+    "kind": "how-to",
+    "angle": "Block Mention Spam is the fastest built-in defense against ping raids; the article answers what limit fits each server size and when to add a timeout instead of only blocking.",
+    "original": "A decision table for mention limits and actions by server type, plus the exempt-roles setup so staff announcements are not blocked; top results are bot docs or generic AutoMod overviews.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/articles/4421269296535",
+        "note": "AutoMod FAQ: mention limit up to 50 per message, block/alert/timeout actions, role and channel exemptions"
+      },
+      {
+        "source": "discord-community",
+        "url": "https://support.discord.com/hc/en-us/community/posts/360068211992-Stop-public-server-ping-abuse-Limit-mentions-per-message",
+        "note": "owners asking how to stop ping abuse"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-28T12:49:29.118Z",
+    "status": "new",
+    "score": 64
   }
 ]

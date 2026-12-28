@@ -507,5 +507,14 @@
     "written": [],
     "edited": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-28T12:49:35.826Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "scout only: 1 new idea (AutoMod mention spam, 64), Dec 14 override-search signal merged into permission overrides idea",
+    "ideas": 1,
+    "drafts": [],
+    "errors": []
   }
 ]
