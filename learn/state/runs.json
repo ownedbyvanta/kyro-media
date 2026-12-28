@@ -480,5 +480,14 @@
     "ideas": 1,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-28T06:58:19.692Z",
+    "kind": "sync",
+    "ok": true,
+    "summary": "No new drafts to copy (3 up to date); site snapshot refreshed (5 articles, 49 docs, 120 routes).",
+    "written": [],
+    "edited": [],
+    "errors": []
   }
 ]
