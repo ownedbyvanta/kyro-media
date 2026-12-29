@@ -581,5 +581,14 @@
     "ideas": 2,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-29T17:55:50.814Z",
+    "kind": "sync",
+    "ok": true,
+    "summary": "PC drafts folder up to date (3 drafts); site snapshot fresh",
+    "written": [],
+    "edited": [],
+    "errors": []
   }
 ]
