@@ -572,5 +572,14 @@
     "written": [],
     "edited": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-29T12:49:26.889Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "scout only: 2 new ideas (pause invites raid lockdown 64, server explicit media filter 62); dev change log to Dec 23 and Dec 14 patch notes already covered",
+    "ideas": 2,
+    "drafts": [],
+    "errors": []
   }
 ]

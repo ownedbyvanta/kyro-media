@@ -1164,5 +1164,74 @@
     "at": "2026-12-29T06:48:52.835Z",
     "status": "new",
     "score": 58
+  },
+  {
+    "id": "i-20261229-36",
+    "key": "invite-pause",
+    "title": "Discord Pause Invites: lock your server during a raid (what it blocks and what it does not)",
+    "topic": "security",
+    "keyword": "discord pause invites",
+    "kind": "how-to",
+    "angle": "Pausing invites is the fastest raid lockdown: who can do it, what it blocks (invite links, Discovery) and the raid checklist to run while invites are paused.",
+    "original": "A lockdown checklist in order (pause invites, slowmode, tighten AutoMod, raise verification, report, then undo each step) instead of a single toggle walkthrough; notes that old links stay visible and members are not told when invites reopen.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/8458903738647",
+        "note": "Pause Invites FAQ: Manage Server only, pauses indefinitely, also blocks Discovery joins, AutoMod cannot pause invites"
+      },
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/10989121220631",
+        "note": "Discord raid guide lists pausing invites as the first de-escalation step"
+      },
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/hi-in/community/posts/8958227415575-In-regard-to-pausing-Invites-auto-pause-invites-when-a-new-member-joins-for-x-minutes",
+        "note": "owners asking for automatic invite pausing during raids"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-29T12:49:21.948Z",
+    "status": "new",
+    "score": 64
+  },
+  {
+    "id": "i-20261229-37",
+    "key": "content-explicit-filter-media",
+    "title": "Discord explicit media content filter for servers: which setting to pick (and how it differs from members own blur settings)",
+    "topic": "moderation",
+    "keyword": "discord explicit media content filter server",
+    "kind": "how-to",
+    "angle": "Explains the server-level media filter owners control versus the Show/Blur choice each member makes, and which server setting Discord itself recommends.",
+    "original": "A side-by-side of the server setting and the member-side Sensitive Content Filters (updated Nov 2026), with a pick-by-server-type table; top results are thin SEO pages from before the update.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/articles/18210995019671/",
+        "note": "Sensitive Content Filters article updated Nov 2, 2026; says blocking in servers is controlled by each server safety settings"
+      },
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/en-us/articles/10989121220631",
+        "note": "raid guide recommends setting the Explicit Media Content Filter to Medium or High"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 2,
+      "fit": 4,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-29T12:49:22.020Z",
+    "status": "new",
+    "score": 62
   }
 ]
