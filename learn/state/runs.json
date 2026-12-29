@@ -563,5 +563,14 @@
     "ideas": 1,
     "drafts": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-29T08:18:06.225Z",
+    "kind": "sync",
+    "ok": true,
+    "summary": "PC reachable; 3 drafts up to date, nothing to copy; site snapshot fresh (04:07Z).",
+    "written": [],
+    "edited": [],
+    "errors": []
   }
 ]
