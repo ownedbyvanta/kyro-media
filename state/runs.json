@@ -277,5 +277,40 @@
   "errors": [
    "kyrohosting.xyz/changelog and docs.discord.com fetch needed approval and timed out (no liveAfter facts pending, so nothing was blocked)"
   ]
+ },
+ {
+  "at": "2026-12-29T10:31:00Z",
+  "kind": "daily",
+  "ok": true,
+  "summary": "Daily (Tuesday). Brief asked for C, C: two experiments on Kokoro (ElevenLabs about 355 credits until Jan 17, so not used). 1) 'BNN live: the free Pro challenge' (stadium broadcast, new scoreboard take s_sports_rewards.py; topic bot rewards, never covered before: 20+ people and 100+ commands in a day = free Pro next day; am_fenrir + bm_lewis, 22.6 s, -15.6 LUFS). 2) 'We hacked your admin' (paper ransom stop-motion, s_ransom_nuke.py; anti-nuke contains a hacked admin and puts channels back; am_onyx then af_heart, 18.7 s, -15.8 LUFS). Both say 'free, no-code Discord bot maker' on screen by 5 s; stills checked. 4 Buffer drafts. Scheduled 2 Instagram drafts for Jan 2 12:00/18:00 (whats-the-catch, bnn-new-year-countdown); 10/10 slots used. TikTok still on hold. Trend check: New Year's Eve/Day this week, but the queue reaches only Jan 2+ so today's videos are evergreen (theme: none); no big film/game release found. No dashboard requests; settings unchanged.",
+  "made": [
+   "2026-12-29-bnn-free-pro-challenge",
+   "2026-12-29-ransom-anti-nuke"
+  ],
+  "uploaded": {
+   "2026-12-29-bnn-free-pro-challenge": {
+    "tiktok": "6b338baa2e0f5d2fa072e162",
+    "instagram": "6b338bac13c76ae0623a9b23"
+   },
+   "2026-12-29-ransom-anti-nuke": {
+    "tiktok": "6b338bae5a6ad1030a3f0146",
+    "instagram": "6b338baff01cea63a0f25c2e"
+   }
+  },
+  "scheduled": [
+   {
+    "postId": "6b2cf609fbf01ead730839d1",
+    "video": "2026-12-24-whats-the-catch",
+    "dueAt": "2027-01-02T12:00:00-05:00"
+   },
+   {
+    "postId": "6b2cf60a2880381f194e14f8",
+    "video": "2026-12-24-bnn-new-year-countdown",
+    "dueAt": "2027-01-02T18:00:00-05:00"
+   }
+  ],
+  "errors": [
+   "add_repo tool not available in this session; the repo was already cloned at /home/claude/kyro-media, so the run used it (synced to origin/main)"
+  ]
  }
 ]

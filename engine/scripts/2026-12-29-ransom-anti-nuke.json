@@ -1,0 +1,24 @@
+{
+ "id": "2026-12-29-ransom-anti-nuke",
+ "title": "We hacked your admin",
+ "foundation": "C",
+ "format": "studio:ransom",
+ "series": null, "episode": null, "parent": null,
+ "topic": "anti-nuke: a hacked admin account contained, what it deleted put back",
+ "concept": "Experiment: ransom-note stop-motion threat ('we hacked your admin, say bye to your channels'), channel slips torn off the board, then a flip to a bright scene where the server's own bot cages the account and the channels come back. Tests the creepy-misdirect hook again (last used Dec 14) on anti-nuke, short (19 s).",
+ "hook": "We hacked your admin.",
+ "mood": "tense",
+ "scenes": [],
+ "claims": [
+  {"text": "free to start", "fact": "kyro_free"},
+  {"text": "no code", "fact": "kyro_no_code"},
+  {"text": "anti-nuke contains the hacked account and undoes what it did", "fact": "kyro_raid_shield"},
+  {"text": "channels put back (anti-nuke with restore)", "fact": "kyro_modules"},
+  {"text": "your own bot, with your name", "fact": "kyro_branding"},
+  {"text": "$5 credit on sign-up", "fact": "kyro_signup_credit"}
+ ],
+ "captions": {
+  "tiktok": "\"we hacked your admin. say bye to your channels.\" 📰✂️ nice try\nyour own bot, free, no code → kyrohosting.xyz\n#discord #discordbot #discordserver #discordmod #nocode",
+  "instagram": "\"We hacked your admin. Say bye to your channels.\" 📰✂️\n\nNice try. When an admin account gets hacked, anti-nuke contains it and undoes what it did, so the deleted channels come back.\nKyro is a free, no-code Discord bot maker: anti-nuke, a raid shield and moderation in one bot with your name on it.\nMake yours: kyrohosting.xyz (link in bio)\n\n#discord #discordbot #discordserver #discordmod #nocode #botmaker #discordsecurity #discordcommunity #discordtips"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "id": "2026-12-29-bnn-free-pro-challenge",
+ "title": "BNN live: the free Pro challenge",
+ "foundation": "C",
+ "format": "studio:sports",
+ "series": "bot-news-network", "episode": 5, "parent": null,
+ "topic": "bot rewards: 20+ people and 100+ commands in a day earn the owner free Pro the next day",
+ "concept": "Experiment: stadium play-by-play over a live scoreboard (two meters, people 20 and commands 100) as a server chases bot rewards; the music drops at 99, confetti at 100. Tests a live-countdown/progress hook on a topic no video has covered (bot rewards), told as a sports broadcast.",
+ "hook": "Live from your Discord server: the free Pro challenge",
+ "mood": "hype",
+ "scenes": [],
+ "claims": [
+  {"text": "free to start", "fact": "kyro_free"},
+  {"text": "no code", "fact": "kyro_no_code"},
+  {"text": "20 people, 100 commands in a day earns the owner Pro, free, the next day", "fact": "kyro_bot_rewards"},
+  {"text": "Wordle, trivia (mini-games)", "fact": "kyro_minigames"},
+  {"text": "giveaways", "fact": "kyro_modules"}
+ ],
+ "captions": {
+  "tiktok": "bnn live: a discord server chasing free pro 🏟️ 20 people, 100 commands, one day\nyour own bot, free, no code → kyrohosting.xyz\n#discord #discordbot #discordserver #discordfunny #nocode",
+  "instagram": "Bot News Network, live from your Discord server: it's the free Pro challenge 🏟️\n\nThe rule: if 20+ people use your bot and it runs 100+ commands in a day, you get Pro free the next day.\nWordle, trivia, giveaway entries: every command counts.\nKyro is a free, no-code Discord bot maker, and your bot carries your name.\nMake yours: kyrohosting.xyz (link in bio)\n\n#discord #discordbot #discordserver #nocode #botmaker #discordcommunity #discordfunny #discordtips"
+ }
+}

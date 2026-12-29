@@ -35,6 +35,8 @@ search for what's out this week) and `ELEVENLABS.md` (voiceovers and sound effec
 | TV game show stage | s_gameshow.py | game-show parody: the server is the contestant, tiles flip in round by round (Bot News Network) | am_puck | game-show swing 140 BPM, stops dead before the winner, crowd cheer |
 | TV cooking show | s_cooking.py | format twist ("today we're cooking a Discord bot"): ingredients into a bowl, oven ding, cloche reveal | af_heart | kitchen swing 132 BPM, stops dead for the ding |
 | before/after split screen | s_split.py | contrast: grey rainy BEFORE half vs bright AFTER half, 3 rounds, then a wipe | am_michael | sad detuned piano, then bright house 124 BPM after the wipe |
+| stadium scoreboard (take 2) | s_sports_rewards.py | live progress: two meters tick up to a goal, music drops at 99 (Bot News Network) | am_fenrir + bm_lewis | brass + snare 132 BPM, silent just before the goal, crowd cheer |
+| ransom stop-motion (take 2) | s_ransom_nuke.py | creepy threat ('we hacked your admin'), channel slips torn away, flip to the bot cleaning up | am_onyx then af_heart | tension 80 BPM, then pop plucks 118 BPM |
 Copy a style file to make a new video in that style (change the script, scenes and topic).
 
 ## Rules from the research
