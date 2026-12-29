@@ -1233,5 +1233,42 @@
     "at": "2026-12-29T12:49:22.020Z",
     "status": "new",
     "score": 62
+  },
+  {
+    "id": "i-20261229-38",
+    "key": "member-page",
+    "title": "Discord Members page: spot raid and spam accounts by join date, account age, invite used and flags",
+    "topic": "moderation",
+    "keyword": "discord members page",
+    "kind": "how-to",
+    "angle": "The Members page (Server Settings) shows each member's join time, account age, the invite they used and flags like Unusual DM Activity, which is the fastest built-in way to find a wave of bad joins; this explains how to read it and what to do next.",
+    "original": "A triage checklist (new account + same invite + Unusual DM Activity flag = act) and a clear list of what the page cannot do (no bulk ban/kick, desktop browser only, beta), which official docs leave scattered.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/hi-in/articles/15946797617431-Members-Page",
+        "note": "official article: join date, account age, invite link, roles, flags (Unusual DM Activity, Timed Out), beta, desktop browser only"
+      },
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/vi/community/posts/17126496580247-Bulk-actions-on-suspicious-users-from-the-members-tab",
+        "note": "owner of a large server hit by DM-spam accounts asks for bulk actions on flagged users"
+      },
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/it/community/posts/1500001293021-Mass-Ban-Raid-Countermeasure-List-Members-By-Join-Datetime-To-Select-And-Ban",
+        "note": "request to list members by join time to select and ban raiders"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 5,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-29T18:54:15.683Z",
+    "status": "new",
+    "score": 64
   }
 ]

@@ -590,5 +590,16 @@
     "written": [],
     "edited": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-29T18:54:23.996Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "scout only (write 0): 1 new idea (Members page raid/spam triage, 64); no Discord changes after Dec 23 dev log / Dec 22 update; live check skipped: feed.xml fetch not permitted this run",
+    "ideas": 1,
+    "drafts": [],
+    "errors": [
+      "live check: WebFetch of kyrohosting.xyz/learn/feed.xml was refused (permission request timed out); live list not refreshed"
+    ]
   }
 ]
