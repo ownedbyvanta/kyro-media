@@ -1073,5 +1073,64 @@
     "at": "2026-12-28T18:55:00.270Z",
     "status": "new",
     "score": 61
+  },
+  {
+    "id": "i-20261229-33",
+    "key": "announcement-channel-publish",
+    "title": "Discord announcement channels: why followers never see your posts (and how Publish works)",
+    "topic": "growth",
+    "keyword": "discord announcement channel publish",
+    "kind": "how-to",
+    "angle": "A message in an Announcement Channel only reaches following servers after someone presses Publish; the article explains setup, publishing, who can publish and the hourly publish limit.",
+    "original": "A clear publish checklist for staff plus a permissions table (Send Messages vs Manage Messages) and what followers do and do not get (@everyone not pushed, edits and deletes carried over), which most how-tos skip.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/articles/360032008192",
+        "note": "Announcement Channel FAQ: Community servers only, Publish needed, rate limit on publishes, @everyone not pushed"
+      },
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/tr/community/posts/24309148597271-Make-more-obvious-announcements-need-PUBLISHED-to-go-out-to-followers",
+        "note": "feedback post: server staff post announcements but never press Publish, so followers get nothing"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 4,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-29T00:54:45.498Z",
+    "status": "new",
+    "score": 58
+  },
+  {
+    "id": "i-20261229-34",
+    "key": "boost-level",
+    "title": "Discord server boost levels: what each level unlocks and what happens when boosts drop",
+    "topic": "growth",
+    "keyword": "discord server boost levels",
+    "kind": "how-to",
+    "angle": "Owners want to know what Level 1, 2 and 3 actually unlock for their server and what they lose (including the custom invite link) when boosts fall below a level.",
+    "original": "A decision table by owner goal (emoji and stickers, audio quality, upload size, custom invite, banner) mapped to the level that unlocks it, plus the grace period and vanity-link loss explained plainly.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/articles/360028038352",
+        "note": "Server Boosting FAQ dated September 2026 lists level thresholds, perks, 72-hour grace period and custom invite release after 30 days"
+      }
+    ],
+    "scores": {
+      "demand": 4,
+      "fresh": 1,
+      "fit": 3,
+      "competition": 4
+    },
+    "urgent": false,
+    "at": "2026-12-29T00:54:45.598Z",
+    "status": "new",
+    "score": 53
   }
 ]
