@@ -554,5 +554,14 @@
     "written": [],
     "edited": [],
     "errors": []
+  },
+  {
+    "at": "2026-12-29T06:48:55.555Z",
+    "kind": "engine",
+    "ok": true,
+    "summary": "scout only: 1 new idea (soundboard spam/disable, 58); Dec 22 update (channel permission search) and dev change log to Dec 23 already covered by existing ideas",
+    "ideas": 1,
+    "drafts": [],
+    "errors": []
   }
 ]

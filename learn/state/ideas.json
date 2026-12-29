@@ -1132,5 +1132,37 @@
     "at": "2026-12-29T00:54:45.598Z",
     "status": "new",
     "score": 53
+  },
+  {
+    "id": "i-20261229-35",
+    "key": "disable-soundboard",
+    "title": "Discord soundboard spam: how to turn the soundboard off or limit it in your server",
+    "topic": "moderation",
+    "keyword": "disable discord soundboard server",
+    "kind": "how-to",
+    "angle": "Owners control soundboard with the Use Soundboard permission per role and per voice channel, plus Create/Manage Expressions for who adds sounds; there is no built-in soundboard slowmode, so the fix is permission design.",
+    "original": "A per-channel decision table (open hangout vs. study/stage vs. music channels) and the exact permission set for each, instead of user-side mute tips that top results give.",
+    "signals": [
+      {
+        "source": "discord-support",
+        "url": "https://support.discord.com/hc/articles/12612888127767",
+        "note": "Soundboard FAQ: Use Soundboard per role/channel, Create and Manage Expressions, slots by boost tier"
+      },
+      {
+        "source": "discord-feedback",
+        "url": "https://support.discord.com/hc/tr/community/posts/14414331661079-add-slowmode-to-sounboards-in-voice-chats",
+        "note": "owners asking for soundboard slowmode against spam; no official reply"
+      }
+    ],
+    "scores": {
+      "demand": 3,
+      "fresh": 1,
+      "fit": 4,
+      "competition": 2
+    },
+    "urgent": false,
+    "at": "2026-12-29T06:48:52.835Z",
+    "status": "new",
+    "score": 58
   }
 ]
