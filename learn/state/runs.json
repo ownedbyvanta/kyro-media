@@ -601,5 +601,14 @@
     "errors": [
       "live check: WebFetch of kyrohosting.xyz/learn/feed.xml was refused (permission request timed out); live list not refreshed"
     ]
+  },
+  {
+    "at": "2026-12-30T02:18:08.944Z",
+    "kind": "sync",
+    "ok": true,
+    "summary": "PC drafts folder up to date (3 drafts); nothing to copy; site snapshot fresh",
+    "written": [],
+    "edited": [],
+    "errors": []
   }
 ]
